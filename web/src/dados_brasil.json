@@ -10680,7 +10680,7 @@
           "source": "https://hdr.undp.org/ (Human Development Report - ONU)"
         },
         "hdi": {
-          "value": null,
+          "value": 0.805,
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/ (Human Development Report - ONU)"
         },
