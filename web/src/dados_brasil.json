@@ -10495,7 +10495,7 @@
           "source": "https://api.bcb.gov.br/ (Banco Central do Brasil)"
         },
         "co2": {
-          "value": "483.99",
+          "value": "485.67",
           "title": "Emissões de CO2 total (toneladas)",
           "source": "https://ourworldindata.org (Our World in Data - Global Carbon Atlas)"
         },
@@ -10848,10 +10848,10 @@
           "value": "2.2783718",
           "title": "Emissões de CO2 per capita (toneladas)",
           "source": "https://ourworldindata.org (Our World in Data - Global Carbon Atlas)",
-          "global_average_value": null
+          "global_average_value": 4.7350583
         },
         "co2": {
-          "value": "483.01",
+          "value": "490.74",
           "title": "Emissões de CO2 total (toneladas)",
           "source": "https://ourworldindata.org (Our World in Data - Global Carbon Atlas)"
         },
@@ -10898,6 +10898,17 @@
           "value": 603936400000,
           "title": "Dívida Externa Total (US$)",
           "source": "https://api.bcb.gov.br/ (Banco Central do Brasil)"
+        },
+        "co2_per_capita": {
+          "value": "2.3339157",
+          "title": "Emissões de CO2 per capita (toneladas)",
+          "source": "https://ourworldindata.org (Our World in Data - Global Carbon Atlas)",
+          "global_average_value": 4.737237
+        },
+        "co2": {
+          "value": "496.68",
+          "title": "Emissões de CO2 total (toneladas)",
+          "source": "https://ourworldindata.org (Our World in Data - Global Carbon Atlas)"
         },
         "brl_to_usd": {
           "value": 5.5024,
