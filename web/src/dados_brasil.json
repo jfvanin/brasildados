@@ -161,6 +161,10 @@
     "military_expenditure": {
       "description": "Gasto do governo em defesa como percentual do Produto Interno Bruto.",
       "interpretation": "Não existe uma direção melhor isoladamente; deve ser analisado junto a segurança, ameaças, prioridades e contexto fiscal."
+    },
+    "homeless_cadunico": {
+      "description": "Número de pessoas registradas como em situação de rua no Cadastro Único (CadÚnico) do governo federal. Não é um censo: conta apenas quem tem cadastro, então o número real é maior. Esse público só passou a ser incluído no CadÚnico em 2010 e, nos primeiros anos, a cobertura era bem menor: o Ipea estimou cerca de 90 mil pessoas em situação de rua em 2012, quando menos de 13 mil estavam cadastradas. Dados de 2012 a 2019 compilados pelo CNJ e, a partir de 2020, pelo OBPopRua/UFMG.",
+      "interpretation": "Quanto menor, melhor, mas com cautela: a série mistura o crescimento real dessa população com a ampliação (ou retração) do cadastramento, por isso parte do aumento ao longo dos anos reflete mais pessoas cadastradas, e não só mais pessoas na rua."
     }
   },
   "years": {
@@ -6900,6 +6904,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.35905515616562
+        },
+        "homeless_cadunico": {
+          "value": 12775,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -7226,6 +7235,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.29183781112608
+        },
+        "homeless_cadunico": {
+          "value": 22922,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -7552,6 +7566,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.24233102971248
+        },
+        "homeless_cadunico": {
+          "value": 37419,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -7878,6 +7897,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.23999802951576
+        },
+        "homeless_cadunico": {
+          "value": 52440,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -8204,6 +8228,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.19443495805395
+        },
+        "homeless_cadunico": {
+          "value": 73874,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -8530,6 +8559,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.14681644089747
+        },
+        "homeless_cadunico": {
+          "value": 101302,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -8856,6 +8890,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.12008294927132
+        },
+        "homeless_cadunico": {
+          "value": 138332,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -9187,6 +9226,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.16519067075308
+        },
+        "homeless_cadunico": {
+          "value": 174766,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -9518,6 +9562,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.31412817021261
+        },
+        "homeless_cadunico": {
+          "value": 194824,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -9849,6 +9898,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.16772839583425
+        },
+        "homeless_cadunico": {
+          "value": 158191,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -10180,6 +10234,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.2170734989681
+        },
+        "homeless_cadunico": {
+          "value": 191896,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -10526,6 +10585,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.31033868997908
+        },
+        "homeless_cadunico": {
+          "value": 261653,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -10865,6 +10929,11 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS (Banco Mundial)",
           "global_average_value": 2.47357557008391
+        },
+        "homeless_cadunico": {
+          "value": 327925,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
@@ -10960,6 +11029,11 @@
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://www.ibge.gov.br (IBGE)",
           "global_average_value": null
+        },
+        "homeless_cadunico": {
+          "value": 365822,
+          "title": "Pessoas em situação de rua registradas no CadÚnico",
+          "source": "https://aplicacoes.cidadania.gov.br/vis/data3 (CadÚnico - VIS Data/MDS)"
         }
       },
       "government": {
