@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
+import Link from 'next/link';
 import { dataService } from '../services/dataService';
 import { ToggleOption, YearRange } from '../types';
 import ToggleSection from './ToggleSection';
@@ -123,7 +124,11 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           <h2 className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed">
             Visualização interativa de indicadores econômicos, sociais e ambientais do Brasil
           </h2>
-          <button className="mt-4 text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
+          <div className="mt-4 flex items-center justify-center gap-4">
+            <button className="text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <Link href="/estados" className="text-white/70 hover:text-white transition-colors underline">Dados por estado</Link>
+          </div>
             <div
               className={`px-2 text-white/70 text-xs sm:text-sm max-w-[800px] mx-auto transition-all duration-700 ease-in-out overflow-hidden ${displayAbout ? 'max-h-[800px] opacity-100' : 'max-h-0 opacity-0'}`}
             >
