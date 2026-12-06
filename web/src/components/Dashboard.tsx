@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
+import Link from 'next/link';
 import { dataService } from '../services/dataService';
 import { ToggleOption, YearRange } from '../types';
 import ToggleSection from './ToggleSection';
@@ -9,12 +10,13 @@ import PresidencyTimeline from './PresidencyTimeline';
 import PresidencyComparison from './PresidencyComparison';
 import YearRangeControls from './YearRangeControls';
 import IndicatorDataTable from './IndicatorDataTable';
+import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
 
-interface DashboardProps { initialYearRange: YearRange }
+interface DashboardProps { initialYearRange: YearRange; initialShowMilestones?: boolean }
 
-const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
+const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMilestones = false }) => {
   const [displayAbout, setDisplayAbout] = useState(false);
   const chartConfigs = CHART_CONFIGS;
 
@@ -32,7 +34,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
 
   // Get data
   const presidencyPeriods = useMemo(() => dataService.getPresidencyPeriods(), []);
-  const sources = useMemo(() => dataService.getAllSources(), []);
+  const sources = useMemo(() => dataService.getSourcePublishers(), []);
   const availableYears = useMemo(() => dataService.getAvailableYears(), []);
 
   const startYear = availableYears[0] || 1990;
@@ -45,18 +47,21 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
   // Year range filtering state
   const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
 
+  // Institutional milestones (laws/amendments) drawn on every chart
+  const [showMilestones, setShowMilestones] = useState(initialShowMilestones);
+
   // Presidency comparison controls stay local; only years are reflected in the URL
   const [comparison, setComparison] = useState<ComparisonState>({
     indicator: 'gdp_growth',
     metric: 'delta',
   });
 
-  // Keep only the year range in sync with the URL
+  // Keep the year range and the milestone toggle in sync with the URL
   useEffect(() => {
-    if (selectedYearRange === initialYearRange) return; // Avoid unnecessary URL updates
-    const params = encodeStateToParams(selectedYearRange);
+    if (selectedYearRange === initialYearRange && showMilestones === initialShowMilestones) return; // Avoid unnecessary URL updates
+    const params = encodeStateToParams(selectedYearRange, showMilestones);
     window.history.replaceState(null, '', `${window.location.pathname}?${params.toString()}`);
-  }, [selectedYearRange]);
+  }, [selectedYearRange, showMilestones]);
 
   const handleToggle = (chartIndex: number, key: string) => {
   
@@ -119,7 +124,11 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
           <h2 className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed">
             Visualização interativa de indicadores econômicos, sociais e ambientais do Brasil
           </h2>
-          <button className="mt-4 text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
+          <div className="mt-4 flex items-center justify-center gap-4">
+            <button className="text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <Link href="/estados" className="text-white/70 hover:text-white transition-colors underline">Dados por estado</Link>
+          </div>
             <div
               className={`px-2 text-white/70 text-xs sm:text-sm max-w-[800px] mx-auto transition-all duration-700 ease-in-out overflow-hidden ${displayAbout ? 'max-h-[800px] opacity-100' : 'max-h-0 opacity-0'}`}
             >
@@ -155,9 +164,20 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
               onReset={handleResetYearRange}
             />
             
-            <p className="text-white/70 mb-4 text-sm mt-4">
+            <p className="text-white/70 mb-3 text-sm mt-4">
               💡 Arraste as bordas amarelas para filtrar os dados por período. Todos os gráficos serão atualizados automaticamente.
             </p>
+
+            <label className="mb-4 inline-flex cursor-pointer select-none items-center gap-2 text-sm text-white/80 hover:text-white">
+              <input
+                type="checkbox"
+                checked={showMilestones}
+                onChange={event => setShowMilestones(event.target.checked)}
+                className="h-4 w-4 cursor-pointer accent-brazil-yellow-400"
+              />
+              Mostrar marcos institucionais nos gráficos
+              <span className="text-white/50">(leis e emendas, com link para o texto oficial)</span>
+            </label>
             
             <PresidencyTimeline
               periods={presidencyPeriods}
@@ -210,16 +230,13 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
 
               <div className="mb-4 text-xs text-white/50">
                 <h3 className="text-md font-semibold text-white mb-3">Fonte:</h3>
-                {Array.from(
-                  new Set(
-                    chartStates[chartIndex]
-                      .filter(t => t.enabled && !t.isGroup)
-                      .map(t => dataService.getIndicatorSource(t.key))
-                      .filter((s): s is string => !!s)
-                  )
-                ).map((source, i) => (
-                  <span key={i} className="block">{source}</span>
-                ))}
+                {chartStates[chartIndex]
+                  .filter(t => t.enabled && !t.isGroup)
+                  .map(t => (
+                    <span key={t.key} className="block">
+                      <SourceLink indicatorKey={t.key} />
+                    </span>
+                  ))}
               </div>
 
               {/* Chart */}
@@ -229,6 +246,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
                   toggles={chartStates[chartIndex]}
                   title={config.title}
                   presidencyPeriods={presidencyPeriods}
+                  showMilestones={showMilestones}
                 />
               </div>
 
@@ -278,12 +296,17 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange }) => {
               Fontes dos Dados
             </h3>
             <div className="grid gap-3 md:grid-cols-2">
-              {sources.map((source, index) => (
-                <div key={index} className="bg-white/5 rounded-lg p-3 border border-white/10">
-                  <p className="text-white/90 text-sm leading-relaxed">
-                    • {source}
-                  </p>
-                </div>
+              {sources.map(source => (
+                <a
+                  key={source.publisher}
+                  href={source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white/5 rounded-lg p-3 border border-white/10 hover:bg-white/10 transition-colors"
+                >
+                  <p className="text-white/90 text-sm leading-relaxed">• {source.publisher}</p>
+                  <p className="text-white/50 text-xs">{source.url.replace('https://', '')}</p>
+                </a>
               ))}
             </div>
             <div className="mt-6 pt-6 border-t border-white/20 text-center">
