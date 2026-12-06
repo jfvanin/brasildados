@@ -18,6 +18,7 @@ O BrasilDados oferece um dashboard interativo e páginas canônicas para cada in
 
 ## Recursos principais
 - [Dashboard BrasilDados](${SITE_URL}/): Visão geral interativa, filtros por ano e comparação por governo.
+- [Dados por estado](${SITE_URL}/estados): Mapa e ranking das 27 UFs — população (IBGE/SIDRA 6579), taxa de desocupação (IBGE/PNAD Contínua, SIDRA 4562), desmatamento na Amazônia Legal (INPE/PRODES) e focos de queimadas (INPE/Programa Queimadas). Parâmetros de URL: \`indicador\`, \`ano\`, \`uf\`.
 - [Sitemap XML](${SITE_URL}/sitemap.xml): Inventário de URLs indexáveis.
 - [Documentação completa para LLMs](${SITE_URL}/llms-full.txt): Catálogo expandido, estrutura dos dados e orientações de citação.
 

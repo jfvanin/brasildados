@@ -1,0 +1,4036 @@
+{
+  "meta": {
+    "title": "BrasilDados — indicadores por unidade da federação",
+    "description": "Gerado por scripts-to-fill-data/update_states_data.mjs a partir das fontes oficiais. Não editar à mão.",
+    "lastChange": "2026-12-06"
+  },
+  "indicators": {
+    "population": {
+      "title": "População",
+      "unit": "pessoas",
+      "decimals": 0,
+      "description": "População residente estimada em 1º de julho de cada ano, publicada pelo IBGE.",
+      "interpretation": "Estimativa oficial usada, entre outras coisas, na distribuição do Fundo de Participação dos Estados. O IBGE não publica estimativas nesta tabela nos anos de Censo/Contagem (2007, 2010, 2022) nem em 2023; esses anos aparecem como \"—\".",
+      "aggregateLabel": "Brasil",
+      "coverage": "all",
+      "source": {
+        "publisher": "IBGE — Estimativas de População",
+        "series": "SIDRA tabela 6579, variável 9324 (População residente estimada)",
+        "url": "https://sidra.ibge.gov.br/tabela/6579"
+      },
+      "provisionalYears": []
+    },
+    "unemployment": {
+      "title": "Taxa de desocupação",
+      "unit": "%",
+      "decimals": 1,
+      "description": "Percentual de pessoas de 14 anos ou mais desocupadas na força de trabalho — média anual da PNAD Contínua.",
+      "interpretation": "Valor anual publicado pelo próprio IBGE (PNAD Contínua – consolidado anual), não uma média calculada por nós a partir dos trimestres. Por ser amostral, diferenças pequenas entre estados podem não ser estatisticamente significativas.",
+      "aggregateLabel": "Brasil",
+      "coverage": "all",
+      "source": {
+        "publisher": "IBGE — PNAD Contínua anual",
+        "series": "SIDRA tabela 4562, variável 4099 (Taxa de desocupação, 14 anos ou mais)",
+        "url": "https://sidra.ibge.gov.br/tabela/4562"
+      },
+      "provisionalYears": []
+    },
+    "deforestation": {
+      "title": "Desmatamento anual (Amazônia Legal)",
+      "unit": "km²",
+      "decimals": 0,
+      "description": "Área de floresta desmatada por corte raso entre agosto do ano anterior e julho do ano indicado, medida pelo PRODES/INPE.",
+      "interpretation": "O PRODES Amazônia Legal só cobre os 9 estados da Amazônia Legal; os demais aparecem como \"—\". Em MA, MT e TO conta apenas a parte do estado dentro da Amazônia Legal. O ano mais recente pode ser a taxa estimada (preliminar), revisada quando o INPE publica o consolidado. 1993 e 1994 têm o mesmo valor porque o INPE publicou a média do biênio.",
+      "aggregateLabel": "Total Amazônia Legal",
+      "coverage": "legal_amazon",
+      "coverageStates": [
+        "AC",
+        "AM",
+        "AP",
+        "MA",
+        "MT",
+        "PA",
+        "RO",
+        "RR",
+        "TO"
+      ],
+      "source": {
+        "publisher": "INPE — PRODES (TerraBrasilis)",
+        "series": "Taxas anuais de desmatamento por estado — Amazônia Legal",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/dashboard/deforestation/biomes/legal_amazon/rates"
+      },
+      "provisionalYears": [
+        2026
+      ]
+    },
+    "wildfires": {
+      "title": "Focos de queimadas",
+      "unit": "focos",
+      "decimals": 0,
+      "description": "Número de focos de calor detectados no ano pelo satélite de referência do INPE.",
+      "interpretation": "Focos de calor não equivalem a área queimada: um incêndio grande pode gerar muitos focos. A série começa em 2003, primeiro ano completo com o satélite de referência atual (AQUA, tarde); antes disso o INPE usava outro satélite e os números não são comparáveis. O ano corrente só entra depois de terminado.",
+      "aggregateLabel": "Total Brasil",
+      "coverage": "all",
+      "source": {
+        "publisher": "INPE — Programa Queimadas",
+        "series": "Focos por estado, satélite de referência (estatísticas por estado)",
+        "url": "https://data.inpe.br/queimadas/estatisticas/?tipo=estados"
+      },
+      "provisionalYears": []
+    }
+  },
+  "brazil": {
+    "name": "Brasil",
+    "years": {
+      "1988": {
+        "deforestation": 21050
+      },
+      "1989": {
+        "deforestation": 17770
+      },
+      "1990": {
+        "deforestation": 13730
+      },
+      "1991": {
+        "deforestation": 11030
+      },
+      "1992": {
+        "deforestation": 13786
+      },
+      "1993": {
+        "deforestation": 14896
+      },
+      "1994": {
+        "deforestation": 14896
+      },
+      "1995": {
+        "deforestation": 29059
+      },
+      "1996": {
+        "deforestation": 18161
+      },
+      "1997": {
+        "deforestation": 13227
+      },
+      "1998": {
+        "deforestation": 17383
+      },
+      "1999": {
+        "deforestation": 17259
+      },
+      "2000": {
+        "deforestation": 18226
+      },
+      "2001": {
+        "deforestation": 18165,
+        "population": 172385826
+      },
+      "2002": {
+        "deforestation": 21650,
+        "population": 174632960
+      },
+      "2003": {
+        "deforestation": 25396,
+        "population": 176871437,
+        "wildfires": 341237
+      },
+      "2004": {
+        "deforestation": 27772,
+        "population": 181569056,
+        "wildfires": 380445
+      },
+      "2005": {
+        "deforestation": 19014,
+        "population": 184184264,
+        "wildfires": 362563
+      },
+      "2006": {
+        "deforestation": 14286,
+        "population": 186770562,
+        "wildfires": 249179
+      },
+      "2007": {
+        "deforestation": 11651,
+        "wildfires": 393915
+      },
+      "2008": {
+        "deforestation": 12911,
+        "population": 189605006,
+        "wildfires": 211933
+      },
+      "2009": {
+        "deforestation": 7464,
+        "population": 191480630,
+        "wildfires": 155102
+      },
+      "2010": {
+        "deforestation": 7000,
+        "wildfires": 319383
+      },
+      "2011": {
+        "deforestation": 6418,
+        "population": 192379287,
+        "wildfires": 158099
+      },
+      "2012": {
+        "deforestation": 4571,
+        "population": 193904015,
+        "unemployment": 7.4,
+        "wildfires": 217234
+      },
+      "2013": {
+        "deforestation": 5891,
+        "population": 201032714,
+        "unemployment": 7.3,
+        "wildfires": 128145
+      },
+      "2014": {
+        "deforestation": 5012,
+        "population": 202768562,
+        "unemployment": 7,
+        "wildfires": 175892
+      },
+      "2015": {
+        "deforestation": 6207,
+        "population": 204450049,
+        "unemployment": 8.9,
+        "wildfires": 216778
+      },
+      "2016": {
+        "deforestation": 7893,
+        "population": 206081432,
+        "unemployment": 11.6,
+        "wildfires": 184217
+      },
+      "2017": {
+        "deforestation": 6947,
+        "population": 207660929,
+        "unemployment": 12.6,
+        "wildfires": 207508
+      },
+      "2018": {
+        "deforestation": 7536,
+        "population": 208494900,
+        "unemployment": 12.1,
+        "wildfires": 132870
+      },
+      "2019": {
+        "deforestation": 10129,
+        "population": 210147125,
+        "unemployment": 11.8,
+        "wildfires": 197632
+      },
+      "2020": {
+        "deforestation": 10851,
+        "population": 211755692,
+        "unemployment": 13.7,
+        "wildfires": 222797
+      },
+      "2021": {
+        "deforestation": 13038,
+        "population": 213317639,
+        "unemployment": 14,
+        "wildfires": 184081
+      },
+      "2022": {
+        "deforestation": 11594,
+        "unemployment": 9.6,
+        "wildfires": 200763
+      },
+      "2023": {
+        "deforestation": 9064,
+        "unemployment": 7.7,
+        "wildfires": 189901
+      },
+      "2024": {
+        "deforestation": 6518,
+        "population": 212583750,
+        "unemployment": 6.6,
+        "wildfires": 278299
+      },
+      "2025": {
+        "deforestation": 5731,
+        "population": 213421037,
+        "unemployment": 5.6,
+        "wildfires": 136393
+      },
+      "2026": {
+        "deforestation": 3335,
+        "population": 214211951
+      }
+    }
+  },
+  "states": {
+    "RO": {
+      "name": "Rondônia",
+      "code": 11,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 2340
+        },
+        "1989": {
+          "deforestation": 1430
+        },
+        "1990": {
+          "deforestation": 1670
+        },
+        "1991": {
+          "deforestation": 1110
+        },
+        "1992": {
+          "deforestation": 2265
+        },
+        "1993": {
+          "deforestation": 2595
+        },
+        "1994": {
+          "deforestation": 2595
+        },
+        "1995": {
+          "deforestation": 4730
+        },
+        "1996": {
+          "deforestation": 2432
+        },
+        "1997": {
+          "deforestation": 1986
+        },
+        "1998": {
+          "deforestation": 2041
+        },
+        "1999": {
+          "deforestation": 2358
+        },
+        "2000": {
+          "deforestation": 2465
+        },
+        "2001": {
+          "deforestation": 2673,
+          "population": 1407886
+        },
+        "2002": {
+          "deforestation": 3099,
+          "population": 1431777
+        },
+        "2003": {
+          "deforestation": 3597,
+          "population": 1455907,
+          "wildfires": 30557
+        },
+        "2004": {
+          "deforestation": 3858,
+          "population": 1562085,
+          "wildfires": 40881
+        },
+        "2005": {
+          "deforestation": 3244,
+          "population": 1534594,
+          "wildfires": 41649
+        },
+        "2006": {
+          "deforestation": 2049,
+          "population": 1562417,
+          "wildfires": 25702
+        },
+        "2007": {
+          "deforestation": 1611,
+          "wildfires": 27500
+        },
+        "2008": {
+          "deforestation": 1136,
+          "population": 1493565,
+          "wildfires": 11560
+        },
+        "2009": {
+          "deforestation": 482,
+          "population": 1503928,
+          "wildfires": 5401
+        },
+        "2010": {
+          "deforestation": 435,
+          "wildfires": 16970
+        },
+        "2011": {
+          "deforestation": 865,
+          "population": 1576455,
+          "wildfires": 6080
+        },
+        "2012": {
+          "deforestation": 773,
+          "population": 1590011,
+          "unemployment": 5.7,
+          "wildfires": 8312
+        },
+        "2013": {
+          "deforestation": 932,
+          "population": 1728214,
+          "unemployment": 5.2,
+          "wildfires": 4613
+        },
+        "2014": {
+          "deforestation": 684,
+          "population": 1748531,
+          "unemployment": 3.9,
+          "wildfires": 7334
+        },
+        "2015": {
+          "deforestation": 1030,
+          "population": 1768204,
+          "unemployment": 5.7,
+          "wildfires": 13113
+        },
+        "2016": {
+          "deforestation": 1376,
+          "population": 1787279,
+          "unemployment": 8.1,
+          "wildfires": 11474
+        },
+        "2017": {
+          "deforestation": 1243,
+          "population": 1805788,
+          "unemployment": 7.6,
+          "wildfires": 11313
+        },
+        "2018": {
+          "deforestation": 1316,
+          "population": 1757589,
+          "unemployment": 9.4,
+          "wildfires": 10255
+        },
+        "2019": {
+          "deforestation": 1257,
+          "population": 1777225,
+          "unemployment": 8.1,
+          "wildfires": 11230
+        },
+        "2020": {
+          "deforestation": 1273,
+          "population": 1796460,
+          "unemployment": 10,
+          "wildfires": 11145
+        },
+        "2021": {
+          "deforestation": 1673,
+          "population": 1815278,
+          "unemployment": 9.4,
+          "wildfires": 10030
+        },
+        "2022": {
+          "deforestation": 1480,
+          "unemployment": 4.2,
+          "wildfires": 12460
+        },
+        "2023": {
+          "deforestation": 867,
+          "unemployment": 3.1,
+          "wildfires": 7417
+        },
+        "2024": {
+          "deforestation": 360,
+          "population": 1746227,
+          "unemployment": 3.3,
+          "wildfires": 10692
+        },
+        "2025": {
+          "deforestation": 229,
+          "population": 1751950,
+          "unemployment": 3.3,
+          "wildfires": 1879
+        },
+        "2026": {
+          "deforestation": 149,
+          "population": 1757338
+        }
+      }
+    },
+    "AC": {
+      "name": "Acre",
+      "code": 12,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 620
+        },
+        "1989": {
+          "deforestation": 540
+        },
+        "1990": {
+          "deforestation": 550
+        },
+        "1991": {
+          "deforestation": 380
+        },
+        "1992": {
+          "deforestation": 400
+        },
+        "1993": {
+          "deforestation": 482
+        },
+        "1994": {
+          "deforestation": 482
+        },
+        "1995": {
+          "deforestation": 1208
+        },
+        "1996": {
+          "deforestation": 433
+        },
+        "1997": {
+          "deforestation": 358
+        },
+        "1998": {
+          "deforestation": 536
+        },
+        "1999": {
+          "deforestation": 441
+        },
+        "2000": {
+          "deforestation": 547
+        },
+        "2001": {
+          "deforestation": 419,
+          "population": 574355
+        },
+        "2002": {
+          "deforestation": 883,
+          "population": 586942
+        },
+        "2003": {
+          "deforestation": 1078,
+          "population": 600595,
+          "wildfires": 10523
+        },
+        "2004": {
+          "deforestation": 728,
+          "population": 630328,
+          "wildfires": 7271
+        },
+        "2005": {
+          "deforestation": 592,
+          "population": 669736,
+          "wildfires": 15993
+        },
+        "2006": {
+          "deforestation": 398,
+          "population": 686652,
+          "wildfires": 6198
+        },
+        "2007": {
+          "deforestation": 184,
+          "wildfires": 8549
+        },
+        "2008": {
+          "deforestation": 254,
+          "population": 680075,
+          "wildfires": 5699
+        },
+        "2009": {
+          "deforestation": 167,
+          "population": 691132,
+          "wildfires": 3511
+        },
+        "2010": {
+          "deforestation": 259,
+          "wildfires": 8661
+        },
+        "2011": {
+          "deforestation": 280,
+          "population": 746386,
+          "wildfires": 3191
+        },
+        "2012": {
+          "deforestation": 305,
+          "population": 758786,
+          "unemployment": 9,
+          "wildfires": 4720
+        },
+        "2013": {
+          "deforestation": 221,
+          "population": 776463,
+          "unemployment": 8.5,
+          "wildfires": 4980
+        },
+        "2014": {
+          "deforestation": 309,
+          "population": 790101,
+          "unemployment": 8.1,
+          "wildfires": 4398
+        },
+        "2015": {
+          "deforestation": 264,
+          "population": 803513,
+          "unemployment": 8.8,
+          "wildfires": 5779
+        },
+        "2016": {
+          "deforestation": 372,
+          "population": 816687,
+          "unemployment": 10.4,
+          "wildfires": 7684
+        },
+        "2017": {
+          "deforestation": 257,
+          "population": 829619,
+          "unemployment": 14.2,
+          "wildfires": 6295
+        },
+        "2018": {
+          "deforestation": 444,
+          "population": 869265,
+          "unemployment": 13.4,
+          "wildfires": 6626
+        },
+        "2019": {
+          "deforestation": 682,
+          "population": 881935,
+          "unemployment": 14.7,
+          "wildfires": 6802
+        },
+        "2020": {
+          "deforestation": 706,
+          "population": 894470,
+          "unemployment": 15.7,
+          "wildfires": 9193
+        },
+        "2021": {
+          "deforestation": 889,
+          "population": 906876,
+          "unemployment": 16.1,
+          "wildfires": 8828
+        },
+        "2022": {
+          "deforestation": 840,
+          "unemployment": 12.2,
+          "wildfires": 11840
+        },
+        "2023": {
+          "deforestation": 601,
+          "unemployment": 7.4,
+          "wildfires": 6562
+        },
+        "2024": {
+          "deforestation": 449,
+          "population": 880631,
+          "unemployment": 6.4,
+          "wildfires": 8658
+        },
+        "2025": {
+          "deforestation": 324,
+          "population": 884372,
+          "unemployment": 6.6,
+          "wildfires": 2184
+        },
+        "2026": {
+          "deforestation": 252,
+          "population": 887794
+        }
+      }
+    },
+    "AM": {
+      "name": "Amazonas",
+      "code": 13,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 1510
+        },
+        "1989": {
+          "deforestation": 1180
+        },
+        "1990": {
+          "deforestation": 520
+        },
+        "1991": {
+          "deforestation": 980
+        },
+        "1992": {
+          "deforestation": 799
+        },
+        "1993": {
+          "deforestation": 370
+        },
+        "1994": {
+          "deforestation": 370
+        },
+        "1995": {
+          "deforestation": 2114
+        },
+        "1996": {
+          "deforestation": 1023
+        },
+        "1997": {
+          "deforestation": 589
+        },
+        "1998": {
+          "deforestation": 670
+        },
+        "1999": {
+          "deforestation": 720
+        },
+        "2000": {
+          "deforestation": 612
+        },
+        "2001": {
+          "deforestation": 634,
+          "population": 2900240
+        },
+        "2002": {
+          "deforestation": 885,
+          "population": 2961801
+        },
+        "2003": {
+          "deforestation": 1558,
+          "population": 3031068,
+          "wildfires": 10191
+        },
+        "2004": {
+          "deforestation": 1232,
+          "population": 3138726,
+          "wildfires": 8083
+        },
+        "2005": {
+          "deforestation": 775,
+          "population": 3232330,
+          "wildfires": 15644
+        },
+        "2006": {
+          "deforestation": 788,
+          "population": 3311026,
+          "wildfires": 11697
+        },
+        "2007": {
+          "deforestation": 610,
+          "wildfires": 11293
+        },
+        "2008": {
+          "deforestation": 604,
+          "population": 3341094,
+          "wildfires": 6701
+        },
+        "2009": {
+          "deforestation": 405,
+          "population": 3393369,
+          "wildfires": 9280
+        },
+        "2010": {
+          "deforestation": 595,
+          "wildfires": 12139
+        },
+        "2011": {
+          "deforestation": 502,
+          "population": 3538387,
+          "wildfires": 5028
+        },
+        "2012": {
+          "deforestation": 523,
+          "population": 3590985,
+          "unemployment": 9.7,
+          "wildfires": 9114
+        },
+        "2013": {
+          "deforestation": 583,
+          "population": 3807921,
+          "unemployment": 9.9,
+          "wildfires": 6512
+        },
+        "2014": {
+          "deforestation": 500,
+          "population": 3873743,
+          "unemployment": 8.7,
+          "wildfires": 9007
+        },
+        "2015": {
+          "deforestation": 712,
+          "population": 3938336,
+          "unemployment": 9.4,
+          "wildfires": 13419
+        },
+        "2016": {
+          "deforestation": 1129,
+          "population": 4001667,
+          "unemployment": 14,
+          "wildfires": 11173
+        },
+        "2017": {
+          "deforestation": 1001,
+          "population": 4063614,
+          "unemployment": 14.5,
+          "wildfires": 11685
+        },
+        "2018": {
+          "deforestation": 1045,
+          "population": 4080611,
+          "unemployment": 13.9,
+          "wildfires": 11446
+        },
+        "2019": {
+          "deforestation": 1434,
+          "population": 4144597,
+          "unemployment": 14.1,
+          "wildfires": 12676
+        },
+        "2020": {
+          "deforestation": 1512,
+          "population": 4207714,
+          "unemployment": 14.9,
+          "wildfires": 16729
+        },
+        "2021": {
+          "deforestation": 2306,
+          "population": 4269995,
+          "unemployment": 15.5,
+          "wildfires": 14848
+        },
+        "2022": {
+          "deforestation": 2594,
+          "unemployment": 13.1,
+          "wildfires": 21217
+        },
+        "2023": {
+          "deforestation": 1610,
+          "unemployment": 10,
+          "wildfires": 19601
+        },
+        "2024": {
+          "deforestation": 1223,
+          "population": 4281209,
+          "unemployment": 8.4,
+          "wildfires": 25499
+        },
+        "2025": {
+          "deforestation": 979,
+          "population": 4321616,
+          "unemployment": 8.4,
+          "wildfires": 4545
+        },
+        "2026": {
+          "deforestation": 525,
+          "population": 4360926
+        }
+      }
+    },
+    "RR": {
+      "name": "Roraima",
+      "code": 14,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 290
+        },
+        "1989": {
+          "deforestation": 630
+        },
+        "1990": {
+          "deforestation": 150
+        },
+        "1991": {
+          "deforestation": 420
+        },
+        "1992": {
+          "deforestation": 281
+        },
+        "1993": {
+          "deforestation": 240
+        },
+        "1994": {
+          "deforestation": 240
+        },
+        "1995": {
+          "deforestation": 220
+        },
+        "1996": {
+          "deforestation": 214
+        },
+        "1997": {
+          "deforestation": 184
+        },
+        "1998": {
+          "deforestation": 223
+        },
+        "1999": {
+          "deforestation": 220
+        },
+        "2000": {
+          "deforestation": 253
+        },
+        "2001": {
+          "deforestation": 345,
+          "population": 337237
+        },
+        "2002": {
+          "deforestation": 84,
+          "population": 346871
+        },
+        "2003": {
+          "deforestation": 439,
+          "population": 357302,
+          "wildfires": 3987
+        },
+        "2004": {
+          "deforestation": 311,
+          "population": 381896,
+          "wildfires": 2221
+        },
+        "2005": {
+          "deforestation": 133,
+          "population": 391317,
+          "wildfires": 1461
+        },
+        "2006": {
+          "deforestation": 231,
+          "population": 403344,
+          "wildfires": 2189
+        },
+        "2007": {
+          "deforestation": 309,
+          "wildfires": 3244
+        },
+        "2008": {
+          "deforestation": 574,
+          "population": 412783,
+          "wildfires": 1950
+        },
+        "2009": {
+          "deforestation": 121,
+          "population": 421499,
+          "wildfires": 2359
+        },
+        "2010": {
+          "deforestation": 256,
+          "wildfires": 1918
+        },
+        "2011": {
+          "deforestation": 141,
+          "population": 460165,
+          "wildfires": 1475
+        },
+        "2012": {
+          "deforestation": 124,
+          "population": 469524,
+          "unemployment": 7.9,
+          "wildfires": 1376
+        },
+        "2013": {
+          "deforestation": 170,
+          "population": 488072,
+          "unemployment": 7.8,
+          "wildfires": 1395
+        },
+        "2014": {
+          "deforestation": 219,
+          "population": 496936,
+          "unemployment": 7.5,
+          "wildfires": 2519
+        },
+        "2015": {
+          "deforestation": 156,
+          "population": 505665,
+          "unemployment": 9,
+          "wildfires": 2452
+        },
+        "2016": {
+          "deforestation": 202,
+          "population": 514229,
+          "unemployment": 8.6,
+          "wildfires": 3870
+        },
+        "2017": {
+          "deforestation": 132,
+          "population": 522636,
+          "unemployment": 10.5,
+          "wildfires": 1565
+        },
+        "2018": {
+          "deforestation": 195,
+          "population": 576568,
+          "unemployment": 13,
+          "wildfires": 2383
+        },
+        "2019": {
+          "deforestation": 590,
+          "population": 605761,
+          "unemployment": 14.9,
+          "wildfires": 4784
+        },
+        "2020": {
+          "deforestation": 297,
+          "population": 631181,
+          "unemployment": 16.6,
+          "wildfires": 1930
+        },
+        "2021": {
+          "deforestation": 315,
+          "population": 652713,
+          "unemployment": 13.9,
+          "wildfires": 989
+        },
+        "2022": {
+          "deforestation": 279,
+          "unemployment": 4.9,
+          "wildfires": 1223
+        },
+        "2023": {
+          "deforestation": 284,
+          "unemployment": 6.6,
+          "wildfires": 2659
+        },
+        "2024": {
+          "deforestation": 468,
+          "population": 716793,
+          "unemployment": 7.6,
+          "wildfires": 5358
+        },
+        "2025": {
+          "deforestation": 285,
+          "population": 738772,
+          "unemployment": 5.1,
+          "wildfires": 1539
+        },
+        "2026": {
+          "deforestation": 286,
+          "population": 761012
+        }
+      }
+    },
+    "PA": {
+      "name": "Pará",
+      "code": 15,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 6990
+        },
+        "1989": {
+          "deforestation": 5750
+        },
+        "1990": {
+          "deforestation": 4890
+        },
+        "1991": {
+          "deforestation": 3780
+        },
+        "1992": {
+          "deforestation": 3787
+        },
+        "1993": {
+          "deforestation": 4284
+        },
+        "1994": {
+          "deforestation": 4284
+        },
+        "1995": {
+          "deforestation": 7845
+        },
+        "1996": {
+          "deforestation": 6135
+        },
+        "1997": {
+          "deforestation": 4139
+        },
+        "1998": {
+          "deforestation": 5829
+        },
+        "1999": {
+          "deforestation": 5111
+        },
+        "2000": {
+          "deforestation": 6671
+        },
+        "2001": {
+          "deforestation": 5237,
+          "population": 6341736
+        },
+        "2002": {
+          "deforestation": 7510,
+          "population": 6453683
+        },
+        "2003": {
+          "deforestation": 7145,
+          "population": 6574993,
+          "wildfires": 53040
+        },
+        "2004": {
+          "deforestation": 8870,
+          "population": 6850181,
+          "wildfires": 74214
+        },
+        "2005": {
+          "deforestation": 5899,
+          "population": 6970586,
+          "wildfires": 71477
+        },
+        "2006": {
+          "deforestation": 5659,
+          "population": 7110465,
+          "wildfires": 55840
+        },
+        "2007": {
+          "deforestation": 5526,
+          "wildfires": 68491
+        },
+        "2008": {
+          "deforestation": 5607,
+          "population": 7321490,
+          "wildfires": 48449
+        },
+        "2009": {
+          "deforestation": 4281,
+          "population": 7431020,
+          "wildfires": 41664
+        },
+        "2010": {
+          "deforestation": 3770,
+          "wildfires": 57196
+        },
+        "2011": {
+          "deforestation": 3008,
+          "population": 7688593,
+          "wildfires": 26563
+        },
+        "2012": {
+          "deforestation": 1741,
+          "population": 7777543,
+          "unemployment": 7.3,
+          "wildfires": 37221
+        },
+        "2013": {
+          "deforestation": 2346,
+          "population": 7969654,
+          "unemployment": 7.1,
+          "wildfires": 24046
+        },
+        "2014": {
+          "deforestation": 1887,
+          "population": 8073924,
+          "unemployment": 7.7,
+          "wildfires": 35526
+        },
+        "2015": {
+          "deforestation": 2153,
+          "population": 8175113,
+          "unemployment": 9.4,
+          "wildfires": 43164
+        },
+        "2016": {
+          "deforestation": 2992,
+          "population": 8272724,
+          "unemployment": 11.3,
+          "wildfires": 29724
+        },
+        "2017": {
+          "deforestation": 2433,
+          "population": 8366628,
+          "unemployment": 11.4,
+          "wildfires": 49770
+        },
+        "2018": {
+          "deforestation": 2744,
+          "population": 8513497,
+          "unemployment": 11.6,
+          "wildfires": 22080
+        },
+        "2019": {
+          "deforestation": 4172,
+          "population": 8602865,
+          "unemployment": 10.5,
+          "wildfires": 30165
+        },
+        "2020": {
+          "deforestation": 4899,
+          "population": 8690745,
+          "unemployment": 10.4,
+          "wildfires": 38603
+        },
+        "2021": {
+          "deforestation": 5238,
+          "population": 8777124,
+          "unemployment": 13,
+          "wildfires": 22876
+        },
+        "2022": {
+          "deforestation": 4162,
+          "unemployment": 9.7,
+          "wildfires": 41421
+        },
+        "2023": {
+          "deforestation": 3299,
+          "unemployment": 7.7,
+          "wildfires": 41715
+        },
+        "2024": {
+          "deforestation": 2395,
+          "population": 8664306,
+          "unemployment": 7.2,
+          "wildfires": 56070
+        },
+        "2025": {
+          "deforestation": 2064,
+          "population": 8711196,
+          "unemployment": 6.8,
+          "wildfires": 18367
+        },
+        "2026": {
+          "deforestation": 1130,
+          "population": 8756324
+        }
+      }
+    },
+    "AP": {
+      "name": "Amapá",
+      "code": 16,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 60
+        },
+        "1989": {
+          "deforestation": 130
+        },
+        "1990": {
+          "deforestation": 250
+        },
+        "1991": {
+          "deforestation": 410
+        },
+        "1992": {
+          "deforestation": 36
+        },
+        "1993": {
+          "deforestation": 0
+        },
+        "1994": {
+          "deforestation": 0
+        },
+        "1995": {
+          "deforestation": 9
+        },
+        "1996": {
+          "deforestation": 0
+        },
+        "1997": {
+          "deforestation": 18
+        },
+        "1998": {
+          "deforestation": 30
+        },
+        "1999": {
+          "deforestation": 0
+        },
+        "2000": {
+          "deforestation": 0
+        },
+        "2001": {
+          "deforestation": 7,
+          "population": 498735
+        },
+        "2002": {
+          "deforestation": 0,
+          "population": 516511
+        },
+        "2003": {
+          "deforestation": 25,
+          "population": 534835,
+          "wildfires": 2516
+        },
+        "2004": {
+          "deforestation": 46,
+          "population": 547400,
+          "wildfires": 3413
+        },
+        "2005": {
+          "deforestation": 33,
+          "population": 594587,
+          "wildfires": 2020
+        },
+        "2006": {
+          "deforestation": 30,
+          "population": 615715,
+          "wildfires": 1665
+        },
+        "2007": {
+          "deforestation": 39,
+          "wildfires": 1484
+        },
+        "2008": {
+          "deforestation": 100,
+          "population": 613166,
+          "wildfires": 2153
+        },
+        "2009": {
+          "deforestation": 70,
+          "population": 626609,
+          "wildfires": 2456
+        },
+        "2010": {
+          "deforestation": 53,
+          "wildfires": 1000
+        },
+        "2011": {
+          "deforestation": 66,
+          "population": 684309,
+          "wildfires": 1396
+        },
+        "2012": {
+          "deforestation": 27,
+          "population": 698602,
+          "unemployment": 13.3,
+          "wildfires": 2518
+        },
+        "2013": {
+          "deforestation": 23,
+          "population": 734996,
+          "unemployment": 12.5,
+          "wildfires": 1529
+        },
+        "2014": {
+          "deforestation": 31,
+          "population": 750912,
+          "unemployment": 12.6,
+          "wildfires": 1848
+        },
+        "2015": {
+          "deforestation": 25,
+          "population": 766679,
+          "unemployment": 10.9,
+          "wildfires": 2936
+        },
+        "2016": {
+          "deforestation": 17,
+          "population": 782295,
+          "unemployment": 16,
+          "wildfires": 2595
+        },
+        "2017": {
+          "deforestation": 24,
+          "population": 797722,
+          "unemployment": 17.3,
+          "wildfires": 1946
+        },
+        "2018": {
+          "deforestation": 24,
+          "population": 829494,
+          "unemployment": 20.7,
+          "wildfires": 1206
+        },
+        "2019": {
+          "deforestation": 32,
+          "population": 845731,
+          "unemployment": 16.3,
+          "wildfires": 1277
+        },
+        "2020": {
+          "deforestation": 24,
+          "population": 861773,
+          "unemployment": 16.9,
+          "wildfires": 750
+        },
+        "2021": {
+          "deforestation": 17,
+          "population": 877613,
+          "unemployment": 14.4,
+          "wildfires": 676
+        },
+        "2022": {
+          "deforestation": 14,
+          "unemployment": 13.7,
+          "wildfires": 990
+        },
+        "2023": {
+          "deforestation": 17,
+          "unemployment": 11.2,
+          "wildfires": 2552
+        },
+        "2024": {
+          "deforestation": 27,
+          "population": 802837,
+          "unemployment": 8.3,
+          "wildfires": 2014
+        },
+        "2025": {
+          "deforestation": 17,
+          "population": 806517,
+          "unemployment": 7.9,
+          "wildfires": 948
+        },
+        "2026": {
+          "deforestation": 8,
+          "population": 809953
+        }
+      }
+    },
+    "TO": {
+      "name": "Tocantins",
+      "code": 17,
+      "region": "Norte",
+      "years": {
+        "1988": {
+          "deforestation": 1650
+        },
+        "1989": {
+          "deforestation": 730
+        },
+        "1990": {
+          "deforestation": 580
+        },
+        "1991": {
+          "deforestation": 440
+        },
+        "1992": {
+          "deforestation": 409
+        },
+        "1993": {
+          "deforestation": 333
+        },
+        "1994": {
+          "deforestation": 333
+        },
+        "1995": {
+          "deforestation": 797
+        },
+        "1996": {
+          "deforestation": 320
+        },
+        "1997": {
+          "deforestation": 273
+        },
+        "1998": {
+          "deforestation": 576
+        },
+        "1999": {
+          "deforestation": 216
+        },
+        "2000": {
+          "deforestation": 244
+        },
+        "2001": {
+          "deforestation": 189,
+          "population": 1184895
+        },
+        "2002": {
+          "deforestation": 212,
+          "population": 1207014
+        },
+        "2003": {
+          "deforestation": 156,
+          "population": 1230181,
+          "wildfires": 12124
+        },
+        "2004": {
+          "deforestation": 158,
+          "population": 1262644,
+          "wildfires": 15147
+        },
+        "2005": {
+          "deforestation": 271,
+          "population": 1305728,
+          "wildfires": 16214
+        },
+        "2006": {
+          "deforestation": 124,
+          "population": 1332441,
+          "wildfires": 10299
+        },
+        "2007": {
+          "deforestation": 63,
+          "wildfires": 25389
+        },
+        "2008": {
+          "deforestation": 107,
+          "population": 1280513,
+          "wildfires": 10753
+        },
+        "2009": {
+          "deforestation": 61,
+          "population": 1292051,
+          "wildfires": 6428
+        },
+        "2010": {
+          "deforestation": 49,
+          "wildfires": 29100
+        },
+        "2011": {
+          "deforestation": 40,
+          "population": 1400892,
+          "wildfires": 10637
+        },
+        "2012": {
+          "deforestation": 52,
+          "population": 1417694,
+          "unemployment": 7.9,
+          "wildfires": 19044
+        },
+        "2013": {
+          "deforestation": 74,
+          "population": 1478164,
+          "unemployment": 7,
+          "wildfires": 9935
+        },
+        "2014": {
+          "deforestation": 50,
+          "population": 1496880,
+          "unemployment": 6.6,
+          "wildfires": 14075
+        },
+        "2015": {
+          "deforestation": 57,
+          "population": 1515126,
+          "unemployment": 9.7,
+          "wildfires": 15705
+        },
+        "2016": {
+          "deforestation": 58,
+          "population": 1532902,
+          "unemployment": 12.2,
+          "wildfires": 14494
+        },
+        "2017": {
+          "deforestation": 31,
+          "population": 1550194,
+          "unemployment": 10.9,
+          "wildfires": 15673
+        },
+        "2018": {
+          "deforestation": 25,
+          "population": 1555229,
+          "unemployment": 10.9,
+          "wildfires": 8033
+        },
+        "2019": {
+          "deforestation": 23,
+          "population": 1572866,
+          "unemployment": 11.9,
+          "wildfires": 13625
+        },
+        "2020": {
+          "deforestation": 25,
+          "population": 1590248,
+          "unemployment": 11.1,
+          "wildfires": 12093
+        },
+        "2021": {
+          "deforestation": 37,
+          "population": 1607363,
+          "unemployment": 14.2,
+          "wildfires": 10007
+        },
+        "2022": {
+          "deforestation": 27,
+          "unemployment": 7.7,
+          "wildfires": 12145
+        },
+        "2023": {
+          "deforestation": 32,
+          "unemployment": 5.8,
+          "wildfires": 9641
+        },
+        "2024": {
+          "deforestation": 32,
+          "population": 1577342,
+          "unemployment": 5.5,
+          "wildfires": 17251
+        },
+        "2025": {
+          "deforestation": 30,
+          "population": 1586859,
+          "unemployment": 4.7,
+          "wildfires": 11548
+        },
+        "2026": {
+          "deforestation": 8,
+          "population": 1595994
+        }
+      }
+    },
+    "MA": {
+      "name": "Maranhão",
+      "code": 21,
+      "region": "Nordeste",
+      "years": {
+        "1988": {
+          "deforestation": 2450
+        },
+        "1989": {
+          "deforestation": 1420
+        },
+        "1990": {
+          "deforestation": 1100
+        },
+        "1991": {
+          "deforestation": 670
+        },
+        "1992": {
+          "deforestation": 1135
+        },
+        "1993": {
+          "deforestation": 372
+        },
+        "1994": {
+          "deforestation": 372
+        },
+        "1995": {
+          "deforestation": 1745
+        },
+        "1996": {
+          "deforestation": 1061
+        },
+        "1997": {
+          "deforestation": 409
+        },
+        "1998": {
+          "deforestation": 1012
+        },
+        "1999": {
+          "deforestation": 1230
+        },
+        "2000": {
+          "deforestation": 1065
+        },
+        "2001": {
+          "deforestation": 958,
+          "population": 5730467
+        },
+        "2002": {
+          "deforestation": 1085,
+          "population": 5803224
+        },
+        "2003": {
+          "deforestation": 993,
+          "population": 5873655,
+          "wildfires": 34548
+        },
+        "2004": {
+          "deforestation": 755,
+          "population": 6021504,
+          "wildfires": 33585
+        },
+        "2005": {
+          "deforestation": 922,
+          "population": 6103327,
+          "wildfires": 33691
+        },
+        "2006": {
+          "deforestation": 674,
+          "population": 6184538,
+          "wildfires": 23302
+        },
+        "2007": {
+          "deforestation": 631,
+          "wildfires": 44765
+        },
+        "2008": {
+          "deforestation": 1271,
+          "population": 6305537,
+          "wildfires": 22122
+        },
+        "2009": {
+          "deforestation": 828,
+          "population": 6367138,
+          "wildfires": 19132
+        },
+        "2010": {
+          "deforestation": 712,
+          "wildfires": 36277
+        },
+        "2011": {
+          "deforestation": 396,
+          "population": 6645761,
+          "wildfires": 19315
+        },
+        "2012": {
+          "deforestation": 269,
+          "population": 6714314,
+          "unemployment": 7.9,
+          "wildfires": 34299
+        },
+        "2013": {
+          "deforestation": 403,
+          "population": 6794301,
+          "unemployment": 8.2,
+          "wildfires": 17455
+        },
+        "2014": {
+          "deforestation": 257,
+          "population": 6850884,
+          "unemployment": 7.6,
+          "wildfires": 24675
+        },
+        "2015": {
+          "deforestation": 209,
+          "population": 6904241,
+          "unemployment": 8.9,
+          "wildfires": 28436
+        },
+        "2016": {
+          "deforestation": 258,
+          "population": 6954036,
+          "unemployment": 12,
+          "wildfires": 21789
+        },
+        "2017": {
+          "deforestation": 265,
+          "population": 7000229,
+          "unemployment": 13.6,
+          "wildfires": 25576
+        },
+        "2018": {
+          "deforestation": 253,
+          "population": 7035055,
+          "unemployment": 14.7,
+          "wildfires": 13892
+        },
+        "2019": {
+          "deforestation": 237,
+          "population": 7075181,
+          "unemployment": 14.2,
+          "wildfires": 18521
+        },
+        "2020": {
+          "deforestation": 336,
+          "population": 7114598,
+          "unemployment": 15.8,
+          "wildfires": 16817
+        },
+        "2021": {
+          "deforestation": 350,
+          "population": 7153262,
+          "unemployment": 17.8,
+          "wildfires": 16077
+        },
+        "2022": {
+          "deforestation": 271,
+          "unemployment": 11.5,
+          "wildfires": 20224
+        },
+        "2023": {
+          "deforestation": 306,
+          "unemployment": 7.9,
+          "wildfires": 21113
+        },
+        "2024": {
+          "deforestation": 307,
+          "population": 7010960,
+          "unemployment": 7.2,
+          "wildfires": 22879
+        },
+        "2025": {
+          "deforestation": 210,
+          "population": 7018211,
+          "unemployment": 6.8,
+          "wildfires": 24300
+        },
+        "2026": {
+          "deforestation": 128,
+          "population": 7024557
+        }
+      }
+    },
+    "PI": {
+      "name": "Piauí",
+      "code": 22,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 2873010
+        },
+        "2002": {
+          "population": 2898223
+        },
+        "2003": {
+          "population": 2923725,
+          "wildfires": 10858
+        },
+        "2004": {
+          "population": 2974698,
+          "wildfires": 11186
+        },
+        "2005": {
+          "population": 3006885,
+          "wildfires": 11874
+        },
+        "2006": {
+          "population": 3036290,
+          "wildfires": 7867
+        },
+        "2007": {
+          "wildfires": 17978
+        },
+        "2008": {
+          "population": 3111881,
+          "wildfires": 6656
+        },
+        "2009": {
+          "population": 3145325,
+          "wildfires": 6541
+        },
+        "2010": {
+          "wildfires": 19192
+        },
+        "2011": {
+          "population": 3140328,
+          "wildfires": 11163
+        },
+        "2012": {
+          "population": 3160748,
+          "unemployment": 6,
+          "wildfires": 14537
+        },
+        "2013": {
+          "population": 3184166,
+          "unemployment": 7.4,
+          "wildfires": 6484
+        },
+        "2014": {
+          "population": 3194718,
+          "unemployment": 6,
+          "wildfires": 9210
+        },
+        "2015": {
+          "population": 3204028,
+          "unemployment": 8.2,
+          "wildfires": 13839
+        },
+        "2016": {
+          "population": 3212180,
+          "unemployment": 9.8,
+          "wildfires": 8303
+        },
+        "2017": {
+          "population": 3219257,
+          "unemployment": 12.2,
+          "wildfires": 7657
+        },
+        "2018": {
+          "population": 3264531,
+          "unemployment": 12.7,
+          "wildfires": 9431
+        },
+        "2019": {
+          "population": 3273227,
+          "unemployment": 12.3,
+          "wildfires": 10894
+        },
+        "2020": {
+          "population": 3281480,
+          "unemployment": 14.7,
+          "wildfires": 9317
+        },
+        "2021": {
+          "population": 3289290,
+          "unemployment": 13,
+          "wildfires": 12745
+        },
+        "2022": {
+          "unemployment": 10.1,
+          "wildfires": 10866
+        },
+        "2023": {
+          "unemployment": 9.8,
+          "wildfires": 12957
+        },
+        "2024": {
+          "population": 3375646,
+          "unemployment": 7.2,
+          "wildfires": 10587
+        },
+        "2025": {
+          "population": 3384547,
+          "unemployment": 9.3,
+          "wildfires": 11806
+        },
+        "2026": {
+          "population": 3392617
+        }
+      }
+    },
+    "CE": {
+      "name": "Ceará",
+      "code": 23,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 7547620
+        },
+        "2002": {
+          "population": 7654535
+        },
+        "2003": {
+          "population": 7758441,
+          "wildfires": 11626
+        },
+        "2004": {
+          "population": 7976563,
+          "wildfires": 10582
+        },
+        "2005": {
+          "population": 8097276,
+          "wildfires": 8524
+        },
+        "2006": {
+          "population": 8217085,
+          "wildfires": 6167
+        },
+        "2007": {
+          "wildfires": 7527
+        },
+        "2008": {
+          "population": 8450528,
+          "wildfires": 7631
+        },
+        "2009": {
+          "population": 8547809,
+          "wildfires": 5447
+        },
+        "2010": {
+          "wildfires": 4934
+        },
+        "2011": {
+          "population": 8530155,
+          "wildfires": 4798
+        },
+        "2012": {
+          "population": 8606005,
+          "unemployment": 7.8,
+          "wildfires": 4308
+        },
+        "2013": {
+          "population": 8778576,
+          "unemployment": 7.7,
+          "wildfires": 2831
+        },
+        "2014": {
+          "population": 8842791,
+          "unemployment": 7.1,
+          "wildfires": 2327
+        },
+        "2015": {
+          "population": 8904459,
+          "unemployment": 8.8,
+          "wildfires": 3158
+        },
+        "2016": {
+          "population": 8963663,
+          "unemployment": 11.9,
+          "wildfires": 4316
+        },
+        "2017": {
+          "population": 9020460,
+          "unemployment": 12.4,
+          "wildfires": 3486
+        },
+        "2018": {
+          "population": 9075649,
+          "unemployment": 11.6,
+          "wildfires": 3034
+        },
+        "2019": {
+          "population": 9132078,
+          "unemployment": 11.1,
+          "wildfires": 4304
+        },
+        "2020": {
+          "population": 9187103,
+          "unemployment": 13.4,
+          "wildfires": 3979
+        },
+        "2021": {
+          "population": 9240580,
+          "unemployment": 14,
+          "wildfires": 4379
+        },
+        "2022": {
+          "unemployment": 9.5,
+          "wildfires": 4136
+        },
+        "2023": {
+          "unemployment": 8.5,
+          "wildfires": 6808
+        },
+        "2024": {
+          "population": 9233656,
+          "unemployment": 7,
+          "wildfires": 7160
+        },
+        "2025": {
+          "population": 9268836,
+          "unemployment": 6.5,
+          "wildfires": 7852
+        },
+        "2026": {
+          "population": 9302211
+        }
+      }
+    },
+    "RN": {
+      "name": "Rio Grande do Norte",
+      "code": 24,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 2815244
+        },
+        "2002": {
+          "population": 2852784
+        },
+        "2003": {
+          "population": 2888058,
+          "wildfires": 1547
+        },
+        "2004": {
+          "population": 2962107,
+          "wildfires": 825
+        },
+        "2005": {
+          "population": 3003087,
+          "wildfires": 1001
+        },
+        "2006": {
+          "population": 3043760,
+          "wildfires": 734
+        },
+        "2007": {
+          "wildfires": 774
+        },
+        "2008": {
+          "population": 3106436,
+          "wildfires": 597
+        },
+        "2009": {
+          "population": 3137541,
+          "wildfires": 659
+        },
+        "2010": {
+          "wildfires": 628
+        },
+        "2011": {
+          "population": 3198657,
+          "wildfires": 464
+        },
+        "2012": {
+          "population": 3228198,
+          "unemployment": 10.8,
+          "wildfires": 432
+        },
+        "2013": {
+          "population": 3373959,
+          "unemployment": 10.8,
+          "wildfires": 250
+        },
+        "2014": {
+          "population": 3408510,
+          "unemployment": 11.1,
+          "wildfires": 317
+        },
+        "2015": {
+          "population": 3442175,
+          "unemployment": 11.6,
+          "wildfires": 402
+        },
+        "2016": {
+          "population": 3474998,
+          "unemployment": 13.5,
+          "wildfires": 378
+        },
+        "2017": {
+          "population": 3507003,
+          "unemployment": 14.5,
+          "wildfires": 351
+        },
+        "2018": {
+          "population": 3479010,
+          "unemployment": 12.8,
+          "wildfires": 456
+        },
+        "2019": {
+          "population": 3506853,
+          "unemployment": 13.1,
+          "wildfires": 730
+        },
+        "2020": {
+          "population": 3534165,
+          "unemployment": 16.3,
+          "wildfires": 664
+        },
+        "2021": {
+          "population": 3560903,
+          "unemployment": 15.6,
+          "wildfires": 563
+        },
+        "2022": {
+          "unemployment": 12,
+          "wildfires": 411
+        },
+        "2023": {
+          "unemployment": 10.9,
+          "wildfires": 579
+        },
+        "2024": {
+          "population": 3446071,
+          "unemployment": 8.7,
+          "wildfires": 624
+        },
+        "2025": {
+          "population": 3455236,
+          "unemployment": 8.1,
+          "wildfires": 639
+        },
+        "2026": {
+          "population": 3463737
+        }
+      }
+    },
+    "PB": {
+      "name": "Paraíba",
+      "code": 25,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 3468594
+        },
+        "2002": {
+          "population": 3494893
+        },
+        "2003": {
+          "population": 3518595,
+          "wildfires": 1562
+        },
+        "2004": {
+          "population": 3568350,
+          "wildfires": 1108
+        },
+        "2005": {
+          "population": 3595886,
+          "wildfires": 1004
+        },
+        "2006": {
+          "population": 3623215,
+          "wildfires": 1014
+        },
+        "2007": {
+          "wildfires": 987
+        },
+        "2008": {
+          "population": 3742604,
+          "wildfires": 867
+        },
+        "2009": {
+          "population": 3769977,
+          "wildfires": 1056
+        },
+        "2010": {
+          "wildfires": 956
+        },
+        "2011": {
+          "population": 3791315,
+          "wildfires": 942
+        },
+        "2012": {
+          "population": 3815171,
+          "unemployment": 9.6,
+          "wildfires": 548
+        },
+        "2013": {
+          "population": 3914421,
+          "unemployment": 9.2,
+          "wildfires": 306
+        },
+        "2014": {
+          "population": 3943885,
+          "unemployment": 8.1,
+          "wildfires": 395
+        },
+        "2015": {
+          "population": 3972202,
+          "unemployment": 9.6,
+          "wildfires": 540
+        },
+        "2016": {
+          "population": 3999415,
+          "unemployment": 11.1,
+          "wildfires": 708
+        },
+        "2017": {
+          "population": 4025558,
+          "unemployment": 10.2,
+          "wildfires": 363
+        },
+        "2018": {
+          "population": 3996496,
+          "unemployment": 10.5,
+          "wildfires": 759
+        },
+        "2019": {
+          "population": 4018127,
+          "unemployment": 12.6,
+          "wildfires": 1184
+        },
+        "2020": {
+          "population": 4039277,
+          "unemployment": 17.8,
+          "wildfires": 910
+        },
+        "2021": {
+          "population": 4059905,
+          "unemployment": 16.2,
+          "wildfires": 907
+        },
+        "2022": {
+          "unemployment": 12.5,
+          "wildfires": 800
+        },
+        "2023": {
+          "unemployment": 9.5,
+          "wildfires": 951
+        },
+        "2024": {
+          "population": 4145040,
+          "unemployment": 8.3,
+          "wildfires": 1074
+        },
+        "2025": {
+          "population": 4164468,
+          "unemployment": 6,
+          "wildfires": 1061
+        },
+        "2026": {
+          "population": 4182828
+        }
+      }
+    },
+    "PE": {
+      "name": "Pernambuco",
+      "code": 26,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 8008207
+        },
+        "2002": {
+          "population": 8084667
+        },
+        "2003": {
+          "population": 8161862,
+          "wildfires": 2770
+        },
+        "2004": {
+          "population": 8323911,
+          "wildfires": 2003
+        },
+        "2005": {
+          "population": 8413593,
+          "wildfires": 1811
+        },
+        "2006": {
+          "population": 8502603,
+          "wildfires": 1759
+        },
+        "2007": {
+          "wildfires": 2157
+        },
+        "2008": {
+          "population": 8734196,
+          "wildfires": 1620
+        },
+        "2009": {
+          "population": 8810256,
+          "wildfires": 1714
+        },
+        "2010": {
+          "wildfires": 1919
+        },
+        "2011": {
+          "population": 8864906,
+          "wildfires": 1722
+        },
+        "2012": {
+          "population": 8931028,
+          "unemployment": 9.3,
+          "wildfires": 1185
+        },
+        "2013": {
+          "population": 9208550,
+          "unemployment": 8.8,
+          "wildfires": 696
+        },
+        "2014": {
+          "population": 9277727,
+          "unemployment": 8.2,
+          "wildfires": 593
+        },
+        "2015": {
+          "population": 9345173,
+          "unemployment": 10.3,
+          "wildfires": 950
+        },
+        "2016": {
+          "population": 9410336,
+          "unemployment": 15.1,
+          "wildfires": 874
+        },
+        "2017": {
+          "population": 9473266,
+          "unemployment": 17,
+          "wildfires": 563
+        },
+        "2018": {
+          "population": 9496294,
+          "unemployment": 16.2,
+          "wildfires": 722
+        },
+        "2019": {
+          "population": 9557071,
+          "unemployment": 15.2,
+          "wildfires": 840
+        },
+        "2020": {
+          "population": 9616621,
+          "unemployment": 17.1,
+          "wildfires": 1017
+        },
+        "2021": {
+          "population": 9674793,
+          "unemployment": 20.2,
+          "wildfires": 1192
+        },
+        "2022": {
+          "unemployment": 16,
+          "wildfires": 1155
+        },
+        "2023": {
+          "unemployment": 13.5,
+          "wildfires": 1834
+        },
+        "2024": {
+          "population": 9539029,
+          "unemployment": 10.9,
+          "wildfires": 2057
+        },
+        "2025": {
+          "population": 9562007,
+          "unemployment": 8.7,
+          "wildfires": 2335
+        },
+        "2026": {
+          "population": 9583176
+        }
+      }
+    },
+    "AL": {
+      "name": "Alagoas",
+      "code": 27,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 2856629
+        },
+        "2002": {
+          "population": 2887535
+        },
+        "2003": {
+          "population": 2917664,
+          "wildfires": 373
+        },
+        "2004": {
+          "population": 2980910,
+          "wildfires": 233
+        },
+        "2005": {
+          "population": 3015912,
+          "wildfires": 292
+        },
+        "2006": {
+          "population": 3050652,
+          "wildfires": 268
+        },
+        "2007": {
+          "wildfires": 262
+        },
+        "2008": {
+          "population": 3127560,
+          "wildfires": 409
+        },
+        "2009": {
+          "population": 3156108,
+          "wildfires": 360
+        },
+        "2010": {
+          "wildfires": 299
+        },
+        "2011": {
+          "population": 3143384,
+          "wildfires": 267
+        },
+        "2012": {
+          "population": 3165472,
+          "unemployment": 11.4,
+          "wildfires": 377
+        },
+        "2013": {
+          "population": 3300935,
+          "unemployment": 10.4,
+          "wildfires": 201
+        },
+        "2014": {
+          "population": 3321730,
+          "unemployment": 9.9,
+          "wildfires": 165
+        },
+        "2015": {
+          "population": 3340932,
+          "unemployment": 11.5,
+          "wildfires": 460
+        },
+        "2016": {
+          "population": 3358963,
+          "unemployment": 14.5,
+          "wildfires": 388
+        },
+        "2017": {
+          "population": 3375823,
+          "unemployment": 17.4,
+          "wildfires": 129
+        },
+        "2018": {
+          "population": 3322820,
+          "unemployment": 16.6,
+          "wildfires": 201
+        },
+        "2019": {
+          "population": 3337357,
+          "unemployment": 14.4,
+          "wildfires": 232
+        },
+        "2020": {
+          "population": 3351543,
+          "unemployment": 19.5,
+          "wildfires": 159
+        },
+        "2021": {
+          "population": 3365351,
+          "unemployment": 18.8,
+          "wildfires": 173
+        },
+        "2022": {
+          "unemployment": 12,
+          "wildfires": 140
+        },
+        "2023": {
+          "unemployment": 9.2,
+          "wildfires": 227
+        },
+        "2024": {
+          "population": 3220104,
+          "unemployment": 7.6,
+          "wildfires": 285
+        },
+        "2025": {
+          "population": 3220848,
+          "unemployment": 8.3,
+          "wildfires": 228
+        },
+        "2026": {
+          "population": 3221128
+        }
+      }
+    },
+    "SE": {
+      "name": "Sergipe",
+      "code": 28,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 1817301
+        },
+        "2002": {
+          "population": 1846039
+        },
+        "2003": {
+          "population": 1874613,
+          "wildfires": 468
+        },
+        "2004": {
+          "population": 1934596,
+          "wildfires": 288
+        },
+        "2005": {
+          "population": 1967791,
+          "wildfires": 293
+        },
+        "2006": {
+          "population": 2000738,
+          "wildfires": 226
+        },
+        "2007": {
+          "wildfires": 191
+        },
+        "2008": {
+          "population": 1999374,
+          "wildfires": 313
+        },
+        "2009": {
+          "population": 2019679,
+          "wildfires": 253
+        },
+        "2010": {
+          "wildfires": 165
+        },
+        "2011": {
+          "population": 2089819,
+          "wildfires": 231
+        },
+        "2012": {
+          "population": 2110867,
+          "unemployment": 10.3,
+          "wildfires": 251
+        },
+        "2013": {
+          "population": 2195662,
+          "unemployment": 10.2,
+          "wildfires": 174
+        },
+        "2014": {
+          "population": 2219574,
+          "unemployment": 9,
+          "wildfires": 89
+        },
+        "2015": {
+          "population": 2242937,
+          "unemployment": 9.2,
+          "wildfires": 241
+        },
+        "2016": {
+          "population": 2265779,
+          "unemployment": 12.2,
+          "wildfires": 134
+        },
+        "2017": {
+          "population": 2288116,
+          "unemployment": 14.5,
+          "wildfires": 77
+        },
+        "2018": {
+          "population": 2278308,
+          "unemployment": 16.6,
+          "wildfires": 140
+        },
+        "2019": {
+          "population": 2298696,
+          "unemployment": 15.6,
+          "wildfires": 81
+        },
+        "2020": {
+          "population": 2318822,
+          "unemployment": 19.7,
+          "wildfires": 77
+        },
+        "2021": {
+          "population": 2338474,
+          "unemployment": 20.7,
+          "wildfires": 132
+        },
+        "2022": {
+          "unemployment": 13.2,
+          "wildfires": 85
+        },
+        "2023": {
+          "unemployment": 11.5,
+          "wildfires": 151
+        },
+        "2024": {
+          "population": 2291077,
+          "unemployment": 9,
+          "wildfires": 190
+        },
+        "2025": {
+          "population": 2299425,
+          "unemployment": 7.9,
+          "wildfires": 157
+        },
+        "2026": {
+          "population": 2307255
+        }
+      }
+    },
+    "BA": {
+      "name": "Bahia",
+      "code": 29,
+      "region": "Nordeste",
+      "years": {
+        "2001": {
+          "population": 13214114
+        },
+        "2002": {
+          "population": 13323212
+        },
+        "2003": {
+          "population": 13435612,
+          "wildfires": 19584
+        },
+        "2004": {
+          "population": 13682074,
+          "wildfires": 18983
+        },
+        "2005": {
+          "population": 13815334,
+          "wildfires": 18447
+        },
+        "2006": {
+          "population": 13950146,
+          "wildfires": 10218
+        },
+        "2007": {
+          "wildfires": 29468
+        },
+        "2008": {
+          "population": 14502563,
+          "wildfires": 20781
+        },
+        "2009": {
+          "population": 14637364,
+          "wildfires": 8956
+        },
+        "2010": {
+          "wildfires": 17063
+        },
+        "2011": {
+          "population": 14097534,
+          "wildfires": 13136
+        },
+        "2012": {
+          "population": 14175341,
+          "unemployment": 11.4,
+          "wildfires": 16896
+        },
+        "2013": {
+          "population": 15044137,
+          "unemployment": 11.5,
+          "wildfires": 7231
+        },
+        "2014": {
+          "population": 15126371,
+          "unemployment": 9.7,
+          "wildfires": 7190
+        },
+        "2015": {
+          "population": 15203334,
+          "unemployment": 11.3,
+          "wildfires": 16513
+        },
+        "2016": {
+          "population": 15276566,
+          "unemployment": 16.2,
+          "wildfires": 6311
+        },
+        "2017": {
+          "population": 15344447,
+          "unemployment": 16.7,
+          "wildfires": 6450
+        },
+        "2018": {
+          "population": 14812617,
+          "unemployment": 16.6,
+          "wildfires": 4956
+        },
+        "2019": {
+          "population": 14873064,
+          "unemployment": 16.3,
+          "wildfires": 7371
+        },
+        "2020": {
+          "population": 14930634,
+          "unemployment": 20.2,
+          "wildfires": 7912
+        },
+        "2021": {
+          "population": 14985284,
+          "unemployment": 21.3,
+          "wildfires": 14359
+        },
+        "2022": {
+          "unemployment": 15,
+          "wildfires": 9820
+        },
+        "2023": {
+          "unemployment": 13.2,
+          "wildfires": 11917
+        },
+        "2024": {
+          "population": 14850513,
+          "unemployment": 10.8,
+          "wildfires": 9160
+        },
+        "2025": {
+          "population": 14870907,
+          "unemployment": 8.7,
+          "wildfires": 12089
+        },
+        "2026": {
+          "population": 14889472
+        }
+      }
+    },
+    "MG": {
+      "name": "Minas Gerais",
+      "code": 31,
+      "region": "Sudeste",
+      "years": {
+        "2001": {
+          "population": 18127096
+        },
+        "2002": {
+          "population": 18343517
+        },
+        "2003": {
+          "population": 18553312,
+          "wildfires": 19426
+        },
+        "2004": {
+          "population": 18993720,
+          "wildfires": 13229
+        },
+        "2005": {
+          "population": 19237450,
+          "wildfires": 13702
+        },
+        "2006": {
+          "population": 19479356,
+          "wildfires": 8832
+        },
+        "2007": {
+          "wildfires": 22514
+        },
+        "2008": {
+          "population": 19850060,
+          "wildfires": 11888
+        },
+        "2009": {
+          "population": 20033665,
+          "wildfires": 4936
+        },
+        "2010": {
+          "wildfires": 13766
+        },
+        "2011": {
+          "population": 19728701,
+          "wildfires": 11766
+        },
+        "2012": {
+          "population": 19855332,
+          "unemployment": 6.7,
+          "wildfires": 10108
+        },
+        "2013": {
+          "population": 20593356,
+          "unemployment": 7,
+          "wildfires": 5387
+        },
+        "2014": {
+          "population": 20734097,
+          "unemployment": 6.7,
+          "wildfires": 11337
+        },
+        "2015": {
+          "population": 20869101,
+          "unemployment": 8.8,
+          "wildfires": 9490
+        },
+        "2016": {
+          "population": 20997560,
+          "unemployment": 11.3,
+          "wildfires": 6482
+        },
+        "2017": {
+          "population": 21119536,
+          "unemployment": 12.2,
+          "wildfires": 8383
+        },
+        "2018": {
+          "population": 21040662,
+          "unemployment": 10.8,
+          "wildfires": 4627
+        },
+        "2019": {
+          "population": 21168791,
+          "unemployment": 10.3,
+          "wildfires": 9999
+        },
+        "2020": {
+          "population": 21292666,
+          "unemployment": 12.7,
+          "wildfires": 8737
+        },
+        "2021": {
+          "population": 21411923,
+          "unemployment": 12.2,
+          "wildfires": 12110
+        },
+        "2022": {
+          "unemployment": 7.7,
+          "wildfires": 7790
+        },
+        "2023": {
+          "unemployment": 5.8,
+          "wildfires": 6498
+        },
+        "2024": {
+          "population": 21322691,
+          "unemployment": 5.1,
+          "wildfires": 11787
+        },
+        "2025": {
+          "population": 21393441,
+          "unemployment": 4.6,
+          "wildfires": 8716
+        },
+        "2026": {
+          "population": 21460311
+        }
+      }
+    },
+    "ES": {
+      "name": "Espírito Santo",
+      "code": 32,
+      "region": "Sudeste",
+      "years": {
+        "2001": {
+          "population": 3155016
+        },
+        "2002": {
+          "population": 3201722
+        },
+        "2003": {
+          "population": 3250219,
+          "wildfires": 976
+        },
+        "2004": {
+          "population": 3352024,
+          "wildfires": 267
+        },
+        "2005": {
+          "population": 3408365,
+          "wildfires": 199
+        },
+        "2006": {
+          "population": 3464285,
+          "wildfires": 431
+        },
+        "2007": {
+          "wildfires": 757
+        },
+        "2008": {
+          "population": 3453646,
+          "wildfires": 412
+        },
+        "2009": {
+          "population": 3487199,
+          "wildfires": 239
+        },
+        "2010": {
+          "wildfires": 295
+        },
+        "2011": {
+          "population": 3547055,
+          "wildfires": 364
+        },
+        "2012": {
+          "population": 3578067,
+          "unemployment": 7.4,
+          "wildfires": 384
+        },
+        "2013": {
+          "population": 3839366,
+          "unemployment": 6.8,
+          "wildfires": 275
+        },
+        "2014": {
+          "population": 3885049,
+          "unemployment": 7.1,
+          "wildfires": 296
+        },
+        "2015": {
+          "population": 3929911,
+          "unemployment": 9,
+          "wildfires": 940
+        },
+        "2016": {
+          "population": 3973697,
+          "unemployment": 12.4,
+          "wildfires": 599
+        },
+        "2017": {
+          "population": 4016356,
+          "unemployment": 13,
+          "wildfires": 187
+        },
+        "2018": {
+          "population": 3972388,
+          "unemployment": 11,
+          "wildfires": 205
+        },
+        "2019": {
+          "population": 4018650,
+          "unemployment": 10.3,
+          "wildfires": 622
+        },
+        "2020": {
+          "population": 4064052,
+          "unemployment": 12.9,
+          "wildfires": 401
+        },
+        "2021": {
+          "population": 4108508,
+          "unemployment": 12.7,
+          "wildfires": 549
+        },
+        "2022": {
+          "unemployment": 8.6,
+          "wildfires": 474
+        },
+        "2023": {
+          "unemployment": 5.7,
+          "wildfires": 543
+        },
+        "2024": {
+          "population": 4102129,
+          "unemployment": 3.9,
+          "wildfires": 662
+        },
+        "2025": {
+          "population": 4126854,
+          "unemployment": 3.3,
+          "wildfires": 385
+        },
+        "2026": {
+          "population": 4150692
+        }
+      }
+    },
+    "RJ": {
+      "name": "Rio de Janeiro",
+      "code": 33,
+      "region": "Sudeste",
+      "years": {
+        "2001": {
+          "population": 14558545
+        },
+        "2002": {
+          "population": 14724475
+        },
+        "2003": {
+          "population": 14879118,
+          "wildfires": 1111
+        },
+        "2004": {
+          "population": 15203750,
+          "wildfires": 750
+        },
+        "2005": {
+          "population": 15383407,
+          "wildfires": 687
+        },
+        "2006": {
+          "population": 15561720,
+          "wildfires": 1172
+        },
+        "2007": {
+          "wildfires": 1369
+        },
+        "2008": {
+          "population": 15872362,
+          "wildfires": 590
+        },
+        "2009": {
+          "population": 16010429,
+          "wildfires": 422
+        },
+        "2010": {
+          "wildfires": 1137
+        },
+        "2011": {
+          "population": 16112678,
+          "wildfires": 1101
+        },
+        "2012": {
+          "population": 16231365,
+          "unemployment": 7.5,
+          "wildfires": 551
+        },
+        "2013": {
+          "population": 16369179,
+          "unemployment": 6.9,
+          "wildfires": 392
+        },
+        "2014": {
+          "population": 16461173,
+          "unemployment": 6.8,
+          "wildfires": 1283
+        },
+        "2015": {
+          "population": 16550024,
+          "unemployment": 8.6,
+          "wildfires": 542
+        },
+        "2016": {
+          "population": 16635996,
+          "unemployment": 12.3,
+          "wildfires": 677
+        },
+        "2017": {
+          "population": 16718956,
+          "unemployment": 14.8,
+          "wildfires": 959
+        },
+        "2018": {
+          "population": 17159960,
+          "unemployment": 14.8,
+          "wildfires": 246
+        },
+        "2019": {
+          "population": 17264943,
+          "unemployment": 14.7,
+          "wildfires": 712
+        },
+        "2020": {
+          "population": 17366189,
+          "unemployment": 17.7,
+          "wildfires": 693
+        },
+        "2021": {
+          "population": 17463349,
+          "unemployment": 18.1,
+          "wildfires": 502
+        },
+        "2022": {
+          "unemployment": 13.3,
+          "wildfires": 747
+        },
+        "2023": {
+          "unemployment": 10.1,
+          "wildfires": 404
+        },
+        "2024": {
+          "population": 17219679,
+          "unemployment": 9.3,
+          "wildfires": 1200
+        },
+        "2025": {
+          "population": 17223547,
+          "unemployment": 7.6,
+          "wildfires": 512
+        },
+        "2026": {
+          "population": 17225410
+        }
+      }
+    },
+    "SP": {
+      "name": "São Paulo",
+      "code": 35,
+      "region": "Sudeste",
+      "years": {
+        "2001": {
+          "population": 37630106
+        },
+        "2002": {
+          "population": 38177742
+        },
+        "2003": {
+          "population": 38709320,
+          "wildfires": 5597
+        },
+        "2004": {
+          "population": 39825226,
+          "wildfires": 4333
+        },
+        "2005": {
+          "population": 40442795,
+          "wildfires": 3832
+        },
+        "2006": {
+          "population": 41055734,
+          "wildfires": 5367
+        },
+        "2007": {
+          "wildfires": 4476
+        },
+        "2008": {
+          "population": 41011638,
+          "wildfires": 2796
+        },
+        "2009": {
+          "population": 41384039,
+          "wildfires": 1763
+        },
+        "2010": {
+          "wildfires": 7291
+        },
+        "2011": {
+          "population": 41587182,
+          "wildfires": 4183
+        },
+        "2012": {
+          "population": 41901219,
+          "unemployment": 7.2,
+          "wildfires": 2662
+        },
+        "2013": {
+          "population": 43663669,
+          "unemployment": 7.5,
+          "wildfires": 2388
+        },
+        "2014": {
+          "population": 44035304,
+          "unemployment": 7.4,
+          "wildfires": 4484
+        },
+        "2015": {
+          "population": 44396484,
+          "unemployment": 10.1,
+          "wildfires": 1808
+        },
+        "2016": {
+          "population": 44749699,
+          "unemployment": 12.4,
+          "wildfires": 3186
+        },
+        "2017": {
+          "population": 45094866,
+          "unemployment": 13.5,
+          "wildfires": 3902
+        },
+        "2018": {
+          "population": 45538936,
+          "unemployment": 13.2,
+          "wildfires": 3019
+        },
+        "2019": {
+          "population": 45919049,
+          "unemployment": 12.4,
+          "wildfires": 3074
+        },
+        "2020": {
+          "population": 46289333,
+          "unemployment": 14,
+          "wildfires": 6123
+        },
+        "2021": {
+          "population": 46649132,
+          "unemployment": 14.4,
+          "wildfires": 5469
+        },
+        "2022": {
+          "unemployment": 9.1,
+          "wildfires": 1599
+        },
+        "2023": {
+          "unemployment": 7.5,
+          "wildfires": 1666
+        },
+        "2024": {
+          "population": 45973194,
+          "unemployment": 6.2,
+          "wildfires": 8712
+        },
+        "2025": {
+          "population": 46081801,
+          "unemployment": 5,
+          "wildfires": 2376
+        },
+        "2026": {
+          "population": 46179008
+        }
+      }
+    },
+    "PR": {
+      "name": "Paraná",
+      "code": 41,
+      "region": "Sul",
+      "years": {
+        "2001": {
+          "population": 9694709
+        },
+        "2002": {
+          "population": 9798006
+        },
+        "2003": {
+          "population": 9906866,
+          "wildfires": 10866
+        },
+        "2004": {
+          "population": 10135388,
+          "wildfires": 7132
+        },
+        "2005": {
+          "population": 10261856,
+          "wildfires": 5023
+        },
+        "2006": {
+          "population": 10387378,
+          "wildfires": 5880
+        },
+        "2007": {
+          "wildfires": 4998
+        },
+        "2008": {
+          "population": 10590171,
+          "wildfires": 3662
+        },
+        "2009": {
+          "population": 10686247,
+          "wildfires": 3025
+        },
+        "2010": {
+          "wildfires": 3398
+        },
+        "2011": {
+          "population": 10512349,
+          "wildfires": 3388
+        },
+        "2012": {
+          "population": 10577755,
+          "unemployment": 5,
+          "wildfires": 2668
+        },
+        "2013": {
+          "population": 10997465,
+          "unemployment": 4.3,
+          "wildfires": 2531
+        },
+        "2014": {
+          "population": 11081692,
+          "unemployment": 3.9,
+          "wildfires": 2233
+        },
+        "2015": {
+          "population": 11163018,
+          "unemployment": 6,
+          "wildfires": 2087
+        },
+        "2016": {
+          "population": 11242720,
+          "unemployment": 8.2,
+          "wildfires": 4151
+        },
+        "2017": {
+          "population": 11320892,
+          "unemployment": 8.9,
+          "wildfires": 3592
+        },
+        "2018": {
+          "population": 11348937,
+          "unemployment": 8.3,
+          "wildfires": 2511
+        },
+        "2019": {
+          "population": 11433957,
+          "unemployment": 8.3,
+          "wildfires": 3314
+        },
+        "2020": {
+          "population": 11516840,
+          "unemployment": 9.7,
+          "wildfires": 3519
+        },
+        "2021": {
+          "population": 11597484,
+          "unemployment": 8.9,
+          "wildfires": 3698
+        },
+        "2022": {
+          "unemployment": 6,
+          "wildfires": 1771
+        },
+        "2023": {
+          "unemployment": 4.8,
+          "wildfires": 1439
+        },
+        "2024": {
+          "population": 11824665,
+          "unemployment": 4.1,
+          "wildfires": 2704
+        },
+        "2025": {
+          "population": 11890517,
+          "unemployment": 3.6,
+          "wildfires": 1812
+        },
+        "2026": {
+          "population": 11952456
+        }
+      }
+    },
+    "SC": {
+      "name": "Santa Catarina",
+      "code": 42,
+      "region": "Sul",
+      "years": {
+        "2001": {
+          "population": 5448736
+        },
+        "2002": {
+          "population": 5527707
+        },
+        "2003": {
+          "population": 5607233,
+          "wildfires": 7648
+        },
+        "2004": {
+          "population": 5774178,
+          "wildfires": 5030
+        },
+        "2005": {
+          "population": 5866568,
+          "wildfires": 3582
+        },
+        "2006": {
+          "population": 5958266,
+          "wildfires": 4986
+        },
+        "2007": {
+          "wildfires": 2689
+        },
+        "2008": {
+          "population": 6052587,
+          "wildfires": 2245
+        },
+        "2009": {
+          "population": 6118743,
+          "wildfires": 2121
+        },
+        "2010": {
+          "wildfires": 2163
+        },
+        "2011": {
+          "population": 6317054,
+          "wildfires": 1772
+        },
+        "2012": {
+          "population": 6362734,
+          "unemployment": 3.4,
+          "wildfires": 1820
+        },
+        "2013": {
+          "population": 6634254,
+          "unemployment": 3.4,
+          "wildfires": 1663
+        },
+        "2014": {
+          "population": 6727148,
+          "unemployment": 3,
+          "wildfires": 1180
+        },
+        "2015": {
+          "population": 6819190,
+          "unemployment": 4.4,
+          "wildfires": 906
+        },
+        "2016": {
+          "population": 6910553,
+          "unemployment": 6.5,
+          "wildfires": 2561
+        },
+        "2017": {
+          "population": 7001161,
+          "unemployment": 7.4,
+          "wildfires": 2005
+        },
+        "2018": {
+          "population": 7075494,
+          "unemployment": 6.3,
+          "wildfires": 1417
+        },
+        "2019": {
+          "population": 7164788,
+          "unemployment": 6.3,
+          "wildfires": 1804
+        },
+        "2020": {
+          "population": 7252502,
+          "unemployment": 6.5,
+          "wildfires": 2425
+        },
+        "2021": {
+          "population": 7338473,
+          "unemployment": 5.2,
+          "wildfires": 2351
+        },
+        "2022": {
+          "unemployment": 3.9,
+          "wildfires": 1360
+        },
+        "2023": {
+          "unemployment": 3.5,
+          "wildfires": 1341
+        },
+        "2024": {
+          "population": 8058441,
+          "unemployment": 3,
+          "wildfires": 1801
+        },
+        "2025": {
+          "population": 8187029,
+          "unemployment": 2.3,
+          "wildfires": 1478
+        },
+        "2026": {
+          "population": 8312759
+        }
+      }
+    },
+    "RS": {
+      "name": "Rio Grande do Sul",
+      "code": 43,
+      "region": "Sul",
+      "years": {
+        "2001": {
+          "population": 10309819
+        },
+        "2002": {
+          "population": 10408540
+        },
+        "2003": {
+          "population": 10510992,
+          "wildfires": 6132
+        },
+        "2004": {
+          "population": 10726063,
+          "wildfires": 4729
+        },
+        "2005": {
+          "population": 10845087,
+          "wildfires": 2867
+        },
+        "2006": {
+          "population": 10963219,
+          "wildfires": 4116
+        },
+        "2007": {
+          "wildfires": 2822
+        },
+        "2008": {
+          "population": 10855228,
+          "wildfires": 2360
+        },
+        "2009": {
+          "population": 10914128,
+          "wildfires": 2988
+        },
+        "2010": {
+          "wildfires": 2515
+        },
+        "2011": {
+          "population": 10733030,
+          "wildfires": 1979
+        },
+        "2012": {
+          "population": 10768025,
+          "unemployment": 5.4,
+          "wildfires": 2322
+        },
+        "2013": {
+          "population": 11164043,
+          "unemployment": 5,
+          "wildfires": 1547
+        },
+        "2014": {
+          "population": 11207274,
+          "unemployment": 5.5,
+          "wildfires": 2104
+        },
+        "2015": {
+          "population": 11247972,
+          "unemployment": 6.3,
+          "wildfires": 1278
+        },
+        "2016": {
+          "population": 11286500,
+          "unemployment": 8.1,
+          "wildfires": 3527
+        },
+        "2017": {
+          "population": 11322895,
+          "unemployment": 8.5,
+          "wildfires": 2218
+        },
+        "2018": {
+          "population": 11329605,
+          "unemployment": 8.3,
+          "wildfires": 1615
+        },
+        "2019": {
+          "population": 11377239,
+          "unemployment": 7.8,
+          "wildfires": 3196
+        },
+        "2020": {
+          "population": 11422973,
+          "unemployment": 9.3,
+          "wildfires": 3612
+        },
+        "2021": {
+          "population": 11466630,
+          "unemployment": 8.8,
+          "wildfires": 2445
+        },
+        "2022": {
+          "unemployment": 6.4,
+          "wildfires": 1635
+        },
+        "2023": {
+          "unemployment": 5.4,
+          "wildfires": 1825
+        },
+        "2024": {
+          "population": 11229915,
+          "unemployment": 5.2,
+          "wildfires": 1572
+        },
+        "2025": {
+          "population": 11233263,
+          "unemployment": 4,
+          "wildfires": 1620
+        },
+        "2026": {
+          "population": 11233317
+        }
+      }
+    },
+    "MS": {
+      "name": "Mato Grosso do Sul",
+      "code": 50,
+      "region": "Centro-Oeste",
+      "years": {
+        "2001": {
+          "population": 2111036
+        },
+        "2002": {
+          "population": 2140624
+        },
+        "2003": {
+          "population": 2169688,
+          "wildfires": 5612
+        },
+        "2004": {
+          "population": 2227794,
+          "wildfires": 8616
+        },
+        "2005": {
+          "population": 2264468,
+          "wildfires": 12904
+        },
+        "2006": {
+          "population": 2297981,
+          "wildfires": 5244
+        },
+        "2007": {
+          "wildfires": 11139
+        },
+        "2008": {
+          "population": 2336060,
+          "wildfires": 4830
+        },
+        "2009": {
+          "population": 2360498,
+          "wildfires": 6313
+        },
+        "2010": {
+          "wildfires": 7356
+        },
+        "2011": {
+          "population": 2477542,
+          "wildfires": 3731
+        },
+        "2012": {
+          "population": 2500365,
+          "unemployment": 6.1,
+          "wildfires": 7428
+        },
+        "2013": {
+          "population": 2587269,
+          "unemployment": 4.6,
+          "wildfires": 3615
+        },
+        "2014": {
+          "population": 2619657,
+          "unemployment": 4.1,
+          "wildfires": 2214
+        },
+        "2015": {
+          "population": 2651235,
+          "unemployment": 6.6,
+          "wildfires": 4617
+        },
+        "2016": {
+          "population": 2682386,
+          "unemployment": 7,
+          "wildfires": 6373
+        },
+        "2017": {
+          "population": 2713147,
+          "unemployment": 9.6,
+          "wildfires": 5737
+        },
+        "2018": {
+          "population": 2748023,
+          "unemployment": 8.1,
+          "wildfires": 2380
+        },
+        "2019": {
+          "population": 2778986,
+          "unemployment": 7.9,
+          "wildfires": 11653
+        },
+        "2020": {
+          "population": 2809394,
+          "unemployment": 9.5,
+          "wildfires": 12080
+        },
+        "2021": {
+          "population": 2839188,
+          "unemployment": 9.5,
+          "wildfires": 9377
+        },
+        "2022": {
+          "unemployment": 5,
+          "wildfires": 2368
+        },
+        "2023": {
+          "unemployment": 4.7,
+          "wildfires": 4529
+        },
+        "2024": {
+          "population": 2901895,
+          "unemployment": 3.9,
+          "wildfires": 13041
+        },
+        "2025": {
+          "population": 2924631,
+          "unemployment": 3,
+          "wildfires": 1844
+        },
+        "2026": {
+          "population": 2946317
+        }
+      }
+    },
+    "MT": {
+      "name": "Mato Grosso",
+      "code": 51,
+      "region": "Centro-Oeste",
+      "years": {
+        "1988": {
+          "deforestation": 5140
+        },
+        "1989": {
+          "deforestation": 5960
+        },
+        "1990": {
+          "deforestation": 4020
+        },
+        "1991": {
+          "deforestation": 2840
+        },
+        "1992": {
+          "deforestation": 4674
+        },
+        "1993": {
+          "deforestation": 6220
+        },
+        "1994": {
+          "deforestation": 6220
+        },
+        "1995": {
+          "deforestation": 10391
+        },
+        "1996": {
+          "deforestation": 6543
+        },
+        "1997": {
+          "deforestation": 5271
+        },
+        "1998": {
+          "deforestation": 6466
+        },
+        "1999": {
+          "deforestation": 6963
+        },
+        "2000": {
+          "deforestation": 6369
+        },
+        "2001": {
+          "deforestation": 7703,
+          "population": 2560584
+        },
+        "2002": {
+          "deforestation": 7892,
+          "population": 2604742
+        },
+        "2003": {
+          "deforestation": 10405,
+          "population": 2651335,
+          "wildfires": 70560
+        },
+        "2004": {
+          "deforestation": 11814,
+          "population": 2742646,
+          "wildfires": 97012
+        },
+        "2005": {
+          "deforestation": 7145,
+          "population": 2803274,
+          "wildfires": 72104
+        },
+        "2006": {
+          "deforestation": 4333,
+          "population": 2856999,
+          "wildfires": 43479
+        },
+        "2007": {
+          "deforestation": 2678,
+          "wildfires": 79968
+        },
+        "2008": {
+          "deforestation": 3258,
+          "population": 2957735,
+          "wildfires": 29448
+        },
+        "2009": {
+          "deforestation": 1049,
+          "population": 3001692,
+          "wildfires": 15059
+        },
+        "2010": {
+          "deforestation": 871,
+          "wildfires": 59013
+        },
+        "2011": {
+          "deforestation": 1120,
+          "population": 3075936,
+          "wildfires": 17371
+        },
+        "2012": {
+          "deforestation": 757,
+          "population": 3115336,
+          "unemployment": 5.1,
+          "wildfires": 27953
+        },
+        "2013": {
+          "deforestation": 1139,
+          "population": 3182113,
+          "unemployment": 4.4,
+          "wildfires": 18554
+        },
+        "2014": {
+          "deforestation": 1075,
+          "population": 3224357,
+          "unemployment": 4.2,
+          "wildfires": 24955
+        },
+        "2015": {
+          "deforestation": 1601,
+          "population": 3265486,
+          "unemployment": 6.2,
+          "wildfires": 27741
+        },
+        "2016": {
+          "deforestation": 1489,
+          "population": 3305531,
+          "unemployment": 9.6,
+          "wildfires": 27305
+        },
+        "2017": {
+          "deforestation": 1561,
+          "population": 3344544,
+          "unemployment": 8.8,
+          "wildfires": 30911
+        },
+        "2018": {
+          "deforestation": 1490,
+          "population": 3441998,
+          "unemployment": 7.8,
+          "wildfires": 18032
+        },
+        "2019": {
+          "deforestation": 1702,
+          "population": 3484466,
+          "unemployment": 8.2,
+          "wildfires": 31169
+        },
+        "2020": {
+          "deforestation": 1779,
+          "population": 3526220,
+          "unemployment": 9.6,
+          "wildfires": 47708
+        },
+        "2021": {
+          "deforestation": 2213,
+          "population": 3567234,
+          "unemployment": 9.4,
+          "wildfires": 22520
+        },
+        "2022": {
+          "deforestation": 1927,
+          "unemployment": 4,
+          "wildfires": 29039
+        },
+        "2023": {
+          "deforestation": 2048,
+          "unemployment": 3.4,
+          "wildfires": 21723
+        },
+        "2024": {
+          "deforestation": 1257,
+          "population": 3836399,
+          "unemployment": 2.7,
+          "wildfires": 50551
+        },
+        "2025": {
+          "deforestation": 1593,
+          "population": 3893659,
+          "unemployment": 2.2,
+          "wildfires": 11061
+        },
+        "2026": {
+          "deforestation": 849,
+          "population": 3950330
+        }
+      }
+    },
+    "GO": {
+      "name": "Goiás",
+      "code": 52,
+      "region": "Centro-Oeste",
+      "years": {
+        "2001": {
+          "population": 5116462
+        },
+        "2002": {
+          "population": 5210335
+        },
+        "2003": {
+          "population": 5306459,
+          "wildfires": 6874
+        },
+        "2004": {
+          "population": 5508245,
+          "wildfires": 9012
+        },
+        "2005": {
+          "population": 5619917,
+          "wildfires": 6128
+        },
+        "2006": {
+          "population": 5730753,
+          "wildfires": 4387
+        },
+        "2007": {
+          "wildfires": 12639
+        },
+        "2008": {
+          "population": 5844995,
+          "wildfires": 5240
+        },
+        "2009": {
+          "population": 5926300,
+          "wildfires": 2920
+        },
+        "2010": {
+          "wildfires": 13419
+        },
+        "2011": {
+          "population": 6080716,
+          "wildfires": 5766
+        },
+        "2012": {
+          "population": 6154996,
+          "unemployment": 5,
+          "wildfires": 6031
+        },
+        "2013": {
+          "population": 6434048,
+          "unemployment": 5.6,
+          "wildfires": 3050
+        },
+        "2014": {
+          "population": 6523222,
+          "unemployment": 6.1,
+          "wildfires": 5897
+        },
+        "2015": {
+          "population": 6610681,
+          "unemployment": 7.5,
+          "wildfires": 6107
+        },
+        "2016": {
+          "population": 6695855,
+          "unemployment": 10.7,
+          "wildfires": 4912
+        },
+        "2017": {
+          "population": 6778772,
+          "unemployment": 11.1,
+          "wildfires": 6428
+        },
+        "2018": {
+          "population": 6921161,
+          "unemployment": 9.2,
+          "wildfires": 3110
+        },
+        "2019": {
+          "population": 7018354,
+          "unemployment": 10.8,
+          "wildfires": 7160
+        },
+        "2020": {
+          "population": 7113540,
+          "unemployment": 13.2,
+          "wildfires": 6008
+        },
+        "2021": {
+          "population": 7206589,
+          "unemployment": 11.9,
+          "wildfires": 6020
+        },
+        "2022": {
+          "unemployment": 7.8,
+          "wildfires": 4796
+        },
+        "2023": {
+          "unemployment": 5.9,
+          "wildfires": 3160
+        },
+        "2024": {
+          "population": 7350483,
+          "unemployment": 5.4,
+          "wildfires": 6362
+        },
+        "2025": {
+          "population": 7423629,
+          "unemployment": 4.6,
+          "wildfires": 4878
+        },
+        "2026": {
+          "population": 7495033
+        }
+      }
+    },
+    "DF": {
+      "name": "Distrito Federal",
+      "code": 53,
+      "region": "Centro-Oeste",
+      "years": {
+        "2001": {
+          "population": 2097447
+        },
+        "2002": {
+          "population": 2145839
+        },
+        "2003": {
+          "population": 2189789,
+          "wildfires": 161
+        },
+        "2004": {
+          "population": 2282049,
+          "wildfires": 312
+        },
+        "2005": {
+          "population": 2333108,
+          "wildfires": 140
+        },
+        "2006": {
+          "population": 2383784,
+          "wildfires": 140
+        },
+        "2007": {
+          "wildfires": 485
+        },
+        "2008": {
+          "population": 2557159,
+          "wildfires": 201
+        },
+        "2009": {
+          "population": 2606885,
+          "wildfires": 99
+        },
+        "2010": {
+          "wildfires": 613
+        },
+        "2011": {
+          "population": 2609998,
+          "wildfires": 270
+        },
+        "2012": {
+          "population": 2648532,
+          "unemployment": 8.9,
+          "wildfires": 169
+        },
+        "2013": {
+          "population": 2789761,
+          "unemployment": 8.9,
+          "wildfires": 105
+        },
+        "2014": {
+          "population": 2852372,
+          "unemployment": 9.7,
+          "wildfires": 241
+        },
+        "2015": {
+          "population": 2914830,
+          "unemployment": 10.4,
+          "wildfires": 155
+        },
+        "2016": {
+          "population": 2977216,
+          "unemployment": 12,
+          "wildfires": 229
+        },
+        "2017": {
+          "population": 3039444,
+          "unemployment": 12.4,
+          "wildfires": 287
+        },
+        "2018": {
+          "population": 2974703,
+          "unemployment": 12.3,
+          "wildfires": 88
+        },
+        "2019": {
+          "population": 3015268,
+          "unemployment": 13.4,
+          "wildfires": 213
+        },
+        "2020": {
+          "population": 3055149,
+          "unemployment": 14.1,
+          "wildfires": 196
+        },
+        "2021": {
+          "population": 3094325,
+          "unemployment": 14.7,
+          "wildfires": 259
+        },
+        "2022": {
+          "unemployment": 11.4,
+          "wildfires": 251
+        },
+        "2023": {
+          "unemployment": 10.2,
+          "wildfires": 89
+        },
+        "2024": {
+          "population": 2982818,
+          "unemployment": 9.7,
+          "wildfires": 349
+        },
+        "2025": {
+          "population": 2996899,
+          "unemployment": 7.5,
+          "wildfires": 234
+        },
+        "2026": {
+          "population": 3009996
+        }
+      }
+    }
+  }
+}
