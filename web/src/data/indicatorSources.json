@@ -1,0 +1,579 @@
+{
+  "gdp": {
+    "publisher": "Banco Mundial",
+    "series": "NY.GDP.MKTP.CD",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NY.GDP.MKTP.CD",
+      "globalAverage": true
+    }
+  },
+  "gdp_capita": {
+    "publisher": "Banco Mundial",
+    "series": "NY.GDP.PCAP.CD",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NY.GDP.PCAP.CD",
+      "globalAverage": true
+    }
+  },
+  "gdp_growth": {
+    "publisher": "Banco Mundial",
+    "series": "NY.GDP.MKTP.KD.ZG",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "globalAverage": true
+    }
+  },
+  "exports_gdp": {
+    "publisher": "Banco Mundial",
+    "series": "NE.EXP.GNFS.ZS",
+    "url": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NE.EXP.GNFS.ZS",
+      "globalAverage": true
+    }
+  },
+  "imports_gdp": {
+    "publisher": "Banco Mundial",
+    "series": "NE.IMP.GNFS.ZS",
+    "url": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NE.IMP.GNFS.ZS",
+      "globalAverage": true
+    }
+  },
+  "population": {
+    "publisher": "Banco Mundial",
+    "series": "SP.POP.TOTL",
+    "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SP.POP.TOTL",
+      "globalAverage": true
+    }
+  },
+  "life_expectancy": {
+    "publisher": "Banco Mundial",
+    "series": "SP.DYN.LE00.IN",
+    "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SP.DYN.LE00.IN",
+      "globalAverage": true
+    }
+  },
+  "literacy": {
+    "publisher": "Banco Mundial",
+    "series": "SE.ADT.LITR.ZS",
+    "url": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SE.ADT.LITR.ZS",
+      "globalAverage": true
+    }
+  },
+  "gov_edu_expenditure": {
+    "publisher": "Banco Mundial",
+    "series": "SE.XPD.TOTL.GD.ZS",
+    "url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SE.XPD.TOTL.GD.ZS",
+      "globalAverage": true
+    }
+  },
+  "health_expenditure": {
+    "publisher": "Banco Mundial",
+    "series": "SH.XPD.CHEX.GD.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "globalAverage": true
+    }
+  },
+  "physicians": {
+    "publisher": "Banco Mundial",
+    "series": "SH.MED.PHYS.ZS",
+    "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SH.MED.PHYS.ZS",
+      "globalAverage": true
+    }
+  },
+  "under5_mortality": {
+    "publisher": "Banco Mundial",
+    "series": "SH.DYN.MORT",
+    "url": "https://data.worldbank.org/indicator/SH.DYN.MORT?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SH.DYN.MORT",
+      "globalAverage": true
+    }
+  },
+  "renewable_energy": {
+    "publisher": "Banco Mundial",
+    "series": "EG.FEC.RNEW.ZS",
+    "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "globalAverage": true
+    }
+  },
+  "forest_area": {
+    "publisher": "Banco Mundial",
+    "series": "AG.LND.FRST.ZS",
+    "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "AG.LND.FRST.ZS",
+      "globalAverage": true
+    }
+  },
+  "unemployment": {
+    "publisher": "Banco Mundial",
+    "series": "SL.UEM.TOTL.ZS",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SL.UEM.TOTL.ZS",
+      "globalAverage": true
+    }
+  },
+  "gini": {
+    "publisher": "Banco Mundial",
+    "series": "SI.POV.GINI",
+    "url": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SI.POV.GINI",
+      "globalAverage": true
+    }
+  },
+  "income_share_20": {
+    "publisher": "Banco Mundial",
+    "series": "SI.DST.FRST.20",
+    "url": "https://data.worldbank.org/indicator/SI.DST.FRST.20?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SI.DST.FRST.20"
+    }
+  },
+  "poverty_3dollar": {
+    "publisher": "Banco Mundial",
+    "series": "SI.POV.DDAY",
+    "url": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "SI.POV.DDAY",
+      "globalAverage": true
+    }
+  },
+  "homicides": {
+    "publisher": "Banco Mundial",
+    "series": "VC.IHR.PSRC.P5",
+    "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "VC.IHR.PSRC.P5",
+      "globalAverage": true
+    }
+  },
+  "military_expenditure": {
+    "publisher": "Banco Mundial",
+    "series": "MS.MIL.XPND.GD.ZS",
+    "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "MS.MIL.XPND.GD.ZS",
+      "globalAverage": true
+    }
+  },
+  "external_debt": {
+    "publisher": "Banco Mundial",
+    "series": "DT.DOD.DECT.CD",
+    "url": "https://data.worldbank.org/indicator/DT.DOD.DECT.CD?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "DT.DOD.DECT.CD"
+    }
+  },
+  "inflation": {
+    "publisher": "IBGE",
+    "series": "SIDRA tabela 1737 — IPCA acumulado em 12 meses (dezembro)",
+    "url": "https://sidra.ibge.gov.br/tabela/1737",
+    "update": {
+      "provider": "sidra_ipca",
+      "globalAverage": {
+        "provider": "worldbank",
+        "code": "FP.CPI.TOTL.ZG"
+      }
+    }
+  },
+  "selic_rate": {
+    "publisher": "Banco Central do Brasil",
+    "series": "SGS 432 — Meta Selic definida pelo Copom (valor em 31/dez)",
+    "url": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
+    "update": {
+      "provider": "bcb",
+      "code": 432,
+      "aggregation": "last"
+    }
+  },
+  "brl_to_usd": {
+    "publisher": "Banco Central do Brasil",
+    "series": "SGS 1 — Dólar americano PTAX venda (último dia útil do ano)",
+    "url": "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario",
+    "update": {
+      "provider": "bcb",
+      "code": 1,
+      "aggregation": "last",
+      "fromYear": 1994
+    }
+  },
+  "public_debt_gross": {
+    "publisher": "Banco Central do Brasil",
+    "series": "SGS 13762 — Dívida bruta do governo geral, % do PIB (dezembro)",
+    "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+    "update": {
+      "provider": "bcb",
+      "code": 13762,
+      "aggregation": "last"
+    }
+  },
+  "co2": {
+    "publisher": "Our World in Data — Global Carbon Project",
+    "series": "owid-co2-data — coluna \"co2\"",
+    "url": "https://ourworldindata.org/profile/co2/brazil",
+    "update": {
+      "provider": "owid",
+      "column": "co2"
+    }
+  },
+  "co2_per_capita": {
+    "publisher": "Our World in Data — Global Carbon Project",
+    "series": "owid-co2-data — coluna \"co2_per_capita\"",
+    "url": "https://ourworldindata.org/profile/co2/brazil",
+    "update": {
+      "provider": "owid",
+      "column": "co2_per_capita",
+      "globalAverage": true
+    }
+  },
+  "hdi": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"hdi\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "hdi",
+      "globalAverage": true
+    }
+  },
+  "eys": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"eys\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "eys"
+    }
+  },
+  "mys": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"mys\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "mys"
+    }
+  },
+  "gnipc": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"gnipc\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "gnipc"
+    }
+  },
+  "gdi": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"gdi\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "gdi"
+    }
+  },
+  "hdi_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"hdi_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "hdi_f"
+    }
+  },
+  "eys_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"eys_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "eys_f"
+    }
+  },
+  "mys_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"mys_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "mys_f"
+    }
+  },
+  "gni_pc_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"gni_pc_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "gni_pc_f"
+    }
+  },
+  "hdi_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"hdi_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "hdi_m"
+    }
+  },
+  "eys_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"eys_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "eys_m"
+    }
+  },
+  "mys_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"mys_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "mys_m"
+    }
+  },
+  "gni_pc_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"gni_pc_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "gni_pc_m"
+    }
+  },
+  "ihdi": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"ihdi\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "ihdi"
+    }
+  },
+  "coef_ineq": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"coef_ineq\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "coef_ineq"
+    }
+  },
+  "loss": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"loss\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "loss"
+    }
+  },
+  "ineq_le": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"ineq_le\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "ineq_le"
+    }
+  },
+  "ineq_edu": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"ineq_edu\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "ineq_edu"
+    }
+  },
+  "ineq_inc": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"ineq_inc\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "ineq_inc"
+    }
+  },
+  "gii": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"gii\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "gii"
+    }
+  },
+  "mmr": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"mmr\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "mmr"
+    }
+  },
+  "abr": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"abr\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "abr"
+    }
+  },
+  "se_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"se_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "se_f"
+    }
+  },
+  "se_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"se_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "se_m"
+    }
+  },
+  "pr_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"pr_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "pr_f"
+    }
+  },
+  "pr_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"pr_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "pr_m"
+    }
+  },
+  "lfpr_f": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"lfpr_f\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "lfpr_f"
+    }
+  },
+  "lfpr_m": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"lfpr_m\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "lfpr_m"
+    }
+  },
+  "phdi": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"phdi\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "phdi"
+    }
+  },
+  "diff_hdi_phdi": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"diff_hdi_phdi\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "diff_hdi_phdi"
+    }
+  },
+  "mf": {
+    "publisher": "PNUD/ONU — Relatório de Desenvolvimento Humano",
+    "series": "HDR Composite indices — coluna \"mf\"",
+    "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "update": {
+      "provider": "hdr",
+      "column": "mf"
+    }
+  },
+  "amazon_deforestation": {
+    "publisher": "INPE — PRODES",
+    "series": "Taxa anual de desmatamento — Amazônia Legal",
+    "url": "https://terrabrasilis.dpi.inpe.br/app/dashboard/deforestation/biomes/legal_amazon/rates",
+    "update": {
+      "provider": "manual",
+      "reason": "TerraBrasilis não oferece API estável para a taxa anual consolidada."
+    }
+  },
+  "wildfires": {
+    "publisher": "INPE — Programa Queimadas",
+    "series": "Focos de queimadas por ano — Brasil",
+    "url": "https://data.inpe.br/queimadas/estatisticas/?tipo=paises&item=brasil",
+    "update": {
+      "provider": "manual",
+      "reason": "Estatísticas do Programa Queimadas são publicadas em painel, sem API estável."
+    }
+  },
+  "homeless_cadunico": {
+    "publisher": "MDS — CadÚnico, VIS Data",
+    "series": "Pessoas em situação de rua inscritas no CadÚnico (dezembro)",
+    "url": "https://visdata.mds.gov.br/vis/",
+    "update": {
+      "provider": "manual",
+      "reason": "VIS Data é um painel sem API pública documentada."
+    }
+  }
+}
