@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { indicatorSlug } from '../data/chartConfig';
 import { dataService } from '../services/dataService';
 import { ToggleOption } from '../types';
+import SourceLink from './SourceLink';
 
 interface IndicatorDataTableProps {
   category: string;
@@ -43,7 +44,7 @@ export default function IndicatorDataTable({ category, indicators }: IndicatorDa
                   </td>
                   <td className="whitespace-nowrap px-3 py-2">{displayValue(row.value)}</td>
                   <td className="whitespace-nowrap px-3 py-2">{displayValue(row.globalAverage)}</td>
-                  <td className="max-w-sm px-3 py-2 text-white/70">{row.source || 'Não informada'}</td>
+                  <td className="max-w-sm px-3 py-2 text-white/70"><SourceLink indicatorKey={indicator.key} /></td>
                 </tr>
               )),
             )}

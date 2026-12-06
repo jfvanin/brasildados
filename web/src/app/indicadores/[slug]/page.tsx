@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import SourceLink from '../../../components/SourceLink';
 import { notFound } from 'next/navigation';
 import { getIndicatorBySlug, INDICATOR_CATALOG } from '../../../data/chartConfig';
 import { dataService } from '../../../services/dataService';
@@ -60,7 +61,7 @@ export default async function IndicatorPage({ params }: IndicatorPageProps) {
           <p className="mt-4 max-w-3xl text-lg text-white/80">
             Consulte a série histórica anual de {indicator.title}, com dados disponíveis entre {series[0]?.year} e {series.at(-1)?.year}.
           </p>
-          <p className="mt-3 text-sm text-white/70"><strong>Fonte:</strong> {indicator.source || 'Não informada'}</p>
+          <p className="mt-3 text-sm text-white/70"><strong>Fonte:</strong> <SourceLink indicatorKey={indicator.key} /></p>
           <a className="mt-4 inline-flex rounded-lg bg-brazil-yellow-400 px-4 py-2 text-sm font-semibold text-brazil-navy hover:bg-brazil-yellow-300" href={`/indicadores/${indicator.slug}/dados.csv`} download>
             Baixar dados em CSV
           </a>

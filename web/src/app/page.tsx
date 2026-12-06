@@ -6,7 +6,7 @@ import { dataCatalogSchema, jsonLdGraph, organizationSchema, websiteSchema } fro
 export const dynamic = 'force-dynamic';
 
 interface HomeProps {
-  searchParams: Promise<{ inicio?: string | string[]; fim?: string | string[] }>;
+  searchParams: Promise<{ inicio?: string | string[]; fim?: string | string[]; marcos?: string | string[] }>;
 }
 
 const parseYear = (value: string | string[] | undefined) => {
@@ -28,7 +28,7 @@ export default async function Home({ searchParams }: HomeProps) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
-      <Dashboard initialYearRange={initialYearRange} />
+      <Dashboard initialYearRange={initialYearRange} initialShowMilestones={[query.marcos].flat()[0] === '1'} />
     </>
   );
 }

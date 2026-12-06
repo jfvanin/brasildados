@@ -19,6 +19,26 @@
   - There are still some TODOs to make the process fully shareable and reproducible.
   - For now, the current setup works for the dashboard's needs, but improvements are planned.
 
+## Data Sources & Automatic Updates
+
+- Every indicator is mapped to the **exact official series** it comes from in `web/src/data/indicatorSources.json`
+  (publisher, series code and a verification link). The site shows this link next to each chart, in the data
+  tables and on the indicator pages, so anyone can check the number at the source.
+- `scripts-to-fill-data/update_data.mjs` refreshes `dados_brasil.json` straight from the official APIs:
+  World Bank, IBGE (SIDRA), Banco Central (SGS), UNDP (HDR) and Our World in Data / Global Carbon Project.
+  It never deletes values, only touches years already present in the JSON, and prints a Markdown report
+  of new values, revisions (flagging changes above 5%) and failures.
+  ```bash
+  node scripts-to-fill-data/update_data.mjs --dry-run   # preview only
+  node scripts-to-fill-data/update_data.mjs             # apply
+  ```
+- The GitHub Action `.github/workflows/update-data.yml` runs it every Monday (or manually) and opens a PR with
+  the report for human review. Requires *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*.
+- Still manual (no stable API): Amazon deforestation (INPE PRODES), wildfires (INPE Queimadas) and homeless
+  population (CadÚnico/VIS Data). New years (which need government info) are also added manually.
+- Institutional milestones shown on the charts live in `web/src/data/milestones.ts`; each one must link to the
+  official legal text.
+
 ## How to Run the Project
 
 1. Install dependencies:
