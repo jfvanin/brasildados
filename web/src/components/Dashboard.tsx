@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
+import brazilOutline from '../data/brazilOutline.json';
 import { dataService } from '../services/dataService';
 import { ToggleOption, YearRange } from '../types';
 import ToggleSection from './ToggleSection';
@@ -13,6 +14,8 @@ import IndicatorDataTable from './IndicatorDataTable';
 import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
+
+const SHORTCUT_CLASS = 'group flex min-h-[88px] w-full items-center gap-4 rounded-2xl border border-white/20 px-5 py-4 shadow-2xl backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brazil-navy';
 
 interface DashboardProps { initialYearRange: YearRange; initialShowMilestones?: boolean }
 
@@ -124,11 +127,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           <h2 className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed">
             Visualização interativa de indicadores econômicos, sociais e ambientais do Brasil
           </h2>
-          <div className="mt-4 flex items-center justify-center gap-4">
-            <button className="text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
-            <span className="text-white/30" aria-hidden="true">·</span>
-            <Link href="/estados" className="text-white/70 hover:text-white transition-colors underline">Dados por estado</Link>
-          </div>
+          <button className="mt-4 text-white/70 hover:text-white transition-colors underline" onClick={() => setDisplayAbout(!displayAbout)}>Entenda</button>
             <div
               className={`px-2 text-white/70 text-xs sm:text-sm max-w-[800px] mx-auto transition-all duration-700 ease-in-out overflow-hidden ${displayAbout ? 'max-h-[800px] opacity-100' : 'max-h-0 opacity-0'}`}
             >
@@ -190,22 +189,38 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           </div>
         </div>
 
-        <div className="mb-8 sm:mb-12 fade-in">
+        {/* Atalhos: comparativo (nesta página, rola para baixo) e dados por estado (outra página) */}
+        <nav aria-label="Atalhos" className="mb-8 sm:mb-12 grid gap-3 px-3 sm:px-0 md:grid-cols-2 md:gap-4 fade-in">
           <button
             type="button"
             onClick={handleScrollToComparison}
-            className="group flex min-h-[72px] w-full flex-col items-center justify-center bg-green-500/70 px-4 py-3 text-center shadow-2xl backdrop-blur-sm transition-all duration-200 hover:bg-green-500/85 rounded-2xl border border-white/20 focus:outline-none focus:ring-2 focus:ring-brazil-yellow-400 focus:ring-offset-2 focus:ring-offset-brazil-navy"
-            aria-label="Ir para o comparativo por governo"
+            className={`${SHORTCUT_CLASS} bg-green-600/80 hover:bg-green-600 text-white`}
           >
-            <span className="text-lg font-medium leading-tight text-white/95">
-              Compare resultados por governo
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/15" aria-hidden="true">
+              {/* barras comparando períodos */}
+              <svg viewBox="0 0 24 24" className="h-7 w-7" fill="currentColor"><rect x="3" y="11" width="4" height="9" rx="1" /><rect x="10" y="5" width="4" height="15" rx="1" /><rect x="17" y="8" width="4" height="12" rx="1" /></svg>
             </span>
-            <span className="relative mt-6 block h-2 w-20" aria-hidden="true">
-              <span className="absolute left-1/2 top-1 h-1 w-8 origin-right -translate-x-full rotate-45 rounded-full bg-white/90 transition-transform duration-200 group-hover:translate-y-0.5" />
-              <span className="absolute left-1/2 top-1 h-1 w-8 origin-left rotate-[-45deg] rounded-full bg-white/90 transition-transform duration-200 group-hover:translate-y-0.5" />
+            <span className="flex-1 text-left">
+              <span className="block text-lg font-semibold leading-tight">Compare resultados por governo</span>
+              <span className="mt-1 block text-sm text-white/80">Como cada indicador mudou em cada mandato</span>
             </span>
+            <span className="text-2xl transition-transform duration-200 group-hover:translate-y-1" aria-hidden="true">↓</span>
           </button>
-        </div>
+
+          <Link
+            href="/estados"
+            className={`${SHORTCUT_CLASS} bg-brazil-yellow-400/90 hover:bg-brazil-yellow-400 text-brazil-navy`}
+          >
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brazil-navy/10" aria-hidden="true">
+              <svg viewBox={brazilOutline.viewBox} className="h-9 w-9" fill="currentColor"><path d={brazilOutline.d} /></svg>
+            </span>
+            <span className="flex-1 text-left">
+              <span className="block text-lg font-semibold leading-tight">Explore os dados por estado</span>
+              <span className="mt-1 block text-sm text-brazil-navy/75">Mapa e ranking das 27 UFs</span>
+            </span>
+            <span className="text-2xl transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </Link>
+        </nav>
 
         {/* Charts */}
         {chartConfigs.map((config, chartIndex) => (

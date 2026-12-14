@@ -5,7 +5,7 @@ import { jsonLdGraph, organizationSchema, SITE_URL } from '../../lib/seo';
 
 export const dynamic = 'force-dynamic';
 
-const DESCRIPTION = 'Compare os 27 estados brasileiros em mapa e ranking: população, taxa de desocupação, desmatamento (PRODES) e focos de queimadas, com link para a série oficial do IBGE e do INPE.';
+const DESCRIPTION = 'Compare os 27 estados brasileiros em mapa e ranking: população, taxa de desocupação, taxa de homicídios, desmatamento (PRODES) e focos de queimadas, com link para a série oficial do IBGE, do INPE e do Ministério da Saúde.';
 
 export const metadata: Metadata = {
   title: 'Dados por estado',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/estados' },
   openGraph: { title: 'Dados por estado | BrasilDados', description: DESCRIPTION, url: '/estados' },
   twitter: { title: 'Dados por estado | BrasilDados', description: DESCRIPTION, card: 'summary_large_image', images: ['/img/brasil_dados.jpg'] },
-  keywords: ['dados por estado', 'estados brasileiros', 'ranking dos estados', 'população por estado', 'desemprego por estado', 'desmatamento por estado', 'queimadas por estado'],
+  keywords: ['dados por estado', 'estados brasileiros', 'ranking dos estados', 'população por estado', 'desemprego por estado', 'homicídios por estado', 'taxa de homicídios por estado', 'desmatamento por estado', 'queimadas por estado'],
 };
 
 interface StatesPageProps {

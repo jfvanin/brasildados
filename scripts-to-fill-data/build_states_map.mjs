@@ -8,6 +8,9 @@
  * Roda uma vez (ou quando o IBGE mudar a malha); o site nunca busca a malha em tempo de execução.
  * Projeção equiretangular com correção de cos(latitude média), suficiente para um mapa temático.
  *
+ * Também gera web/src/data/brazilOutline.json: contorno do país em baixa resolução (ícone da página inicial),
+ * a partir da mesma API (malha do país, sem divisão por UF).
+ *
  * Uso: node scripts-to-fill-data/build_states_map.mjs
  */
 import fs from 'node:fs';
@@ -56,3 +59,22 @@ for (const f of geo.features) {
 const out = { source: SOURCE, viewBox: `0 0 ${WIDTH} ${height}`, states };
 fs.writeFileSync(OUT_FILE, `${JSON.stringify(out, null, 1)}\n`);
 console.log(`✅ ${path.relative(process.cwd(), OUT_FILE)} — ${Object.keys(states).length} UFs, ${(fs.statSync(OUT_FILE).size / 1024).toFixed(0)} KB`);
+
+// Contorno do país para o ícone do botão "Dados por estado" (só o maior polígono, ~3 KB)
+const OUTLINE_FILE = path.join(__dirname, '../web/src/data/brazilOutline.json');
+const OUTLINE_SOURCE = 'https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo+json&qualidade=minima';
+const outlineRes = await fetch(OUTLINE_SOURCE, { headers: { Accept: 'application/vnd.geo+json' }, signal: AbortSignal.timeout(90_000) });
+if (!outlineRes.ok) throw new Error(`HTTP ${outlineRes.status} em ${OUTLINE_SOURCE}`);
+const country = await outlineRes.json();
+const ICON = 48;
+const iconScale = ICON / Math.max((maxX - minX) * k, maxY - minY);
+const mainRing = country.features.flatMap(rings).sort((a, b) => b.length - a.length)[0];
+const iconPts = [];
+for (const [lon, lat] of mainRing) {
+  const pt = [Math.round((lon - minX) * k * iconScale * 2) / 2, Math.round((maxY - lat) * iconScale * 2) / 2];
+  const last = iconPts.at(-1);
+  if (!last || last[0] !== pt[0] || last[1] !== pt[1]) iconPts.push(pt);
+}
+const outline = { source: OUTLINE_SOURCE, viewBox: `0 0 ${ICON} ${ICON}`, d: `M${iconPts.map(pt => pt.join(',')).join('L')}Z` };
+fs.writeFileSync(OUTLINE_FILE, `${JSON.stringify(outline)}\n`);
+console.log(`✅ ${path.relative(process.cwd(), OUTLINE_FILE)} — ${iconPts.length} pontos, ${(fs.statSync(OUTLINE_FILE).size / 1024).toFixed(1)} KB`);

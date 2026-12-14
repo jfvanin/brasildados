@@ -93,6 +93,21 @@ const INDICATORS = {
     },
     update: { provider: 'prodes' },
   },
+  homicides: {
+    title: 'Taxa de homicídios',
+    unit: 'por 100 mil hab.',
+    decimals: 1,
+    description: 'Vítimas de homicídios intencionais por 100 mil habitantes (indicador ODS 16.1.1): óbitos por agressão registrados no Sistema de Informações sobre Mortalidade (SIM) do Ministério da Saúde, divididos pela população do IBGE.',
+    interpretation: 'Conta óbitos por agressão (CID-10 X85–Y09 e sequelas, Y87.1) registrados em atestados de óbito, independentemente de haver inquérito policial. Por isso difere de estatísticas policiais e também da série nacional do painel principal (Banco Mundial/UNODC, outra metodologia). No início dos anos 2000 a qualidade do registro de óbitos variava muito entre estados (muitas mortes ficavam com causa mal definida), então parte da alta observada em alguns estados nesse período reflete melhora no registro. Os anos mais recentes do SIM podem ser revisados pelo Ministério da Saúde.',
+    aggregateLabel: 'Brasil',
+    coverage: 'all',
+    source: {
+      publisher: 'Ministério da Saúde (SIM) e IBGE — Indicadores ODS',
+      series: 'SIDRA tabela 6606, variável 13532 (Taxa de vítimas de homicídios intencionais, ODS 16.1.1)',
+      url: 'https://sidra.ibge.gov.br/tabela/6606',
+    },
+    update: { provider: 'sidra', table: 6606, variable: 13532 },
+  },
   wildfires: {
     title: 'Focos de queimadas',
     unit: 'focos',

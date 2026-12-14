@@ -86,7 +86,7 @@ export default function StatesDashboard({ initialIndicator, initialYear, initial
           </nav>
           <h1 className="text-3xl md:text-5xl font-bold">Dados por estado</h1>
           <p className="mt-3 max-w-3xl text-white/80">
-            Poucos indicadores, direto das fontes oficiais (IBGE e INPE), para comparar as 27 unidades da federação.
+            Poucos indicadores, direto das fontes oficiais (IBGE, INPE e Ministério da Saúde), para comparar as 27 unidades da federação.
             Quando a fonte não publica um dado, mostramos “—”: nada é estimado ou preenchido com outra fonte.
           </p>
         </header>
