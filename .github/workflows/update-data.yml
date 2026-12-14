@@ -1,6 +1,6 @@
 name: Atualizar dados
 
-# Busca os dados direto nas fontes oficiais (Banco Mundial, IBGE, BCB, PNUD, OWID)
+# Busca os dados direto nas fontes oficiais (Banco Mundial, IBGE, BCB, PNUD, OWID, INPE)
 # e abre um PR com o relatório de mudanças para revisão humana. Nada vai para a
 # main sem aprovação.
 
@@ -29,7 +29,13 @@ jobs:
           node-version: 22
 
       - name: Buscar dados nas fontes oficiais
-        run: node scripts-to-fill-data/update_data.mjs --report "$RUNNER_TEMP/relatorio.md"
+        run: node scripts-to-fill-data/update_data.mjs --report "$RUNNER_TEMP/relatorio-brasil.md"
+
+      - name: Buscar dados por estado (IBGE/SIDRA e INPE)
+        run: node scripts-to-fill-data/update_states_data.mjs --report "$RUNNER_TEMP/relatorio-estados.md"
+
+      - name: Juntar relatórios
+        run: cat "$RUNNER_TEMP/relatorio-brasil.md" "$RUNNER_TEMP/relatorio-estados.md" > "$RUNNER_TEMP/relatorio.md"
 
       - name: Validar build e testes
         working-directory: web
@@ -43,7 +49,9 @@ jobs:
         with:
           branch: automacao/atualizar-dados
           delete-branch: true
-          add-paths: web/src/dados_brasil.json
+          add-paths: |
+            web/src/dados_brasil.json
+            web/src/dados_estados.json
           commit-message: 'dados: atualização automática a partir das fontes oficiais'
           title: 'Atualização automática de dados'
           body-path: ${{ runner.temp }}/relatorio.md
