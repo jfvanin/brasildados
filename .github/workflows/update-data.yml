@@ -1,0 +1,49 @@
+name: Atualizar dados
+
+# Busca os dados direto nas fontes oficiais (Banco Mundial, IBGE, BCB, PNUD, OWID)
+# e abre um PR com o relatório de mudanças para revisão humana. Nada vai para a
+# main sem aprovação.
+
+on:
+  schedule:
+    - cron: '0 9 * * 1' # toda segunda-feira, 06:00 (Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Buscar dados nas fontes oficiais
+        run: node scripts-to-fill-data/update_data.mjs --report "$RUNNER_TEMP/relatorio.md"
+
+      - name: Validar build e testes
+        working-directory: web
+        run: |
+          npm ci
+          npm run typecheck
+          npm test
+
+      - name: Abrir/atualizar PR
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automacao/atualizar-dados
+          delete-branch: true
+          add-paths: web/src/dados_brasil.json
+          commit-message: 'dados: atualização automática a partir das fontes oficiais'
+          title: 'Atualização automática de dados'
+          body-path: ${{ runner.temp }}/relatorio.md

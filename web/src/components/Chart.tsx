@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend, ReferenceLine } from 'recharts';
 import { ChartDataPoint, ToggleOption, PresidencyPeriod } from '../types';
 import { ChartExportButton } from './ChartExportButton';
-import { HISTORICAL_EVENTS } from '../data/events';
+import { milestoneNumber, milestonesInRange } from '../data/milestones';
+import MilestoneList from './MilestoneList';
 import { formatAxisTick, formatWithUnit } from '../utils/format';
 import { dataService } from '../services/dataService';
 
@@ -11,11 +12,11 @@ interface ChartProps {
   toggles: ToggleOption[];
   title: string;
   presidencyPeriods: PresidencyPeriod[];
+  showMilestones?: boolean;
 }
 
-const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }) => {
+const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, showMilestones = false }) => {
   const [isLogScale, setIsLogScale] = useState(true);
-  const [showEvents, setShowEvents] = useState(false);
   const [showIndicatorInfo, setShowIndicatorInfo] = useState(false);
   const enabledToggles = toggles.filter(toggle => toggle.enabled && !toggle.isGroup);
   const enabledIndicatorInfo = enabledToggles
@@ -35,12 +36,11 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
     return () => document.removeEventListener('keydown', closeOnEscape);
   }, [showIndicatorInfo]);
 
-  // Events inside the visible year window
-  const visibleEvents = HISTORICAL_EVENTS.filter(event => {
-    const firstYear = data[0]?.year;
-    const lastYear = data[data.length - 1]?.year;
-    return firstYear !== undefined && event.year >= firstYear && event.year <= lastYear;
-  });
+  // Institutional milestones inside the visible year window, grouped by year (one marker per year)
+  const visibleMilestones = showMilestones && data.length
+    ? milestonesInRange(data[0].year, data[data.length - 1].year)
+    : [];
+  const milestoneYears = Array.from(new Set(visibleMilestones.map(milestone => milestone.year)));
 
   // Check if current data has non-positive values (incompatible with log scale)
   const hasNonPositiveValues = () => {
@@ -124,6 +124,14 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
               </p>
             </div>
           )}
+          {visibleMilestones.filter(milestone => milestone.year === label).map(milestone => (
+            <p key={milestone.date} className="mb-2 text-xs text-gray-700">
+              <span className="mr-1 inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-brazil-yellow-400 px-1 text-[10px] font-bold text-brazil-navy">
+                {milestoneNumber(milestone)}
+              </span>
+              <strong>{milestone.label}</strong> — {milestone.legalAct}
+            </p>
+          ))}
           <div className="space-y-1">
             {payload.map((entry: any, index: number) => (
               <p key={index} className="text-sm font-medium">
@@ -168,6 +176,7 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
   };
 
   return (
+    <>
     <div id={chartId} className="w-full h-96 md:h-[500px] relative">
       {/* Presidency period indicators above the chart */}
       <div className="absolute top-0 h-3 z-10" style={{ left: '60px', right: '20px' }}>
@@ -262,22 +271,27 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
             />
           )}
           
-          {/* Historical event markers (optional) */}
-          {showEvents && visibleEvents.map(event => (
-            <ReferenceLine
-              key={event.year}
-              x={event.year}
-              stroke="rgba(255,255,255,0.6)"
-              strokeDasharray="4 4"
-              label={{
-                value: event.label,
-                position: 'insideBottomLeft',
-                angle: -90,
-                offset: 12,
-                style: { fill: 'rgba(255,255,255,0.75)', fontSize: '10px' }
-              }}
-            />
-          ))}
+          {/* Institutional milestone markers (enabled by the page-level checkbox) */}
+          {milestoneYears.map(year => {
+            const numbers = visibleMilestones.filter(milestone => milestone.year === year).map(milestoneNumber).join('·');
+            return (
+              <ReferenceLine
+                key={`milestone-${year}`}
+                x={year}
+                stroke="rgba(253,216,53,0.55)"
+                strokeDasharray="3 4"
+                label={({ viewBox }: { viewBox: { x: number; y: number } }) => {
+                  const width = 8 + numbers.length * 6;
+                  return (
+                    <g transform={`translate(${viewBox.x}, ${viewBox.y + 4})`}>
+                      <rect x={-width / 2} y={0} width={width} height={14} rx={7} fill="#FDD835" />
+                      <text x={0} y={10.5} textAnchor="middle" fontSize={10} fontWeight="bold" fill="#002147">{numbers}</text>
+                    </g>
+                  );
+                }}
+              />
+            );
+          })}
 
           <Tooltip content={<CustomTooltip />} />
           <Legend
@@ -328,20 +342,6 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
       </ResponsiveContainer>
       
       <div className="absolute bottom-0 left-1.5 z-20 flex gap-2" data-export-button>
-        {visibleEvents.length > 0 && (
-          <button
-            onClick={() => setShowEvents(!showEvents)}
-            className={`rounded-lg border p-1.5 px-2 text-[9px] font-medium transition-all duration-200 sm:text-xs ${
-              showEvents
-                ? 'border-brazil-yellow-400 bg-brazil-yellow-400 text-brazil-navy hover:bg-brazil-yellow-300'
-                : 'border-white/30 bg-white/10 text-white hover:bg-white/20'
-            }`}
-            title={showEvents ? 'Ocultar eventos históricos' : 'Mostrar eventos históricos'}
-          >
-            Eventos
-          </button>
-        )}
-
         {enabledIndicatorInfo.length > 0 && (
           <button
             onClick={() => setShowIndicatorInfo(!showIndicatorInfo)}
@@ -418,6 +418,8 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods }
         fileName={`brasil-dados-${title.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
       />
     </div>
+    {visibleMilestones.length > 0 && <MilestoneList milestones={visibleMilestones} className="mt-3 px-2 md:px-0" />}
+    </>
   );
 };
 

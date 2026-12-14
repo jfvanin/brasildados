@@ -10,6 +10,13 @@ describe('dashboard URL state', () => {
     expect(decodeStateFromParams(encodeStateToParams(range).toString()).yearRange).toEqual(range);
   });
 
+  it('round-trips the milestone toggle only when enabled', () => {
+    const range = { startYear: 2005, endYear: 2020 };
+    expect(encodeStateToParams(range).has('marcos')).toBe(false);
+    expect(decodeStateFromParams(encodeStateToParams(range, true).toString()).showMilestones).toBe(true);
+    expect(decodeStateFromParams('inicio=2005').showMilestones).toBeUndefined();
+  });
+
   it('clamps years to the dataset bounds', () => {
     expect(sanitizeYearRange({ startYear: 1900, endYear: 2100 }, fallback, bounds)).toEqual(bounds);
   });

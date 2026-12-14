@@ -1,5 +1,8 @@
-import { BrazilData, ChartDataPoint, IndicatorInfo, PresidencyPeriod, PresidencyStat, PARTY_COLORS, PartyCode, presidentNicks } from '../types';
+import { BrazilData, ChartDataPoint, IndicatorInfo, IndicatorSource, PresidencyPeriod, PresidencyStat, PARTY_COLORS, PartyCode, presidentNicks } from '../types';
 import brazilData from '../dados_brasil.json';
+import indicatorSources from '../data/indicatorSources.json';
+
+const SOURCES = indicatorSources as Record<string, IndicatorSource>;
 
 class DataService {
     private data: BrazilData;
@@ -140,8 +143,15 @@ class DataService {
         return indicator;
     }
 
-    // Get source for a specific indicator
+    // Exact series (publisher, code and verification link) for an indicator
+    getIndicatorSourceDetail(indicator: string): IndicatorSource | null {
+        return SOURCES[indicator] ?? null;
+    }
+
+    // Get source for a specific indicator ("<url> (<publisher>)")
     getIndicatorSource(indicator: string): string | null {
+        const detail = SOURCES[indicator];
+        if (detail) return `${detail.url} (${detail.publisher})`;
         const years = Object.keys(this.data.years);
         for (const year of years) {
             const data = this.data.years[year].data[indicator];
@@ -152,31 +162,14 @@ class DataService {
         return null;
     }
 
-    // Get all unique sources
-    getAllSources(): string[] {
-        const sources = new Set<string>();
-
-        // Add data sources
-        Object.values(this.data.years).forEach(yearData => {
-            Object.values(yearData.data).forEach(dataPoint => {
-                if (dataPoint.source) {
-                    try {
-                        // Try to extract domain and label from the source string
-                        const urlMatch = dataPoint.source.match(/https?:\/\/([^/]+)\/.*\(([^)]+)\)/);
-                        if (urlMatch) {
-                            // urlMatch[1] = domain, urlMatch[2] = label
-                            sources.add(`https://${urlMatch[1]} (${urlMatch[2]})`);
-                        } else {
-                            sources.add(dataPoint.source);
-                        }
-                    } catch {
-                        //sources.add(dataPoint.source);
-                    }
-                }
-            });
+    // Institutions behind the data, with their home page, for the footer
+    getSourcePublishers(): { publisher: string; url: string }[] {
+        const publishers = new Map<string, string>();
+        Object.values(SOURCES).forEach(source => {
+            if (!publishers.has(source.publisher)) publishers.set(source.publisher, new URL(source.url).origin);
         });
-
-        return Array.from(sources).sort();
+        return Array.from(publishers, ([publisher, url]) => ({ publisher, url }))
+            .sort((a, b) => a.publisher.localeCompare(b.publisher, 'pt-BR'));
     }
 
     // Get government info for a specific year

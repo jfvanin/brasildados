@@ -1,7 +1,7 @@
 import { YearRange } from '../types';
 
-// Serializes/restores only the selected year range to URL query params.
-// Format: ?inicio=2000&fim=2025
+// Serializes/restores the selected year range and the milestone toggle to URL query params.
+// Format: ?inicio=2000&fim=2025[&marcos=1]
 
 export type ComparisonMetric = 'average' | 'delta';
 
@@ -12,12 +12,14 @@ export interface ComparisonState {
 
 export interface DashboardUrlState {
     yearRange?: Partial<YearRange>;
+    showMilestones?: boolean;
 }
 
-export const encodeStateToParams = (yearRange: YearRange): URLSearchParams => {
+export const encodeStateToParams = (yearRange: YearRange, showMilestones = false): URLSearchParams => {
     const params = new URLSearchParams();
     params.set('inicio', String(yearRange.startYear));
     params.set('fim', String(yearRange.endYear));
+    if (showMilestones) params.set('marcos', '1');
     return params;
 };
 
@@ -37,6 +39,8 @@ export const decodeStateFromParams = (search: string): DashboardUrlState => {
         if (!isNaN(inicio)) state.yearRange.startYear = inicio;
         if (!isNaN(fim)) state.yearRange.endYear = fim;
     }
+
+    if (params.get('marcos') === '1') state.showMilestones = true;
 
     return state;
 };

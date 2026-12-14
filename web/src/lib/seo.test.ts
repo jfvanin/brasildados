@@ -14,7 +14,7 @@ describe('SEO dataset schema', () => {
       '@type': 'Dataset',
       temporalCoverage: '1990/2025',
       isAccessibleForFree: true,
-      isBasedOn: 'https://www.ibge.gov.br',
+      isBasedOn: 'https://sidra.ibge.gov.br/tabela/1737',
       distribution: {
         '@type': 'DataDownload',
         contentUrl: `${SITE_URL}/indicadores/inflation/dados.csv`,

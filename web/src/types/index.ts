@@ -55,9 +55,22 @@ export interface ChartConfig {
     groups?: Record<string, string[] | undefined>; // For exclusive toggles, group keys to toggle
 }
 
-export interface HistoricalEvent {
+// Exact series an indicator comes from (web/src/data/indicatorSources.json)
+export interface IndicatorSource {
+    publisher: string;
+    series: string;
+    url: string;
+    update?: { provider: string; [option: string]: unknown };
+}
+
+// Institutional milestone shown on the charts, always backed by the official legal text
+export interface Milestone {
     year: number;
-    label: string;
+    date: string; // ISO date of enactment/start
+    label: string; // short label shown on the chart
+    description: string;
+    legalAct: string; // e.g. "Emenda Constitucional nº 95/2016"
+    url: string; // official text (planalto.gov.br)
 }
 
 // Aggregated indicator statistics for one presidency period
