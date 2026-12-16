@@ -5,7 +5,7 @@ export const CHART_CONFIGS: ChartConfig[] = [
   {
     title: 'Principais Indicadores', type: 'multiple',
     toggles: [
-      { key: 'gdp_growth', title: dataService.getIndicatorTitle('gdp_growth'), enabled: true, color: '#43A047', showGlobalAverage: true },
+      { key: 'gdp_growth', title: dataService.getIndicatorTitle('gdp_growth'), enabled: true, color: '#43A047', showGlobalAverage: true, showLatamAverage: false },
       { key: 'inflation', title: dataService.getIndicatorTitle('inflation'), enabled: true, color: '#FBC02D' },
       { key: 'unemployment', title: dataService.getIndicatorTitle('unemployment'), enabled: true, color: '#FF7043' },
       { key: 'selic_rate', title: dataService.getIndicatorTitle('selic_rate'), enabled: false, color: '#77CBDA' },
@@ -88,6 +88,7 @@ export const INDICATOR_CATALOG: IndicatorCatalogEntry[] = CHART_CONFIGS.flatMap(
       category: config.title,
       source: dataService.getIndicatorSource(toggle.key),
       hasGlobalAverage: dataService.hasGlobalAverage(toggle.key),
+      hasLatamAverage: dataService.hasLatamAverage(toggle.key),
     })),
 ).filter((entry, index, entries) => entries.findIndex(item => item.key === entry.key) === index);
 

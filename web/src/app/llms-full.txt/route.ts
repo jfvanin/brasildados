@@ -28,10 +28,11 @@ export function GET() {
 - Granularidade temporal: anual
 - Valores ausentes: representados como campos vazios; nunca equivalem a zero
 - Média global: coluna opcional, disponível somente para alguns indicadores
+- Média América Latina: coluna opcional (América Latina e Caribe, mesma fonte da média global), disponível somente para alguns indicadores
 - Governo: presidente e partido associados a cada ano
 
 ## Estrutura dos downloads CSV
-Cada CSV usa UTF-8 e contém as colunas \`ano\`, \`valor_brasil\`, \`media_global\` e \`fonte\`. Números usam ponto como separador decimal para interoperabilidade.
+Cada CSV usa UTF-8 e contém as colunas \`ano\`, \`valor_brasil\`, \`media_global\`, \`media_america_latina\` e \`fonte\`. Números usam ponto como separador decimal para interoperabilidade.
 
 ## Indicadores
 ${indicators}

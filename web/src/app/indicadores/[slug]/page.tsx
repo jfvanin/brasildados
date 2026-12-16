@@ -81,11 +81,11 @@ export default async function IndicatorPage({ params }: IndicatorPageProps) {
             <table className="w-full border-collapse text-left text-sm">
               <caption className="sr-only">Valores anuais de {indicator.title} no Brasil</caption>
               <thead className="sticky top-0 bg-brazil-navy">
-                <tr><th scope="col" className="px-4 py-3">Ano</th><th scope="col" className="px-4 py-3">Brasil</th>{indicator.hasGlobalAverage && <th scope="col" className="px-4 py-3">Média global</th>}</tr>
+                <tr><th scope="col" className="px-4 py-3">Ano</th><th scope="col" className="px-4 py-3">Brasil</th>{indicator.hasGlobalAverage && <th scope="col" className="px-4 py-3">Média global</th>}{indicator.hasLatamAverage && <th scope="col" className="px-4 py-3">Média América Latina</th>}</tr>
               </thead>
               <tbody>{series.map(row => (
                 <tr key={row.year} className="border-t border-white/10 odd:bg-white/[0.03]">
-                  <th scope="row" className="px-4 py-3">{row.year}</th><td className="px-4 py-3">{formatValue(row.value)}</td>{indicator.hasGlobalAverage && <td className="px-4 py-3">{formatValue(row.globalAverage)}</td>}
+                  <th scope="row" className="px-4 py-3">{row.year}</th><td className="px-4 py-3">{formatValue(row.value)}</td>{indicator.hasGlobalAverage && <td className="px-4 py-3">{formatValue(row.globalAverage)}</td>}{indicator.hasLatamAverage && <td className="px-4 py-3">{formatValue(row.latamAverage)}</td>}
                 </tr>
               ))}</tbody>
             </table>

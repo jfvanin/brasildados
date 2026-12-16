@@ -3,6 +3,7 @@ export interface DataPoint {
     title: string;
     source: string;
     global_average_value?: string | number | null;
+    latam_average_value?: string | number | null; // Latin America & Caribbean average (same source as the global one)
 }
 
 export interface GovernmentInfo {
@@ -45,6 +46,7 @@ export interface ToggleOption {
     hidden?: boolean; // Optional property to hide the toggle
     isGroup?: boolean; // Indicates if this toggle is umbrella of toggle group
     showGlobalAverage?: boolean; // Indicates if this toggle should show global average
+    showLatamAverage?: boolean; // Latin America average line; defaults to showGlobalAverage
 }
 
 export interface ChartConfig {
@@ -93,6 +95,7 @@ export interface IndicatorCatalogEntry {
     category?: string;
     source?: string | null;
     hasGlobalAverage?: boolean;
+    hasLatamAverage?: boolean;
 }
 
 export interface PresidencyPeriod {

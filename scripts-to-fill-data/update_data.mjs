@@ -5,11 +5,11 @@
  * Lê web/src/data/indicatorSources.json e, para cada indicador com
  * `update.provider` automático, busca a série direto na fonte oficial:
  *
- *   worldbank  → api.worldbank.org (Brasil e média mundial "WLD")
+ *   worldbank  → api.worldbank.org (Brasil, média mundial "WLD" e América Latina e Caribe "LCN")
  *   bcb        → api.bcb.gov.br (SGS), último valor de cada ano completo
  *   sidra_ipca → apisidra.ibge.gov.br, tabela 1737, IPCA acumulado em 12 meses (dezembro)
  *   owid       → github.com/owid/co2-data (Brasil e "World")
- *   hdr        → CSV mais recente do Relatório de Desenvolvimento Humano (PNUD)
+ *   hdr        → CSV mais recente do Relatório de Desenvolvimento Humano (PNUD; mundo e "ZZH.LAC")
  *   manual     → ignorado (aparece no relatório como "atualização manual")
  *
  * Regras de segurança:
@@ -109,6 +109,36 @@ async function worldBank(code, country = 'BRA') {
   return worldBankCache.get(key);
 }
 
+// ISO3 codes of the World Bank "Latin America & Caribbean" region (LCN).
+let latamCountries;
+async function latamIso3() {
+  latamCountries ??= (async () => {
+    const json = await fetchJSON('https://api.worldbank.org/v2/country?region=LCN&format=json&per_page=100');
+    if (!Array.isArray(json?.[1]) || !json[1].length) throw new Error('Lista de países LCN vazia no Banco Mundial');
+    return new Set(json[1].map(c => c.id));
+  })();
+  return latamCountries;
+}
+
+// Simple mean of the LCN member countries reporting each year (same method as the hand-made global Gini mean).
+const MIN_COUNTRIES = 5;
+async function worldBankLatamCountryMean(code) {
+  const members = await latamIso3();
+  const url = `https://api.worldbank.org/v2/country/all/indicator/${code}?format=json&per_page=20000&date=${FIRST_YEAR}:${CURRENT_YEAR}`;
+  const json = await fetchJSON(url);
+  if (!Array.isArray(json?.[1])) throw new Error(`Resposta inesperada do Banco Mundial para ${code}`);
+  const byYear = {};
+  for (const item of json[1]) {
+    const value = toNumber(item.value);
+    if (value !== null && members.has(item.countryiso3code)) (byYear[item.date] ??= []).push(value);
+  }
+  const series = {};
+  for (const [year, values] of Object.entries(byYear)) {
+    if (values.length >= MIN_COUNTRIES) series[year] = values.reduce((a, b) => a + b, 0) / values.length;
+  }
+  return series;
+}
+
 // SGS limits daily series to 10-year windows, so query in 5-year chunks.
 async function bcb(code) {
   const observations = [];
@@ -197,7 +227,7 @@ async function hdrLoad() {
       if (!line) throw new Error(`Linha ${iso} não encontrada no CSV do HDR`);
       return Object.fromEntries(parseCsvLine(line).map((v, i) => [header[i], v]));
     };
-    return { url, brazil: pick('BRA'), world: pick('ZZK.WORLD') };
+    return { url, brazil: pick('BRA'), world: pick('ZZK.WORLD'), latam: pick('ZZH.LAC') };
   })();
   return hdrTable;
 }
@@ -237,6 +267,23 @@ async function fetchGlobalSeries(update) {
     case 'worldbank': return worldBank(update.code, 'WLD');
     case 'owid': return owid(update.column, 'World');
     case 'hdr': return hdr(update.column, 'world');
+    default: return null;
+  }
+}
+
+// Latin America & Caribbean average, always from the same source as the Brazil/global series.
+// Default: the source's own regional aggregate. `latamAverage` overrides it with a calculation over
+// LCN member countries when the source has no aggregate (e.g. Gini). OWID has no Latin America aggregate, so CO2 is skipped on purpose.
+async function fetchLatamSeries(update) {
+  const latam = update.latamAverage;
+  if (latam?.method === 'country_mean' && update.provider === 'worldbank') return worldBankLatamCountryMean(update.code);
+  if (latam) throw new Error(`latamAverage não suportado: ${JSON.stringify(latam)}`);
+  const global = update.globalAverage;
+  if (!global) return null;
+  if (typeof global === 'object') return worldBank(global.code, 'LCN');
+  switch (update.provider) {
+    case 'worldbank': return worldBank(update.code, 'LCN');
+    case 'hdr': return hdr(update.column, 'latam');
     default: return null;
   }
 }
@@ -299,6 +346,8 @@ async function main() {
       mergeSeries({ json, key, series, field: 'value', report, title, fromYear: update.fromYear });
       const globalSeries = await fetchGlobalSeries(update);
       if (globalSeries) mergeSeries({ json, key, series: globalSeries, field: 'global_average_value', report, title, fromYear: update.fromYear });
+      const latamSeries = await fetchLatamSeries(update);
+      if (latamSeries) mergeSeries({ json, key, series: latamSeries, field: 'latam_average_value', report, title, fromYear: update.fromYear });
       console.log(`ok (${Object.keys(series).length} anos)`);
     } catch (error) {
       console.log(`FALHOU: ${error.message}`);
@@ -334,7 +383,8 @@ function yearRanges(years) {
 
 function buildReport(report, sources, json) {
   const titleOf = key => Object.values(json.years).map(y => y.data[key]?.title).find(Boolean) || key;
-  const label = c => `\`${c.key}\`${c.field === 'global_average_value' ? ' (média mundial)' : ''}`;
+  const FIELD_LABELS = { global_average_value: ' (média mundial)', latam_average_value: ' (média América Latina)' };
+  const label = c => `\`${c.key}\`${FIELD_LABELS[c.field] ?? ''}`;
   const lines = ['## Atualização automática de dados', ''];
   lines.push(`- Valores novos: **${report.added.length}**`);
   lines.push(`- Valores revisados pela fonte: **${report.revised.length}** (${report.revised.filter(c => c.ratio > BIG_REVISION).length} com variação acima de ${BIG_REVISION * 100}%)`);
