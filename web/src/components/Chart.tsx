@@ -301,7 +301,7 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
           {enabledToggles.flatMap((toggle) => {
             // Check if global average data exists for this indicator
             const hasGlobalData = toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_global`] !== undefined);
-            const hasLatamData = toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_latam`] !== undefined);
+            const hasLatamData = (toggle.showLatamAverage ?? toggle.showGlobalAverage) && data.some(point => point[`${toggle.key}_latam`] !== undefined);
 
             const lines = [
               <Line

@@ -46,6 +46,7 @@ export interface ToggleOption {
     hidden?: boolean; // Optional property to hide the toggle
     isGroup?: boolean; // Indicates if this toggle is umbrella of toggle group
     showGlobalAverage?: boolean; // Indicates if this toggle should show global average
+    showLatamAverage?: boolean; // Latin America average line; defaults to showGlobalAverage
 }
 
 export interface ChartConfig {
