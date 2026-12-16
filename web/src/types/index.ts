@@ -3,6 +3,7 @@ export interface DataPoint {
     title: string;
     source: string;
     global_average_value?: string | number | null;
+    latam_average_value?: string | number | null; // Latin America & Caribbean average (same source as the global one)
 }
 
 export interface GovernmentInfo {
@@ -93,6 +94,7 @@ export interface IndicatorCatalogEntry {
     category?: string;
     source?: string | null;
     hasGlobalAverage?: boolean;
+    hasLatamAverage?: boolean;
 }
 
 export interface PresidencyPeriod {

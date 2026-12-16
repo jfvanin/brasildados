@@ -17,9 +17,9 @@ export async function GET(_request: Request, { params }: CsvRouteProps) {
   if (!indicator) return new Response('Indicador não encontrado', { status: 404 });
 
   const rows = dataService.getIndicatorSeries(indicator.key).map(row =>
-    [row.year, row.value, row.globalAverage, row.source].map(csvCell).join(','),
+    [row.year, row.value, row.globalAverage, row.latamAverage, row.source].map(csvCell).join(','),
   );
-  const csv = ['ano,valor_brasil,media_global,fonte', ...rows].join('\n');
+  const csv = ['ano,valor_brasil,media_global,media_america_latina,fonte', ...rows].join('\n');
 
   return new Response(`\uFEFF${csv}\n`, {
     headers: {

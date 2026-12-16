@@ -88,6 +88,7 @@ export const INDICATOR_CATALOG: IndicatorCatalogEntry[] = CHART_CONFIGS.flatMap(
       category: config.title,
       source: dataService.getIndicatorSource(toggle.key),
       hasGlobalAverage: dataService.hasGlobalAverage(toggle.key),
+      hasLatamAverage: dataService.hasLatamAverage(toggle.key),
     })),
 ).filter((entry, index, entries) => entries.findIndex(item => item.key === entry.key) === index);
 

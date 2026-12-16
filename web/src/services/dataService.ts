@@ -46,6 +46,7 @@ class DataService {
                 year,
                 value: point?.value ?? null,
                 globalAverage: point?.global_average_value ?? null,
+                latamAverage: point?.latam_average_value ?? null,
                 source: point?.source || null,
             };
         });
@@ -82,6 +83,15 @@ class DataService {
                     const globalValue = parseFloat(yearData.data[indicator].global_average_value!.toString());
                     if (!isNaN(globalValue)) {
                         dataPoint[`${indicator}_global`] = globalValue;
+                    }
+                }
+
+                // Add Latin America average if available
+                if (yearData?.data[indicator]?.latam_average_value !== null &&
+                    yearData?.data[indicator]?.latam_average_value !== undefined) {
+                    const latamValue = parseFloat(yearData.data[indicator].latam_average_value!.toString());
+                    if (!isNaN(latamValue)) {
+                        dataPoint[`${indicator}_latam`] = latamValue;
                     }
                 }
             });
@@ -246,14 +256,19 @@ class DataService {
 
     // Check if indicator has global average values
     hasGlobalAverage(indicator: string): boolean {
-        const years = Object.keys(this.data.years);
-        for (const year of years) {
-            const data = this.data.years[year].data[indicator];
-            if (data && data.global_average_value !== null && data.global_average_value !== undefined) {
-                return true;
-            }
-        }
-        return false;
+        return this.hasField(indicator, 'global_average_value');
+    }
+
+    // Check if indicator has Latin America average values
+    hasLatamAverage(indicator: string): boolean {
+        return this.hasField(indicator, 'latam_average_value');
+    }
+
+    private hasField(indicator: string, field: 'global_average_value' | 'latam_average_value'): boolean {
+        return Object.values(this.data.years).some(yearData => {
+            const value = yearData.data[indicator]?.[field];
+            return value !== null && value !== undefined;
+        });
     }
 }
 

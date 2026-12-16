@@ -156,7 +156,8 @@
     "update": {
       "provider": "worldbank",
       "code": "SI.POV.GINI",
-      "globalAverage": true
+      "globalAverage": true,
+      "latamAverage": { "method": "country_mean" }
     }
   },
   "income_share_20": {

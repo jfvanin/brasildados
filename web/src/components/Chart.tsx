@@ -301,6 +301,7 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
           {enabledToggles.flatMap((toggle) => {
             // Check if global average data exists for this indicator
             const hasGlobalData = toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_global`] !== undefined);
+            const hasLatamData = toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_latam`] !== undefined);
 
             const lines = [
               <Line
@@ -329,6 +330,26 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
                   dot={false}
                   activeDot={{ r: 3, stroke: toggle.color, strokeWidth: 2, fill: '#fff' }}
                   name={`${toggle.title} (Média Global)`}
+                  connectNulls={true}
+                  legendType="plainline"
+                  isAnimationActive={false}
+                />,
+              );
+            }
+
+            if (hasLatamData) {
+              lines.push(
+                <Line
+                  key={`${toggle.key}_latam`}
+                  type="monotone"
+                  dataKey={`${toggle.key}_latam`}
+                  stroke={toggle.color}
+                  strokeWidth={2}
+                  strokeDasharray="1 4"
+                  strokeLinecap="round"
+                  dot={false}
+                  activeDot={{ r: 3, stroke: toggle.color, strokeWidth: 2, fill: '#fff' }}
+                  name={`${toggle.title} (Média América Latina)`}
                   connectNulls={true}
                   legendType="plainline"
                   isAnimationActive={false}
