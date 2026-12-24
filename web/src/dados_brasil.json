@@ -175,7 +175,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.607,
-          "latam_average_value": 0.648
+          "latam_average_value": 0.652
         },
         "eys": {
           "value": 14.10321696,
@@ -301,22 +301,22 @@
           "value": 384959818181.817,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 22991895905266.2,
+          "global_average_value": 22995852413975.8,
           "latam_average_value": 1101649853839.62
         },
         "gdp_capita": {
           "value": 2581.14187449078,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 4338.9433302532,
+          "global_average_value": 4339.70587317591,
           "latam_average_value": 2498.3093493781
         },
         "gdp_growth": {
           "value": -4.35000000000022,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.708356610349,
-          "latam_average_value": -0.174475754650828
+          "global_average_value": 2.69903962688139,
+          "latam_average_value": -0.174371811104677
         },
         "inflation": {
           "value": 1620.97,
@@ -329,21 +329,21 @@
           "value": 8.1972364845005,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.8226333088845,
-          "latam_average_value": 17.5213385757894
+          "global_average_value": 18.8233401261823,
+          "latam_average_value": 17.5220775968896
         },
         "imports_gdp": {
           "value": 6.95836259652132,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 19.2181327638243,
-          "latam_average_value": 16.037118222462
+          "global_average_value": 19.2211511349551,
+          "latam_average_value": 16.0375959589752
         },
         "population": {
           "value": 149143223,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5298962018,
+          "global_average_value": 5298942621,
           "latam_average_value": 440958144
         },
         "life_expectancy": {
@@ -357,8 +357,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 74.629997253418,
-          "latam_average_value": 83.9700012207031
+          "global_average_value": 75.069938659668,
+          "latam_average_value": 83.4335708618164
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -456,7 +456,7 @@
           "value": 2.36384102519699,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.32077269740523,
+          "global_average_value": 3.32068198815666,
           "latam_average_value": 1.6723253150917
         }
       },
@@ -472,7 +472,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.609,
-          "latam_average_value": 0.653
+          "latam_average_value": 0.657
         },
         "eys": {
           "value": 14.15228276,
@@ -598,22 +598,22 @@
           "value": 342534090909.091,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 23998499386379.8,
+          "global_average_value": 24001157602740.7,
           "latam_average_value": 1189339213608.07
         },
         "gdp_capita": {
           "value": 2257.6092968885,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 4453.89641554733,
+          "global_average_value": 4454.40668713669,
           "latam_average_value": 2648.10158385713
         },
         "gdp_growth": {
           "value": 1.03218958549303,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 1.22518126757627,
-          "latam_average_value": 3.17667734182866
+          "global_average_value": 1.24474591444681,
+          "latam_average_value": 3.17689359718096
         },
         "inflation": {
           "value": 472.7,
@@ -626,21 +626,21 @@
           "value": 8.67763659887868,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.695059177323,
-          "latam_average_value": 16.7200715093477
+          "global_average_value": 18.6970822989367,
+          "latam_average_value": 16.720776734105
         },
         "imports_gdp": {
           "value": 7.91444116378595,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.7602422406259,
-          "latam_average_value": 16.3299205093163
+          "global_average_value": 18.764100887425,
+          "latam_average_value": 16.3304069680235
         },
         "population": {
           "value": 151724256,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5388203305,
+          "global_average_value": 5388182824,
           "latam_average_value": 449128999
         },
         "life_expectancy": {
@@ -654,8 +654,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 75.0599975585938,
-          "latam_average_value": 84.6500015258789
+          "global_average_value": 75.4269332885742,
+          "latam_average_value": 84.1454620361328
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -700,7 +700,7 @@
           "value": 6.887,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.11944100527764,
+          "global_average_value": 5.11946361760921,
           "latam_average_value": 6.30995748550306
         },
         "gini": {
@@ -753,7 +753,7 @@
           "value": 1.96333333333333,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.02642669145756,
+          "global_average_value": 3.02630385930693,
           "latam_average_value": 1.43645841794568
         }
       },
@@ -769,7 +769,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.613,
-          "latam_average_value": 0.657
+          "latam_average_value": 0.661
         },
         "eys": {
           "value": 14.20151926,
@@ -895,22 +895,22 @@
           "value": 328191909882.232,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 25631432757013.7,
+          "global_average_value": 25634110472656.8,
           "latam_average_value": 1299092404987.06
         },
         "gdp_capita": {
           "value": 2127.31642731638,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 4679.98200500773,
+          "global_average_value": 4680.48894278322,
           "latam_average_value": 2841.12826756989
         },
         "gdp_growth": {
           "value": -0.54407204977727,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.06322489260813,
-          "latam_average_value": 2.67489256618092
+          "global_average_value": 2.06159349415411,
+          "latam_average_value": 2.67507946131637
         },
         "inflation": {
           "value": 1119.1,
@@ -923,21 +923,21 @@
           "value": 10.8683116605935,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 19.7995747175588,
-          "latam_average_value": 16.4526083622233
+          "global_average_value": 19.8017601605405,
+          "latam_average_value": 16.4533023058307
         },
         "imports_gdp": {
           "value": 8.38506312730241,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 19.4536928347684,
-          "latam_average_value": 17.2781562823478
+          "global_average_value": 19.457892938078,
+          "latam_average_value": 17.2786709884398
         },
         "population": {
           "value": 154275079,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5476822930,
+          "global_average_value": 5476801844,
           "latam_average_value": 457245250
         },
         "life_expectancy": {
@@ -951,8 +951,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 75.5100021362305,
-          "latam_average_value": 85.3199996948242
+          "global_average_value": 75.8134002685547,
+          "latam_average_value": 84.8552322387695
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -997,7 +997,7 @@
           "value": 7.086,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.27553525015329,
+          "global_average_value": 5.27555895528117,
           "latam_average_value": 6.30385369925644
         },
         "gini": {
@@ -1050,7 +1050,7 @@
           "value": 1.52152886115445,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.94491562378854,
+          "global_average_value": 2.94481118360062,
           "latam_average_value": 1.29112218089427
         }
       },
@@ -1066,7 +1066,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.616,
-          "latam_average_value": 0.661
+          "latam_average_value": 0.666
         },
         "eys": {
           "value": 14.25092706,
@@ -1192,21 +1192,21 @@
           "value": 368292034380.96,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 26071136171460.6,
+          "global_average_value": 26072885243088.6,
           "latam_average_value": 1537127525768.22
         },
         "gdp_capita": {
           "value": 2348.88247685352,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 4685.295642604,
+          "global_average_value": 4685.62729971919,
           "latam_average_value": 3303.33661640606
         },
         "gdp_growth": {
           "value": 4.9246900037071,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 1.85802699127089,
+          "global_average_value": 1.8548203923753,
           "latam_average_value": 4.26732480601666
         },
         "inflation": {
@@ -1220,21 +1220,21 @@
           "value": 10.5032716554144,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.8785862725425,
-          "latam_average_value": 14.6719330292675
+          "global_average_value": 18.8791759393813,
+          "latam_average_value": 14.6725518669563
         },
         "imports_gdp": {
           "value": 9.09604889204913,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.4533184196013,
-          "latam_average_value": 16.2603787500814
+          "global_average_value": 18.4549796885243,
+          "latam_average_value": 16.2608631371806
         },
         "population": {
           "value": 156794577,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5564459142,
+          "global_average_value": 5564438564,
           "latam_average_value": 465325731
         },
         "life_expectancy": {
@@ -1248,8 +1248,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 75.9700012207031,
-          "latam_average_value": 85.9800033569336
+          "global_average_value": 76.1966705322266,
+          "latam_average_value": 85.5512771606445
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -1294,7 +1294,7 @@
           "value": 6.03,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.54366000199437,
+          "global_average_value": 5.54368429315454,
           "latam_average_value": 6.07134108681392
         },
         "gini": {
@@ -1347,7 +1347,7 @@
           "value": 1.92792281498297,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.77307267239152,
+          "global_average_value": 2.77298665619243,
           "latam_average_value": 1.33131655486644
         }
       },
@@ -1363,7 +1363,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.619,
-          "latam_average_value": 0.666
+          "latam_average_value": 0.671
         },
         "eys": {
           "value": 14.30050675,
@@ -1489,22 +1489,22 @@
           "value": 525369467295.737,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 28066274308784.1,
+          "global_average_value": 28067707161355,
           "latam_average_value": 1795771702366.86
         },
         "gdp_capita": {
           "value": 3298.71250747787,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 4967.0123598357,
+          "global_average_value": 4967.28275403364,
           "latam_average_value": 3793.9216892115
         },
         "gdp_growth": {
           "value": 5.85287036219013,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.41622758531706,
-          "latam_average_value": 5.0397932940847
+          "global_average_value": 3.41629065127707,
+          "latam_average_value": 5.03973667630535
         },
         "inflation": {
           "value": 916.46,
@@ -1517,21 +1517,21 @@
           "value": 9.51307642702004,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 19.4293442463024,
-          "latam_average_value": 14.8843277160059
+          "global_average_value": 19.4302796371579,
+          "latam_average_value": 14.8849555121487
         },
         "imports_gdp": {
           "value": 9.16168336908223,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 18.9786786707089,
-          "latam_average_value": 16.7014615771387
+          "global_average_value": 18.9814521310006,
+          "latam_average_value": 16.7019591038353
         },
         "population": {
           "value": 159265006,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5650534421,
+          "global_average_value": 5650515292,
           "latam_average_value": 473328616
         },
         "life_expectancy": {
@@ -1545,8 +1545,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 76.4199981689453,
-          "latam_average_value": 86.620002746582
+          "global_average_value": 76.5753784179688,
+          "latam_average_value": 86.2330017089844
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -1591,7 +1591,7 @@
           "value": 6.579,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.78928276777345,
+          "global_average_value": 5.78930619199382,
           "latam_average_value": 6.67780065279213
         },
         "gini": {
@@ -1649,7 +1649,7 @@
           "value": 2.016007789121,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.58636626211017,
+          "global_average_value": 2.58629078186817,
           "latam_average_value": 1.41867613658348
         }
       },
@@ -1665,7 +1665,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.624,
-          "latam_average_value": 0.67
+          "latam_average_value": 0.676
         },
         "eys": {
           "value": 14.35025894,
@@ -1791,22 +1791,22 @@
           "value": 769333050986.905,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 31338014339198.1,
+          "global_average_value": 31334347448875.8,
           "latam_average_value": 1942345373687.39
         },
         "gdp_capita": {
           "value": 4756.74840785403,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5463.19624240531,
+          "global_average_value": 5462.57296254708,
           "latam_average_value": 4035.54735251588
         },
         "gdp_growth": {
           "value": 4.22379363350413,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.17807321635459,
-          "latam_average_value": 0.947698653796735
+          "global_average_value": 3.17873655457106,
+          "latam_average_value": 0.947683985646506
         },
         "inflation": {
           "value": 22.41,
@@ -1819,21 +1819,21 @@
           "value": 7.52887503847073,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 20.6096414281902,
-          "latam_average_value": 16.3562302161034
+          "global_average_value": 20.6144493354157,
+          "latam_average_value": 16.3569200946412
         },
         "imports_gdp": {
           "value": 9.45558496072482,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 20.1395492356702,
-          "latam_average_value": 17.0539536313422
+          "global_average_value": 20.1486335986265,
+          "latam_average_value": 17.0544616585693
         },
         "population": {
           "value": 161735073,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5736205135,
+          "global_average_value": 5736188361,
           "latam_average_value": 481309028
         },
         "life_expectancy": {
@@ -1847,15 +1847,15 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 76.870002746582,
-          "latam_average_value": 87.2600021362305
+          "global_average_value": 76.9689178466797,
+          "latam_average_value": 86.9084014892578
         },
         "gov_edu_expenditure": {
           "value": 4.56816005706787,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
           "global_average_value": null,
-          "latam_average_value": 2.98509001731872
+          "latam_average_value": 3.17418003082275
         },
         "health_expenditure": {
           "value": null,
@@ -1894,7 +1894,7 @@
           "value": 7.092,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.91952290919851,
+          "global_average_value": 5.91954369504374,
           "latam_average_value": 7.90486804676992
         },
         "gini": {
@@ -1952,7 +1952,7 @@
           "value": 1.86213698033379,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.35264034210155,
+          "global_average_value": 2.35248357698518,
           "latam_average_value": 1.56054820750962
         }
       },
@@ -1968,7 +1968,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.63,
-          "latam_average_value": 0.676
+          "latam_average_value": 0.681
         },
         "eys": {
           "value": 14.40018421,
@@ -2094,22 +2094,22 @@
           "value": 850426432991.742,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 32064860700885.1,
+          "global_average_value": 32063369784339.6,
           "latam_average_value": 2100954032184.01
         },
         "gdp_capita": {
           "value": 5179.13052002464,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5507.22343967666,
+          "global_average_value": 5506.98008577496,
           "latam_average_value": 4294.36511838964
         },
         "gdp_growth": {
           "value": 2.20886405039022,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.58623401800122,
-          "latam_average_value": 3.89608635168194
+          "global_average_value": 3.58302343505072,
+          "latam_average_value": 3.89604846663691
         },
         "inflation": {
           "value": 9.56,
@@ -2122,21 +2122,21 @@
           "value": 6.73020968312685,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.0365144458651,
-          "latam_average_value": 16.5118200274099
+          "global_average_value": 21.0400681086286,
+          "latam_average_value": 16.5125164684667
         },
         "imports_gdp": {
           "value": 8.90538179274132,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 20.6380441331097,
-          "latam_average_value": 17.4617710364254
+          "global_average_value": 20.6483629716524,
+          "latam_average_value": 17.4622912122927
         },
         "population": {
           "value": 164202549,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5822327903,
+          "global_average_value": 5822314460,
           "latam_average_value": 489235073
         },
         "life_expectancy": {
@@ -2150,8 +2150,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 77.3000030517578,
-          "latam_average_value": 87.6500015258789
+          "global_average_value": 77.3231735229492,
+          "latam_average_value": 87.2744827270508
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -2196,7 +2196,7 @@
           "value": 8.035,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.98379612550455,
+          "global_average_value": 5.98381274280136,
           "latam_average_value": 8.29119463249977
         },
         "gini": {
@@ -2254,7 +2254,7 @@
           "value": 1.65484349950291,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.27993463508625,
+          "global_average_value": 2.27980130219931,
           "latam_average_value": 1.4813252784462
         }
       },
@@ -2270,7 +2270,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.635,
-          "latam_average_value": 0.683
+          "latam_average_value": 0.688
         },
         "eys": {
           "value": 14.45028318,
@@ -2396,22 +2396,22 @@
           "value": 883206179730.462,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 31954804098164.9,
+          "global_average_value": 31945514571840.2,
           "latam_average_value": 2303665490980.34
         },
         "gdp_capita": {
           "value": 5299.39630404412,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5408.5695352216,
+          "global_average_value": 5407.01005546648,
           "latam_average_value": 4634.23732680622
         },
         "gdp_growth": {
           "value": 3.39484598630671,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.99678915639288,
-          "latam_average_value": 5.46327316670244
+          "global_average_value": 3.99635124929986,
+          "latam_average_value": 5.46336210026264
         },
         "inflation": {
           "value": 5.22,
@@ -2424,21 +2424,21 @@
           "value": 6.98364957530895,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.9085788170365,
-          "latam_average_value": 16.6082723790579
+          "global_average_value": 21.9177080289859,
+          "latam_average_value": 16.6089728883141
         },
         "imports_gdp": {
           "value": 9.59255968601575,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.3703145983822,
-          "latam_average_value": 18.4698202380519
+          "global_average_value": 21.3881437724522,
+          "latam_average_value": 18.4703704431107
         },
         "population": {
           "value": 166661659,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5908180322,
+          "global_average_value": 5908166296,
           "latam_average_value": 497097004
         },
         "life_expectancy": {
@@ -2452,8 +2452,8 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 79.3000030517578,
-          "latam_average_value": 87.9300003051758
+          "global_average_value": 79.2917785644531,
+          "latam_average_value": 87.5580062866211
         },
         "gov_edu_expenditure": {
           "value": null,
@@ -2498,7 +2498,7 @@
           "value": 9.003,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.01023468033378,
+          "global_average_value": 6.01025169228287,
           "latam_average_value": 8.14011323257484
         },
         "gini": {
@@ -2556,7 +2556,7 @@
           "value": 1.57768831551774,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.28400286287312,
+          "global_average_value": 2.28393584901694,
           "latam_average_value": 1.33854540694809
         }
       },
@@ -2572,7 +2572,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.64,
-          "latam_average_value": 0.688
+          "latam_average_value": 0.692
         },
         "eys": {
           "value": 14.50055644,
@@ -2698,22 +2698,22 @@
           "value": 863710759256.435,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 31780795899557.1,
+          "global_average_value": 31774568551420.7,
           "latam_average_value": 2331974611876.79
         },
         "gdp_capita": {
           "value": 5105.89099544117,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5302.33956683372,
+          "global_average_value": 5301.31788141098,
           "latam_average_value": 4618.20513526671
         },
         "gdp_growth": {
           "value": 0.338097901207306,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.7812528220544,
-          "latam_average_value": 2.93131872781873
+          "global_average_value": 2.77492707587264,
+          "latam_average_value": 2.93128472288875
         },
         "inflation": {
           "value": 1.65,
@@ -2726,21 +2726,21 @@
           "value": 7.03050033871807,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.7897412735951,
-          "latam_average_value": 16.9040841727872
+          "global_average_value": 21.7966668717381,
+          "latam_average_value": 16.904797158892
         },
         "imports_gdp": {
           "value": 9.40808459248784,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.3508360529575,
-          "latam_average_value": 19.0621307098601
+          "global_average_value": 21.3670726745925,
+          "latam_average_value": 19.0626985594988
         },
         "population": {
           "value": 169159655,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 5993730786,
+          "global_average_value": 5993711236,
           "latam_average_value": 504952583
         },
         "life_expectancy": {
@@ -2754,11 +2754,11 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 80.5199966430664,
-          "latam_average_value": 88.2900009155273
+          "global_average_value": 80.4419708251953,
+          "latam_average_value": 87.9314117431641
         },
         "gov_edu_expenditure": {
-          "value": 4.75666999816895,
+          "value": 4.75665998458862,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
           "global_average_value": null,
@@ -2801,7 +2801,7 @@
           "value": 10.15,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.15918420896507,
+          "global_average_value": 6.15920831211812,
           "latam_average_value": 8.48626182410088
         },
         "gini": {
@@ -2859,7 +2859,7 @@
           "value": 1.66229191975824,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.2397453413009,
+          "global_average_value": 2.23970199538067,
           "latam_average_value": 1.36707443992147
         }
       },
@@ -2875,7 +2875,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.645,
-          "latam_average_value": 0.692
+          "latam_average_value": 0.697
         },
         "eys": {
           "value": 14.55100461,
@@ -3001,22 +3001,22 @@
           "value": 599642024319.531,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 32829035976968.2,
+          "global_average_value": 32822705055836.4,
           "latam_average_value": 2107674024426.62
         },
         "gdp_capita": {
           "value": 3493.57162513699,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5401.2271886284,
+          "global_average_value": 5400.20844847737,
           "latam_average_value": 4110.68199542748
         },
         "gdp_growth": {
           "value": 0.467937566477133,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.57856819120772,
-          "latam_average_value": 0.535444486342456
+          "global_average_value": 3.58080854066158,
+          "latam_average_value": 0.535299571557047
         },
         "inflation": {
           "value": 8.94,
@@ -3029,21 +3029,21 @@
           "value": 9.5648982609794,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.8705146365869,
-          "latam_average_value": 19.5866851419119
+          "global_average_value": 21.8783992144491,
+          "latam_average_value": 19.5875112756558
         },
         "imports_gdp": {
           "value": 11.4172682172491,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 21.6005055848625,
-          "latam_average_value": 20.3974725529613
+          "global_average_value": 21.6193230951626,
+          "latam_average_value": 20.3980801816465
         },
         "population": {
           "value": 171641543,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6078069822,
+          "global_average_value": 6078044092,
           "latam_average_value": 512730984
         },
         "life_expectancy": {
@@ -3057,14 +3057,14 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 80.9000015258789,
-          "latam_average_value": 88.620002746582
+          "global_average_value": 80.7306671142578,
+          "latam_average_value": 88.2675170898438
         },
         "gov_edu_expenditure": {
           "value": 3.80062007904053,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.03683495521545,
+          "global_average_value": 4.02827489376068,
           "latam_average_value": 3.75450503826141
         },
         "health_expenditure": {
@@ -3104,7 +3104,7 @@
           "value": 11.125,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.27847611028835,
+          "global_average_value": 6.27850825048455,
           "latam_average_value": 9.42701702915778
         },
         "gini": {
@@ -3167,7 +3167,7 @@
           "value": 1.64547466656987,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.1967203990427,
+          "global_average_value": 2.19663935421486,
           "latam_average_value": 1.28633109001692
         }
       },
@@ -3183,7 +3183,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.651,
-          "latam_average_value": 0.697
+          "latam_average_value": 0.703
         },
         "eys": {
           "value": 14.60162828,
@@ -3309,22 +3309,22 @@
           "value": 655448231983.527,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 33965806441911.9,
+          "global_average_value": 33954123470524,
           "latam_average_value": 2326960808219.85
         },
         "gdp_capita": {
           "value": 3766.54811466032,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5512.56177163867,
+          "global_average_value": 5510.69339925572,
           "latam_average_value": 4472.58411072464
         },
         "gdp_growth": {
           "value": 4.38794944745618,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.56720186018067,
-          "latam_average_value": 3.62290324933467
+          "global_average_value": 4.55380658216869,
+          "latam_average_value": 3.62290807509157
         },
         "inflation": {
           "value": 5.97,
@@ -3337,21 +3337,21 @@
           "value": 10.1880480043795,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 23.4155367138943,
-          "latam_average_value": 20.5017919419932
+          "global_average_value": 23.427401632323,
+          "latam_average_value": 20.5026566734362
         },
         "imports_gdp": {
           "value": 12.4517133524146,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 23.3851585493874,
-          "latam_average_value": 21.3324767932773
+          "global_average_value": 23.4093238865984,
+          "latam_average_value": 21.3331122752084
         },
         "population": {
           "value": 174018282,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6161528496,
+          "global_average_value": 6161497476,
           "latam_average_value": 520272118
         },
         "life_expectancy": {
@@ -3365,28 +3365,28 @@
           "value": 86.370002746582,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 81.120002746582,
-          "latam_average_value": 88.9199981689453
+          "global_average_value": 81.0320434570312,
+          "latam_average_value": 88.577018737793
         },
         "gov_edu_expenditure": {
           "value": 3.94893002510071,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.78288507461548,
+          "global_average_value": 3.75707006454468,
           "latam_average_value": 3.75707006454468
         },
         "health_expenditure": {
           "value": 8.33457184,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 8.60047796448668,
+          "global_average_value": 8.60015074793441,
           "latam_average_value": 6.37193840564694
         },
         "physicians": {
           "value": null,
           "title": "Médicos por 1.000 habitantes",
           "source": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 1.52308670073256,
+          "global_average_value": 1.52308191537905,
           "latam_average_value": 1.60897205025744
         },
         "under5_mortality": {
@@ -3414,7 +3414,7 @@
           "value": 10.889,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.11136985422602,
+          "global_average_value": 6.11140707332107,
           "latam_average_value": 9.4445224692252
         },
         "gini": {
@@ -3478,7 +3478,7 @@
           "value": 1.73072614713627,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.18269972079895,
+          "global_average_value": 2.18261325403253,
           "latam_average_value": 1.24443038397463
         }
       },
@@ -3494,7 +3494,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.656,
-          "latam_average_value": 0.702
+          "latam_average_value": 0.707
         },
         "eys": {
           "value": 14.65242808,
@@ -3620,22 +3620,22 @@
           "value": 559983634798.981,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 33747838963540,
+          "global_average_value": 33739049732773,
           "latam_average_value": 2282616598586.76
         },
         "gdp_capita": {
           "value": 3176.28935747524,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5404.20269822848,
+          "global_average_value": 5402.82513820439,
           "latam_average_value": 4326.63992053347
         },
         "gdp_growth": {
           "value": 1.38989640095637,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.02994447591409,
-          "latam_average_value": 0.531799559144929
+          "global_average_value": 2.02732746498285,
+          "latam_average_value": 0.531806589927214
         },
         "inflation": {
           "value": 7.67,
@@ -3648,21 +3648,21 @@
           "value": 12.37171066993,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 22.8422016983206,
-          "latam_average_value": 20.9319862910564
+          "global_average_value": 22.8506122609948,
+          "latam_average_value": 20.9328691673849
         },
         "imports_gdp": {
           "value": 14.564574352134,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 22.8793819760617,
-          "latam_average_value": 21.4045075620858
+          "global_average_value": 22.9007461383158,
+          "latam_average_value": 21.4051451897576
         },
         "population": {
           "value": 176301203,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6244739668,
+          "global_average_value": 6244705107,
           "latam_average_value": 527572583
         },
         "life_expectancy": {
@@ -3676,21 +3676,21 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 81.370002746582,
-          "latam_average_value": 89.1100006103516
+          "global_average_value": 81.2920532226562,
+          "latam_average_value": 88.7622985839844
         },
         "gov_edu_expenditure": {
-          "value": 3.84467005729675,
+          "value": 3.84468007087708,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.90370011329651,
-          "latam_average_value": 3.84467005729675
+          "global_average_value": 3.92303502559662,
+          "latam_average_value": 3.84468007087708
         },
         "health_expenditure": {
           "value": 8.54963303,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 8.98669805661323,
+          "global_average_value": 8.98640864025502,
           "latam_average_value": 6.43695318605753
         },
         "physicians": {
@@ -3724,7 +3724,7 @@
           "value": 10.649,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.18991573511442,
+          "global_average_value": 6.18995755714954,
           "latam_average_value": 9.04975653454107
         },
         "gini": {
@@ -3788,7 +3788,7 @@
           "value": 1.95188244532532,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.21820961623246,
+          "global_average_value": 2.21811991018471,
           "latam_average_value": 1.27264877918808
         }
       },
@@ -3804,7 +3804,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.661,
-          "latam_average_value": 0.706
+          "latam_average_value": 0.712
         },
         "eys": {
           "value": 14.70340462,
@@ -3930,22 +3930,22 @@
           "value": 509795273806.715,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 35048255697763.2,
+          "global_average_value": 35039608347927.4,
           "latam_average_value": 2052785896654.39
         },
         "gdp_capita": {
           "value": 2855.94018885769,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 5539.32465002692,
+          "global_average_value": 5537.98832727948,
           "latam_average_value": 3839.19614822294
         },
         "gdp_growth": {
           "value": 3.05346185909312,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.31891535273219,
-          "latam_average_value": 0.218218821588209
+          "global_average_value": 2.32389942102103,
+          "latam_average_value": 0.218123285902422
         },
         "inflation": {
           "value": 12.53,
@@ -3958,21 +3958,21 @@
           "value": 14.2305902713775,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 23.0931189850774,
-          "latam_average_value": 23.6124174941939
+          "global_average_value": 23.1014252925121,
+          "latam_average_value": 23.6134134266661
         },
         "imports_gdp": {
           "value": 13.3877671308534,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 22.9206836027725,
-          "latam_average_value": 22.5245861637223
+          "global_average_value": 22.9415432610534,
+          "latam_average_value": 22.5252571578851
         },
         "population": {
           "value": 178503484,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6327171255,
+          "global_average_value": 6327136548,
           "latam_average_value": 534691591
         },
         "life_expectancy": {
@@ -3986,21 +3986,21 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 81.7399978637695,
-          "latam_average_value": 89.4000015258789
+          "global_average_value": 81.6907730102539,
+          "latam_average_value": 89.0838928222656
         },
         "gov_edu_expenditure": {
           "value": 3.75037002563477,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.86491990089417,
+          "global_average_value": 3.87172496318817,
           "latam_average_value": 3.88385510444642
         },
         "health_expenditure": {
           "value": 8.69686985,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.33304326263169,
+          "global_average_value": 9.3327281199851,
           "latam_average_value": 6.29705464584344
         },
         "physicians": {
@@ -4034,7 +4034,7 @@
           "value": 10.641,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.41192315850576,
+          "global_average_value": 6.4119665076055,
           "latam_average_value": 9.38790662648606
         },
         "gini": {
@@ -4098,7 +4098,7 @@
           "value": 1.89577119915617,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.32227381214415,
+          "global_average_value": 2.32213364963505,
           "latam_average_value": 1.19263282868105
         }
       },
@@ -4114,7 +4114,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.668,
-          "latam_average_value": 0.711
+          "latam_average_value": 0.716
         },
         "eys": {
           "value": 14.7545585,
@@ -4240,22 +4240,22 @@
           "value": 558233745651.874,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 39288473726074.5,
+          "global_average_value": 39277863468137.5,
           "latam_average_value": 2091901149499.75
         },
         "gdp_capita": {
           "value": 3090.6070097455,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 6129.8663827398,
+          "global_average_value": 6128.24042015342,
           "latam_average_value": 3862.13749613595
         },
         "gdp_growth": {
           "value": 1.14082899824888,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.07416318395298,
-          "latam_average_value": 2.21067339617771
+          "global_average_value": 3.08520807840851,
+          "latam_average_value": 2.21071384126483
         },
         "inflation": {
           "value": 9.3,
@@ -4268,21 +4268,21 @@
           "value": 15.1807837086861,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 23.8581850782253,
-          "latam_average_value": 25.4702821300012
+          "global_average_value": 23.867396262353,
+          "latam_average_value": 25.4713564240995
         },
         "imports_gdp": {
           "value": 12.9596010144732,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 23.7011544495897,
-          "latam_average_value": 23.4165469518463
+          "global_average_value": 23.7232388952577,
+          "latam_average_value": 23.4172445169867
         },
         "population": {
           "value": 180622688,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6409352386,
+          "global_average_value": 6409321563,
           "latam_average_value": 541643365
         },
         "life_expectancy": {
@@ -4296,21 +4296,21 @@
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 82.2200012207031,
-          "latam_average_value": 90.0999984741211
+          "global_average_value": 82.1763229370117,
+          "latam_average_value": 89.8320083618164
         },
         "gov_edu_expenditure": {
           "value": null,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.05078494548797,
+          "global_average_value": 4.10311985015869,
           "latam_average_value": 3.53504991531372
         },
         "health_expenditure": {
           "value": 8.18899441,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.48254660035279,
+          "global_average_value": 9.48340383089313,
           "latam_average_value": 6.51871231312443
         },
         "physicians": {
@@ -4344,7 +4344,7 @@
           "value": 11.168,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.48402694619241,
+          "global_average_value": 6.48406561989399,
           "latam_average_value": 9.25661869657505
         },
         "gini": {
@@ -4408,7 +4408,7 @@
           "value": 1.50347763554507,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.38428384995201,
+          "global_average_value": 2.38414724038776,
           "latam_average_value": 1.12302691240187
         }
       },
@@ -4424,7 +4424,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.673,
-          "latam_average_value": 0.717
+          "latam_average_value": 0.716
         },
         "eys": {
           "value": 14.80589036,
@@ -4550,22 +4550,22 @@
           "value": 669289424806.307,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 44264898214305.3,
+          "global_average_value": 44248932944518.5,
           "latam_average_value": 2405470324871.32
         },
         "gdp_capita": {
           "value": 3663.823188064,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 6818.00375324835,
+          "global_average_value": 6815.51870767631,
           "latam_average_value": 4385.89830635253
         },
         "gdp_growth": {
           "value": 5.75996463670954,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.49537859755034,
-          "latam_average_value": 5.720114616301
+          "global_average_value": 4.48048172778772,
+          "latam_average_value": 5.7203157294899
         },
         "inflation": {
           "value": 7.6,
@@ -4578,21 +4578,21 @@
           "value": 16.5457615119353,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 25.711382828929,
-          "latam_average_value": 26.2951401183686
+          "global_average_value": 25.7237498991503,
+          "latam_average_value": 26.2962492036129
         },
         "imports_gdp": {
           "value": 13.1324909668183,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 25.4828470017015,
-          "latam_average_value": 24.1139945966739
+          "global_average_value": 25.5089814192985,
+          "latam_average_value": 24.1147129383802
         },
         "population": {
           "value": 182675143,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6492354627,
+          "global_average_value": 6492379354,
           "latam_average_value": 548455563
         },
         "life_expectancy": {
@@ -4606,21 +4606,21 @@
           "value": 88.620002746582,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 82.5599975585938,
-          "latam_average_value": 90.379997253418
+          "global_average_value": 82.5130233764648,
+          "latam_average_value": 90.1271591186523
         },
         "gov_edu_expenditure": {
-          "value": 3.97448992729187,
+          "value": 3.97447991371155,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.94351994991302,
+          "global_average_value": 3.91254997253418,
           "latam_average_value": 3.73531496524811
         },
         "health_expenditure": {
           "value": 8.12491989,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.37456805162795,
+          "global_average_value": 9.37565386063757,
           "latam_average_value": 6.59526757302703
         },
         "physicians": {
@@ -4654,7 +4654,7 @@
           "value": 10.072,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.32979745144597,
+          "global_average_value": 6.32976809825807,
           "latam_average_value": 8.75018243421292
         },
         "gini": {
@@ -4718,7 +4718,7 @@
           "value": 1.46126840890621,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.38413123392937,
+          "global_average_value": 2.38418487070171,
           "latam_average_value": 1.1151254176642
         }
       },
@@ -4734,7 +4734,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.68,
-          "latam_average_value": 0.723
+          "latam_average_value": 0.722
         },
         "eys": {
           "value": 14.85740079,
@@ -4860,22 +4860,22 @@
           "value": 891633839894.183,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 47938461749088.8,
+          "global_average_value": 47921370000984.4,
           "latam_average_value": 2903225604297.7
         },
         "gdp_capita": {
           "value": 4827.78173074714,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 7290.5661453297,
+          "global_average_value": 7287.87734127854,
           "latam_average_value": 5229.89898576251
         },
         "gdp_growth": {
           "value": 3.20213206130431,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.0591513939052,
-          "latam_average_value": 4.0926769732141
+          "global_average_value": 4.06220521044169,
+          "latam_average_value": 4.09275654500925
         },
         "inflation": {
           "value": 5.69,
@@ -4888,48 +4888,48 @@
           "value": 15.2438292665623,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 26.9657520821338,
-          "latam_average_value": 25.551852712119
+          "global_average_value": 26.978030614098,
+          "latam_average_value": 25.5529304466421
         },
         "imports_gdp": {
           "value": 11.8429659377691,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 26.6706252702095,
-          "latam_average_value": 23.401940813602
+          "global_average_value": 26.6965553105037,
+          "latam_average_value": 23.4026379436163
         },
         "population": {
           "value": 184688101,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6575410029,
+          "global_average_value": 6575490744,
           "latam_average_value": 555120780
         },
         "life_expectancy": {
           "value": 71.832,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 69.111445965915,
+          "global_average_value": 69.1115416819,
           "latam_average_value": 72.5638143751286
         },
         "literacy": {
           "value": null,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 82.5699996948242,
-          "latam_average_value": 90.3600006103516
+          "global_average_value": 82.524772644043,
+          "latam_average_value": 90.0995635986328
         },
         "gov_edu_expenditure": {
-          "value": 4.47909021377563,
+          "value": 4.47908020019531,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.02098989486694
+          "global_average_value": 3.94113993644714
         },
         "health_expenditure": {
           "value": 8.03539562,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.30493157332253,
+          "global_average_value": 9.30629023538618,
           "latam_average_value": 6.68717068537293
         },
         "physicians": {
@@ -4963,7 +4963,7 @@
           "value": 10.551,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.22399179620437,
+          "global_average_value": 6.22389956731637,
           "latam_average_value": 8.23739951394743
         },
         "gini": {
@@ -5027,7 +5027,7 @@
           "value": 1.52401346273319,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.38654958497296,
+          "global_average_value": 2.38649819332582,
           "latam_average_value": 1.19258615239155
         }
       },
@@ -5043,7 +5043,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.686,
-          "latam_average_value": 0.729
+          "latam_average_value": 0.728
         },
         "eys": {
           "value": 14.90909044,
@@ -5169,22 +5169,22 @@
           "value": 1107626541434.92,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 51965655998564.4,
+          "global_average_value": 51951585362629.9,
           "latam_average_value": 3397326624081.07
         },
         "gdp_capita": {
           "value": 5934.14470924968,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 7803.194672226,
+          "global_average_value": 7800.99904326887,
           "latam_average_value": 6047.73392908046
         },
         "gdp_growth": {
           "value": 3.96198871122617,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.48913510541212,
-          "latam_average_value": 5.26208115771726
+          "global_average_value": 4.48842167955132,
+          "latam_average_value": 5.26222094908245
         },
         "inflation": {
           "value": 3.14,
@@ -5197,49 +5197,49 @@
           "value": 14.3743163038801,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.6085879852901,
-          "latam_average_value": 25.5393766395648
+          "global_average_value": 28.619698712977,
+          "latam_average_value": 25.5404538479488
         },
         "imports_gdp": {
           "value": 11.6673835879099,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.1123836913082,
-          "latam_average_value": 23.3158941458233
+          "global_average_value": 28.1341342983296,
+          "latam_average_value": 23.3165887125645
         },
         "population": {
           "value": 186653106,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6659536021,
+          "global_average_value": 6659606683,
           "latam_average_value": 561751999
         },
         "life_expectancy": {
           "value": 72.296,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 69.4690022328376,
+          "global_average_value": 69.4690857252565,
           "latam_average_value": 72.8332266680253
         },
         "literacy": {
           "value": 89.620002746582,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 82.5299987792969,
-          "latam_average_value": 90.5699996948242
+          "global_average_value": 82.4836196899414,
+          "latam_average_value": 90.3297119140625
         },
         "gov_edu_expenditure": {
           "value": 4.87060022354126,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.99198496341705,
-          "latam_average_value": 3.91671991348267
+          "global_average_value": 4.02608013153076,
+          "latam_average_value": 4.02246499061584
         },
         "health_expenditure": {
           "value": 8.24952507,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.21922617412957,
+          "global_average_value": 9.22015952266788,
           "latam_average_value": 6.72683666763542
         },
         "physicians": {
@@ -5273,7 +5273,7 @@
           "value": 9.692,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.97382359730159,
+          "global_average_value": 5.97374472399283,
           "latam_average_value": 7.61413600233204
         },
         "gini": {
@@ -5342,7 +5342,7 @@
           "value": 1.48108495636286,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.34454194514391,
+          "global_average_value": 2.34457185011057,
           "latam_average_value": 1.17753930673288
         }
       },
@@ -5358,7 +5358,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.692,
-          "latam_average_value": 0.736
+          "latam_average_value": 0.735
         },
         "eys": {
           "value": 14.96095992,
@@ -5484,22 +5484,22 @@
           "value": 1397114486368.67,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 58574302755950.8,
+          "global_average_value": 58558197923086.7,
           "latam_average_value": 3998763226331.27
         },
         "gdp_capita": {
           "value": 7409.69130673473,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 8685.33108680793,
+          "global_average_value": 8682.93064971679,
           "latam_average_value": 7035.79956287181
         },
         "gdp_growth": {
           "value": 6.06987060678338,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.43123376835284,
-          "latam_average_value": 5.28777913967085
+          "global_average_value": 4.43197781301312,
+          "latam_average_value": 5.28787467994695
         },
         "inflation": {
           "value": 4.46,
@@ -5512,21 +5512,21 @@
           "value": 13.3276751040789,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.5557805539087,
-          "latam_average_value": 24.468307644577
+          "global_average_value": 29.5684782816687,
+          "latam_average_value": 24.4693396772721
         },
         "imports_gdp": {
           "value": 11.9649362714605,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.8870184592409,
-          "latam_average_value": 23.1300591414663
+          "global_average_value": 28.9039118838865,
+          "latam_average_value": 23.1307481717635
         },
         "population": {
           "value": 188552320,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6744049498,
+          "global_average_value": 6744059153,
           "latam_average_value": 568345245
         },
         "life_expectancy": {
@@ -5540,21 +5540,21 @@
           "value": 90.0100021362305,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 83.1199722290039,
-          "latam_average_value": 91.4100036621094
+          "global_average_value": 83.0748519897461,
+          "latam_average_value": 91.2818069458008
         },
         "gov_edu_expenditure": {
-          "value": 4.97426986694336,
+          "value": 4.97425985336304,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.04881000518799,
-          "latam_average_value": 4.08301019668579
+          "global_average_value": 4.07983016967773,
+          "latam_average_value": 4.27280521392822
         },
         "health_expenditure": {
           "value": 8.20182991,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.05877007772008,
+          "global_average_value": 9.05957931167952,
           "latam_average_value": 6.8877700939627
         },
         "physicians": {
@@ -5588,7 +5588,7 @@
           "value": 9.28,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.77491185936386,
+          "global_average_value": 5.77490010797932,
           "latam_average_value": 7.22630490484512
         },
         "gini": {
@@ -5657,7 +5657,7 @@
           "value": 1.46629209992902,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.30509616598742,
+          "global_average_value": 2.30504567736709,
           "latam_average_value": 1.2218249088353
         }
       },
@@ -5673,7 +5673,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.696,
-          "latam_average_value": 0.742
+          "latam_average_value": 0.74
         },
         "eys": {
           "value": 15.01300985,
@@ -5799,22 +5799,22 @@
           "value": 1695855083497.52,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 64378551514749.3,
+          "global_average_value": 64357983959601.4,
           "latam_average_value": 4644092806762.82
         },
         "gdp_capita": {
           "value": 8908.33176538648,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 9425.73781604822,
+          "global_average_value": 9422.69677892674,
           "latam_average_value": 8077.96531899755
         },
         "gdp_growth": {
           "value": 5.09419544658736,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.09160448064915,
-          "latam_average_value": 3.68881572228064
+          "global_average_value": 2.08779430849353,
+          "latam_average_value": 3.68892607254148
         },
         "inflation": {
           "value": 5.9,
@@ -5827,21 +5827,21 @@
           "value": 13.5340005128387,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.6928407075335,
-          "latam_average_value": 23.8516890782365
+          "global_average_value": 30.7108073207095,
+          "latam_average_value": 23.852695102724
         },
         "imports_gdp": {
           "value": 13.7235689045173,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.144498750845,
-          "latam_average_value": 24.1376879535622
+          "global_average_value": 30.1624116833825,
+          "latam_average_value": 24.1384070004619
         },
         "population": {
           "value": 190367302,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6830080867,
+          "global_average_value": 6830102408,
           "latam_average_value": 574908733
         },
         "life_expectancy": {
@@ -5855,21 +5855,21 @@
           "value": 90.0400009155273,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 83.4800033569336,
-          "latam_average_value": 91.7099990844727
+          "global_average_value": 83.4349670410156,
+          "latam_average_value": 91.5599594116211
         },
         "gov_edu_expenditure": {
-          "value": 5.26884984970093,
+          "value": 5.2688398361206,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.22755002975464,
-          "latam_average_value": 4.60607004165649
+          "global_average_value": 4.22757005691528,
+          "latam_average_value": 4.60609006881714
         },
         "health_expenditure": {
           "value": 8.01128483,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.05444921266242,
+          "global_average_value": 9.05582591135817,
           "latam_average_value": 6.94938932794772
         },
         "physicians": {
@@ -5903,7 +5903,7 @@
           "value": 8.268,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.82419029603435,
+          "global_average_value": 5.82416227100626,
           "latam_average_value": 6.83921032197309
         },
         "gini": {
@@ -5972,7 +5972,7 @@
           "value": 1.44192408837717,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.36582602755031,
+          "global_average_value": 2.36570194673651,
           "latam_average_value": 1.26924061802242
         }
       },
@@ -5988,7 +5988,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.699,
-          "latam_average_value": 0.743
+          "latam_average_value": 0.742
         },
         "eys": {
           "value": 15.06524087,
@@ -6114,22 +6114,22 @@
           "value": 1666996438581.43,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 61049315651690.3,
+          "global_average_value": 61039606069841,
           "latam_average_value": 4357538710237.47
         },
         "gdp_capita": {
           "value": 8678.6592244676,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 8827.04322994898,
+          "global_average_value": 8825.60140480575,
           "latam_average_value": 7495.05965615866
         },
         "gdp_growth": {
           "value": -0.125812002161169,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": -1.33303814192512,
-          "latam_average_value": -2.30254101109891
+          "global_average_value": -1.32972218515556,
+          "latam_average_value": -2.30253434588421
         },
         "inflation": {
           "value": 4.31,
@@ -6142,21 +6142,21 @@
           "value": 10.8513711347491,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 26.1681408236416,
-          "latam_average_value": 20.9168992627541
+          "global_average_value": 26.1777346164338,
+          "latam_average_value": 20.9177815026825
         },
         "imports_gdp": {
           "value": 11.2546044712842,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 25.5273629567983,
-          "latam_average_value": 20.1616879454239
+          "global_average_value": 25.5354312876507,
+          "latam_average_value": 20.1622885508542
         },
         "population": {
           "value": 192079951,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 6916168196,
+          "global_average_value": 6916197919,
           "latam_average_value": 581388129
         },
         "life_expectancy": {
@@ -6170,21 +6170,21 @@
           "value": 90.3000030517578,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 83.8000030517578,
-          "latam_average_value": 91.9000015258789
+          "global_average_value": 83.7661590576172,
+          "latam_average_value": 91.7947006225586
         },
         "gov_edu_expenditure": {
           "value": 5.46355009078979,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.65950012207031,
-          "latam_average_value": 5.46355009078979
+          "global_average_value": 4.58856511116027,
+          "latam_average_value": 5.20644497871398
         },
         "health_expenditure": {
           "value": 8.39480495,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.78720427630433,
+          "global_average_value": 9.78792588406852,
           "latam_average_value": 7.51163036002812
         },
         "physicians": {
@@ -6218,7 +6218,7 @@
           "value": 9.419,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.40956451671123,
+          "global_average_value": 6.40952173805275,
           "latam_average_value": 7.81478715032184
         },
         "gini": {
@@ -6287,7 +6287,7 @@
           "value": 1.53862567601211,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.5958335767501,
+          "global_average_value": 2.59569328658262,
           "latam_average_value": 1.38018928601241
         }
       },
@@ -6303,7 +6303,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.705,
-          "latam_average_value": 0.747
+          "latam_average_value": 0.746
         },
         "eys": {
           "value": 15.1176536,
@@ -6459,22 +6459,22 @@
           "value": 2208837745100.55,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 66893676131662.7,
-          "latam_average_value": 5397655976518.38
+          "global_average_value": 66879793496341.2,
+          "latam_average_value": 5397524350474.21
         },
         "gdp_capita": {
           "value": 11403.2821278747,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 9555.06543969497,
-          "latam_average_value": 9183.55248272125
+          "global_average_value": 9552.94836190871,
+          "latam_average_value": 9183.32853464267
         },
         "gdp_growth": {
           "value": 7.52822581815364,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 4.52085213873801,
-          "latam_average_value": 6.15136362667808
+          "global_average_value": 4.51921282095714,
+          "latam_average_value": 6.15133414356701
         },
         "inflation": {
           "value": 5.91,
@@ -6487,56 +6487,56 @@
           "value": 10.8655847752557,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.4066725343368,
-          "latam_average_value": 21.1797893467448
+          "global_average_value": 28.4141164709067,
+          "latam_average_value": 21.1800644210755
         },
         "imports_gdp": {
           "value": 11.9065933379213,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.6289901195249,
-          "latam_average_value": 20.9713508196525
+          "global_average_value": 27.6860404665773,
+          "latam_average_value": 20.9714527640896
         },
         "population": {
           "value": 193701929,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7000860073,
+          "global_average_value": 7000958339,
           "latam_average_value": 587752505
         },
         "life_expectancy": {
           "value": 73.779,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 70.6826307784169,
+          "global_average_value": 70.682753753682,
           "latam_average_value": 73.4093227755616
         },
         "literacy": {
           "value": 90.379997253418,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 84.370002746582,
-          "latam_average_value": 91.8199996948242
+          "global_average_value": 84.3349227905273,
+          "latam_average_value": 91.6736221313477
         },
         "gov_edu_expenditure": {
           "value": 5.64879989624023,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.18953990936279,
+          "global_average_value": 4.20698022842407,
           "latam_average_value": 4.60028982162476
         },
         "health_expenditure": {
           "value": 7.94516611,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.45322811532614,
-          "latam_average_value": 7.22061007734516
+          "global_average_value": 9.45449060422475,
+          "latam_average_value": 7.22065730639363
         },
         "physicians": {
           "value": null,
           "title": "Médicos por 1.000 habitantes",
           "source": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 1.49084091687656,
+          "global_average_value": 1.49088982893451,
           "latam_average_value": 1.99648880487945
         },
         "under5_mortality": {
@@ -6564,7 +6564,7 @@
           "value": 8.42,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.28118787402204,
+          "global_average_value": 6.28105368303364,
           "latam_average_value": 7.21826756521545
         },
         "gini": {
@@ -6634,8 +6634,8 @@
           "value": 1.53940698128362,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.4972777699612,
-          "latam_average_value": 1.34596007362968
+          "global_average_value": 2.49721299268993,
+          "latam_average_value": 1.34597501247756
         }
       },
       "government": {
@@ -6806,22 +6806,22 @@
           "value": 2616156223917.69,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 74388644404622.5,
-          "latam_average_value": 6139314989246.27
+          "global_average_value": 74375886400281,
+          "latam_average_value": 6139295780912.78
         },
         "gdp_capita": {
           "value": 13396.6243562986,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10496.9310026996,
-          "latam_average_value": 10334.0365238871
+          "global_average_value": 10494.9585971792,
+          "latam_average_value": 10334.0041913516
         },
         "gdp_growth": {
           "value": 3.97442307944702,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.31431839310659,
-          "latam_average_value": 4.39575762072286
+          "global_average_value": 3.32354227346367,
+          "latam_average_value": 4.39577962382711
         },
         "inflation": {
           "value": 6.5,
@@ -6834,49 +6834,49 @@
           "value": 11.5825126785455,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.2511364050789,
-          "latam_average_value": 22.4763249849093
+          "global_average_value": 30.2586107583616,
+          "latam_average_value": 22.4772066601115
         },
         "imports_gdp": {
           "value": 12.3518924973266,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.4125680435201,
-          "latam_average_value": 22.367377366544
+          "global_average_value": 29.4672567643896,
+          "latam_average_value": 22.3679854636938
         },
         "population": {
           "value": 195284734,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7086704141,
+          "global_average_value": 7086820373,
           "latam_average_value": 594086829
         },
         "life_expectancy": {
           "value": 74.047,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 70.9688028224075,
+          "global_average_value": 70.9689514027432,
           "latam_average_value": 73.9248923022491
         },
         "literacy": {
           "value": 91.4100036621094,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 84.7099990844727,
-          "latam_average_value": 92.5199966430664
+          "global_average_value": 84.6783065795898,
+          "latam_average_value": 92.4401779174805
         },
         "gov_edu_expenditure": {
           "value": 5.73741006851196,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.06764507293701,
+          "global_average_value": 4.06764006614685,
           "latam_average_value": 4.14937019348145
         },
         "health_expenditure": {
           "value": 7.78819132,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.31161104990118,
+          "global_average_value": 9.31296098053229,
           "latam_average_value": 7.14020410908634
         },
         "physicians": {
@@ -6910,7 +6910,7 @@
           "value": 7.578,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.14906482504464,
+          "global_average_value": 6.14893444436788,
           "latam_average_value": 6.71534566285068
         },
         "gini": {
@@ -6981,7 +6981,7 @@
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
           "global_average_value": 2.38904895053235,
-          "latam_average_value": 1.26899732448323
+          "latam_average_value": 1.26899868692436
         }
       },
       "government": {
@@ -6996,7 +6996,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.716,
-          "latam_average_value": 0.758
+          "latam_average_value": 0.757
         },
         "eys": {
           "value": 15.22302673,
@@ -7152,22 +7152,22 @@
           "value": 2465227802806.76,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 76055253368044.6,
-          "latam_average_value": 6201531036318.3
+          "global_average_value": 76038025188713.6,
+          "latam_average_value": 6201752030181.74
         },
         "gdp_capita": {
           "value": 12521.7213519966,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10597.8460782595,
-          "latam_average_value": 10328.6495660788
+          "global_average_value": 10595.2578726374,
+          "latam_average_value": 10329.017631345
         },
         "gdp_growth": {
           "value": 1.92117598576537,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.74743359443481,
-          "latam_average_value": 2.64583304322976
+          "global_average_value": 2.7455975335198,
+          "latam_average_value": 2.64787562345576
         },
         "inflation": {
           "value": 5.84,
@@ -7180,49 +7180,49 @@
           "value": 11.8775390704316,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.021947362552,
-          "latam_average_value": 22.2339462567373
+          "global_average_value": 30.0300528186657,
+          "latam_average_value": 22.2342606750437
         },
         "imports_gdp": {
           "value": 13.2367345403083,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.1136705617962,
-          "latam_average_value": 22.6742880867864
+          "global_average_value": 29.1739601508519,
+          "latam_average_value": 22.6743152465467
         },
         "population": {
           "value": 196876111,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7176482165,
+          "global_average_value": 7176609206,
           "latam_average_value": 600420316
         },
         "life_expectancy": {
           "value": 74.335,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 71.2645542969028,
+          "global_average_value": 71.2647174752837,
           "latam_average_value": 74.1643943654901
         },
         "literacy": {
           "value": 91.3399963378906,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 84.9100036621094,
-          "latam_average_value": 92.8300018310547
+          "global_average_value": 84.885498046875,
+          "latam_average_value": 92.7685165405273
         },
         "gov_edu_expenditure": {
           "value": 5.85510015487671,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
           "global_average_value": 4.03481006622315,
-          "latam_average_value": 4.76829504966736
+          "latam_average_value": 4.7682900428772
         },
         "health_expenditure": {
           "value": 7.73637724,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.32361659254147,
+          "global_average_value": 9.32578568045729,
           "latam_average_value": 7.13984183680075
         },
         "physicians": {
@@ -7256,7 +7256,7 @@
           "value": 7.251,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.15209851207895,
+          "global_average_value": 6.1519808773319,
           "latam_average_value": 6.42118292240463
         },
         "gini": {
@@ -7326,7 +7326,7 @@
           "value": 1.37865646470437,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.35277285987609,
+          "global_average_value": 2.3528399460822,
           "latam_average_value": 1.28540495558558
         },
         "homeless_cadunico": {
@@ -7347,7 +7347,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.72,
-          "latam_average_value": 0.762
+          "latam_average_value": 0.761
         },
         "eys": {
           "value": 15.25395966,
@@ -7503,22 +7503,22 @@
           "value": 2472819535557.21,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 78171001460419,
-          "latam_average_value": 6252125316234.8
+          "global_average_value": 78161911212818.9,
+          "latam_average_value": 6252273860845.12
         },
         "gdp_capita": {
           "value": 12458.8912138813,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10759.3457336689,
-          "latam_average_value": 10305.4184021496
+          "global_average_value": 10757.9642208644,
+          "latam_average_value": 10305.663249187
         },
         "gdp_growth": {
           "value": 3.00482266944432,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.88974765617328,
-          "latam_average_value": 2.71733038737128
+          "global_average_value": 2.90270191345074,
+          "latam_average_value": 2.71724711656066
         },
         "inflation": {
           "value": 5.91,
@@ -7531,50 +7531,50 @@
           "value": 11.7422306460189,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.0216702644806,
-          "latam_average_value": 21.6045582644188
+          "global_average_value": 30.0283703111888,
+          "latam_average_value": 21.60479901607
         },
         "imports_gdp": {
           "value": 14.0437266814484,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.0721813449547,
-          "latam_average_value": 23.2886063281325
+          "global_average_value": 29.132342266816,
+          "latam_average_value": 23.2887055743399
         },
         "population": {
           "value": 198478299,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7265404737,
+          "global_average_value": 7265492765,
           "latam_average_value": 606683307
         },
         "life_expectancy": {
           "value": 74.609,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 71.5334887297047,
+          "global_average_value": 71.5336007710135,
           "latam_average_value": 74.3809772735109
         },
         "literacy": {
           "value": 91.4800033569336,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 85.2099990844727,
-          "latam_average_value": 92.8099975585938
+          "global_average_value": 85.2002868652344,
+          "latam_average_value": 92.7565536499023
         },
         "gov_edu_expenditure": {
           "value": 5.8388500213623,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.34479999542236,
+          "global_average_value": 4.28200006484985,
           "latam_average_value": 4.87855005264282
         },
         "health_expenditure": {
           "value": 7.9766016,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.29032296221062,
-          "latam_average_value": 7.30104489931839
+          "global_average_value": 9.29206428250917,
+          "latam_average_value": 7.30100333154062
         },
         "physicians": {
           "value": 1.906,
@@ -7607,7 +7607,7 @@
           "value": 7.071,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.09934489950025,
+          "global_average_value": 6.09917960949874,
           "latam_average_value": 6.37856594564285
         },
         "gini": {
@@ -7677,8 +7677,8 @@
           "value": 1.32944608382557,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.28235689737619,
-          "latam_average_value": 1.28839253907178
+          "global_average_value": 2.28187824476952,
+          "latam_average_value": 1.28838219969366
         },
         "homeless_cadunico": {
           "value": 22922,
@@ -7698,7 +7698,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.725,
-          "latam_average_value": 0.765
+          "latam_average_value": 0.764
         },
         "eys": {
           "value": 15.38914967,
@@ -7854,22 +7854,22 @@
           "value": 2456043727198.85,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 80243543597078.9,
-          "latam_average_value": 6218059801942.29
+          "global_average_value": 80234378182411,
+          "latam_average_value": 6218034742505.77
         },
         "gdp_capita": {
           "value": 12274.9939689363,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10912.2447775638,
-          "latam_average_value": 10146.146495038
+          "global_average_value": 10910.9287452024,
+          "latam_average_value": 10146.105604998
         },
         "gdp_growth": {
           "value": 0.503955740242247,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.16849193058364,
-          "latam_average_value": 1.19675253046896
+          "global_average_value": 3.17189923327108,
+          "latam_average_value": 1.19694905271659
         },
         "inflation": {
           "value": 6.41,
@@ -7882,21 +7882,21 @@
           "value": 11.0119428190539,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.7347843037895,
-          "latam_average_value": 21.7336576713402
+          "global_average_value": 29.7388942731008,
+          "latam_average_value": 21.7329753348789
         },
         "imports_gdp": {
           "value": 13.6734629940752,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.8565789808927,
-          "latam_average_value": 22.7339202961129
+          "global_average_value": 28.9211505963764,
+          "latam_average_value": 22.7336500284324
         },
         "population": {
           "value": 200085127,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7353532223,
+          "global_average_value": 7353579155,
           "latam_average_value": 612849401
         },
         "life_expectancy": {
@@ -7910,22 +7910,22 @@
           "value": 91.7300033569336,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 85.5599975585938,
-          "latam_average_value": 93.3099975585938
+          "global_average_value": 85.5398712158203,
+          "latam_average_value": 93.2594528198242
         },
         "gov_edu_expenditure": {
           "value": 5.94848012924194,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.20045018196106,
-          "latam_average_value": 4.69057488441467
+          "global_average_value": 4.25393009185791,
+          "latam_average_value": 4.69056987762451
         },
         "health_expenditure": {
           "value": 8.39644146,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.39433129675668,
-          "latam_average_value": 7.44853818512409
+          "global_average_value": 9.39607207076149,
+          "latam_average_value": 7.44851313901398
         },
         "physicians": {
           "value": null,
@@ -7958,7 +7958,7 @@
           "value": 6.755,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.9574710533091,
+          "global_average_value": 5.95731133430306,
           "latam_average_value": 6.18310613899891
         },
         "gini": {
@@ -8028,8 +8028,8 @@
           "value": 1.330244423168,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.22756509453752,
-          "latam_average_value": 1.25339728092341
+          "global_average_value": 2.22714496562497,
+          "latam_average_value": 1.25339888721894
         },
         "homeless_cadunico": {
           "value": 37419,
@@ -8049,7 +8049,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.729,
-          "latam_average_value": 0.767
+          "latam_average_value": 0.766
         },
         "eys": {
           "value": 15.27972984,
@@ -8205,22 +8205,22 @@
           "value": 1802212206814.5,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 75839351828606.1,
-          "latam_average_value": 5289417937086.3
+          "global_average_value": 75852148789008.7,
+          "latam_average_value": 5289491994531.97
         },
         "gdp_capita": {
           "value": 8936.19661712113,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10191.9752512663,
-          "latam_average_value": 8546.9179023802
+          "global_average_value": 10193.590253001,
+          "latam_average_value": 8547.03756827081
         },
         "gdp_growth": {
           "value": -3.54576339269425,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.12721325699906,
-          "latam_average_value": 0.239853960080637
+          "global_average_value": 3.1532288652316,
+          "latam_average_value": 0.238971937570369
         },
         "inflation": {
           "value": 10.67,
@@ -8233,50 +8233,50 @@
           "value": 12.900191418386,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.0495689042812,
-          "latam_average_value": 22.4652109909731
+          "global_average_value": 28.0430172081206,
+          "latam_average_value": 22.4652643120496
         },
         "imports_gdp": {
           "value": 14.0534345189741,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.2961891347011,
-          "latam_average_value": 23.6333880896017
+          "global_average_value": 27.3486118195065,
+          "latam_average_value": 23.6332297117359
         },
         "population": {
           "value": 201675532,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7441084771,
+          "global_average_value": 7441161250,
           "latam_average_value": 618868462
         },
         "life_expectancy": {
           "value": 75.106,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 71.9656376386893,
+          "global_average_value": 71.9657378142368,
           "latam_average_value": 74.7432221893097
         },
         "literacy": {
           "value": 92.0500030517578,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 85.9599990844727,
-          "latam_average_value": 93.4499969482422
+          "global_average_value": 85.9786834716797,
+          "latam_average_value": 93.4405212402344
         },
         "gov_edu_expenditure": {
           "value": 6.24105978012085,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.21141505241394,
-          "latam_average_value": 4.44749157539063
+          "global_average_value": 4.20636987686157,
+          "latam_average_value": 4.46278979349353
         },
         "health_expenditure": {
           "value": 8.90929985,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.66498309470511,
-          "latam_average_value": 7.80287932501018
+          "global_average_value": 9.66531334294196,
+          "latam_average_value": 7.80286491368028
         },
         "physicians": {
           "value": null,
@@ -8309,7 +8309,7 @@
           "value": 8.538,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.9985085966435,
+          "global_average_value": 5.99830570930436,
           "latam_average_value": 6.67695891386519
         },
         "gini": {
@@ -8379,8 +8379,8 @@
           "value": 1.36551715396161,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.22732850886029,
-          "latam_average_value": 1.21442030937582
+          "global_average_value": 2.22672487435146,
+          "latam_average_value": 1.21441791346533
         },
         "homeless_cadunico": {
           "value": 52440,
@@ -8400,7 +8400,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.733,
-          "latam_average_value": 0.769
+          "latam_average_value": 0.768
         },
         "eys": {
           "value": 15.34652996,
@@ -8556,22 +8556,22 @@
           "value": 1795693482853.01,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 77084966373474.1,
-          "latam_average_value": 5148783766945.08
+          "global_average_value": 77099842097576.3,
+          "latam_average_value": 5148738492399.45
         },
         "gdp_capita": {
           "value": 8836.28652735657,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10239.4656645738,
-          "latam_average_value": 8241.51169070648
+          "global_average_value": 10241.2602261878,
+          "latam_average_value": 8241.43922102937
         },
         "gdp_growth": {
           "value": -3.27591690782192,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.78974074234588,
-          "latam_average_value": -0.730974962811175
+          "global_average_value": 2.79841528816081,
+          "latam_average_value": -0.730663433592994
         },
         "inflation": {
           "value": 6.29,
@@ -8584,49 +8584,49 @@
           "value": 12.4666790429968,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.0845087597038,
-          "latam_average_value": 22.5908499201777
+          "global_average_value": 27.083618751412,
+          "latam_average_value": 22.5907346404246
         },
         "imports_gdp": {
           "value": 12.0670030347037,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 26.3476668746597,
-          "latam_average_value": 22.845556060854
+          "global_average_value": 26.4045169515159,
+          "latam_average_value": 22.8456441957536
         },
         "population": {
           "value": 203218114,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7528221579,
+          "global_average_value": 7528354948,
           "latam_average_value": 624737786
         },
         "life_expectancy": {
           "value": 75.081,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 72.1858228976021,
+          "global_average_value": 72.1859831607257,
           "latam_average_value": 74.6774848833781
         },
         "literacy": {
           "value": 92.8099975585938,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 86.2799987792969,
-          "latam_average_value": 93.8899993896484
+          "global_average_value": 86.3179473876953,
+          "latam_average_value": 93.9026031494141
         },
         "gov_edu_expenditure": {
-          "value": 6.31403017044067,
+          "value": 6.314040184021,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.15415000915528,
+          "global_average_value": 4.10849851492956,
           "latam_average_value": 4.41408840162469
         },
         "health_expenditure": {
           "value": 9.16901684,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.78596013948253,
+          "global_average_value": 9.78610232625961,
           "latam_average_value": 7.87340800749019
         },
         "physicians": {
@@ -8660,7 +8660,7 @@
           "value": 11.58,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.97088327776689,
+          "global_average_value": 5.9706258984326,
           "latam_average_value": 7.73682468877475
         },
         "gini": {
@@ -8730,8 +8730,8 @@
           "value": 1.34797541299482,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.17932726339969,
-          "latam_average_value": 1.19319226697146
+          "global_average_value": 2.17893556193885,
+          "latam_average_value": 1.1932004127907
         },
         "homeless_cadunico": {
           "value": 73874,
@@ -8751,7 +8751,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.737,
-          "latam_average_value": 0.772
+          "latam_average_value": 0.771
         },
         "eys": {
           "value": 15.47177029,
@@ -8907,77 +8907,77 @@
           "value": 2063514977365.65,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 82110104984460,
-          "latam_average_value": 5715231248363.46
+          "global_average_value": 82145668553350.7,
+          "latam_average_value": 5715354489744.53
         },
         "gdp_capita": {
           "value": 10080.5092819305,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10784.3950896297,
-          "latam_average_value": 9065.82390216762
+          "global_average_value": 10788.8166340568,
+          "latam_average_value": 9066.01939463497
         },
         "gdp_growth": {
           "value": 1.32286905404399,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.44658623167963,
-          "latam_average_value": 1.55352771899284
+          "global_average_value": 3.47596437997014,
+          "latam_average_value": 1.55305131153141
         },
         "inflation": {
           "value": 2.95,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
           "global_average_value": 2.25427651934812,
-          "latam_average_value": 2.19201010962985
+          "latam_average_value": 2.31224900002174
         },
         "exports_gdp": {
           "value": 12.5189678698768,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.0049092375751,
-          "latam_average_value": 22.3781770377139
+          "global_average_value": 27.9926107151296,
+          "latam_average_value": 22.3783456790622
         },
         "imports_gdp": {
           "value": 11.8007665044289,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.2581939316022,
-          "latam_average_value": 22.5465382444257
+          "global_average_value": 27.2975580484775,
+          "latam_average_value": 22.5462308192293
         },
         "population": {
           "value": 204703445,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7613788655,
+          "global_average_value": 7613964658,
           "latam_average_value": 630414986
         },
         "life_expectancy": {
           "value": 75.383,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 72.3662967648278,
+          "global_average_value": 72.3665057719657,
           "latam_average_value": 74.8318087892113
         },
         "literacy": {
           "value": 93.0800018310547,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 86.4700012207031,
-          "latam_average_value": 93.9199981689453
+          "global_average_value": 86.4670715332031,
+          "latam_average_value": 93.964599609375
         },
         "gov_edu_expenditure": {
           "value": 6.32047986984253,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.09265494346619,
+          "global_average_value": 4.06897020339966,
           "latam_average_value": 4.40769505500793
         },
         "health_expenditure": {
           "value": 9.47125053,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.66567188284731,
+          "global_average_value": 9.66513245617359,
           "latam_average_value": 8.05344889898208
         },
         "physicians": {
@@ -9011,7 +9011,7 @@
           "value": 12.792,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.89802388961045,
+          "global_average_value": 5.89771288263939,
           "latam_average_value": 8.02820612705932
         },
         "gini": {
@@ -9081,8 +9081,8 @@
           "value": 1.41402166797586,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.13097555086293,
-          "latam_average_value": 1.25360781135684
+          "global_average_value": 2.13043033672698,
+          "latam_average_value": 1.2536264278396
         },
         "homeless_cadunico": {
           "value": 101302,
@@ -9258,78 +9258,78 @@
           "value": 1916933898010.99,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 87310840056717.8,
-          "latam_average_value": 5581213957025.25
+          "global_average_value": 87364161186931.3,
+          "latam_average_value": 5581240327397.86
         },
         "gdp_capita": {
           "value": 9300.66164923219,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 11344.728168656,
-          "latam_average_value": 8778.55673829884
+          "global_average_value": 11351.3879167628,
+          "latam_average_value": 8778.5982156215
         },
         "gdp_growth": {
           "value": 1.783666761634,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.28663086462807,
-          "latam_average_value": 1.22291785556861
+          "global_average_value": 3.29469378794866,
+          "latam_average_value": 1.22160205152331
         },
         "inflation": {
           "value": 3.75,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
           "global_average_value": 2.4508342253648,
-          "latam_average_value": 2.37951816717811
+          "latam_average_value": 2.43489148067702
         },
         "exports_gdp": {
           "value": 14.6349994955075,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.8775959880908,
-          "latam_average_value": 24.5304480078813
+          "global_average_value": 28.8625398127114,
+          "latam_average_value": 24.5301080039438
         },
         "imports_gdp": {
           "value": 14.2412038808791,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.2036793090721,
-          "latam_average_value": 25.2036154389645
+          "global_average_value": 28.2283527675022,
+          "latam_average_value": 25.2034962557544
         },
         "population": {
           "value": 206107261,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7696159728,
+          "global_average_value": 7696341789,
           "latam_average_value": 635778081
         },
         "life_expectancy": {
           "value": 75.633,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 72.6442408544831,
+          "global_average_value": 72.6444418012572,
           "latam_average_value": 75.052717198381
         },
         "literacy": {
           "value": 93.2300033569336,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 86.7600021362305,
-          "latam_average_value": 94.0999984741211
+          "global_average_value": 86.8109130859375,
+          "latam_average_value": 94.1577529907227
         },
         "gov_edu_expenditure": {
           "value": 6.08851003646851,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.18293023109436,
+          "global_average_value": 4.19313438027197,
           "latam_average_value": 4.46145347505506
         },
         "health_expenditure": {
           "value": 9.46475029,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.57530680594516,
-          "latam_average_value": 7.81495657647715
+          "global_average_value": 9.57514590450075,
+          "latam_average_value": 7.81494823376414
         },
         "physicians": {
           "value": null,
@@ -9362,7 +9362,7 @@
           "value": 12.329,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.7595415280045,
+          "global_average_value": 5.75922723228692,
           "latam_average_value": 7.93331984460849
         },
         "gini": {
@@ -9432,7 +9432,7 @@
           "value": 1.46967772350671,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.10542540055738,
+          "global_average_value": 2.10480388727035,
           "latam_average_value": 1.24043002620498
         },
         "homeless_cadunico": {
@@ -9453,7 +9453,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.744,
-          "latam_average_value": 0.776
+          "latam_average_value": 0.775
         },
         "eys": {
           "value": 15.5401001,
@@ -9609,78 +9609,78 @@
           "value": 1873288205059.69,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 88796498078977.6,
-          "latam_average_value": 5473792638347.11
+          "global_average_value": 88859210502283.3,
+          "latam_average_value": 5473817461615.8
         },
         "gdp_capita": {
           "value": 9029.83326681073,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 11417.5958587724,
-          "latam_average_value": 8539.95940708219
+          "global_average_value": 11425.3978721488,
+          "latam_average_value": 8539.99813520379
         },
         "gdp_growth": {
           "value": 1.22077782360842,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.680308747553,
-          "latam_average_value": 0.317364964426716
+          "global_average_value": 2.68721363448334,
+          "latam_average_value": 0.319520051859513
         },
         "inflation": {
           "value": 4.31,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
           "global_average_value": 2.21677593359908,
-          "latam_average_value": 2.18225589066245
+          "latam_average_value": 2.25212191358027
         },
         "exports_gdp": {
           "value": 14.1229191913178,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.9427827143405,
-          "latam_average_value": 24.7322642652843
+          "global_average_value": 27.9220984305053,
+          "latam_average_value": 24.7317191837359
         },
         "imports_gdp": {
           "value": 14.7673386785785,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.3994278292694,
-          "latam_average_value": 25.0217595708612
+          "global_average_value": 27.4097485791711,
+          "latam_average_value": 25.021646491382
         },
         "population": {
           "value": 207455459,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7777162476,
+          "global_average_value": 7777340579,
           "latam_average_value": 640962372
         },
         "life_expectancy": {
           "value": 75.809,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 72.869911203356,
+          "global_average_value": 72.8700940768282,
           "latam_average_value": 75.2042598654921
         },
         "literacy": {
           "value": 93.8926266999537,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 86.7900009155273,
-          "latam_average_value": 94.2699966430664
+          "global_average_value": 86.8190078735352,
+          "latam_average_value": 94.3315582275391
         },
         "gov_edu_expenditure": {
           "value": 5.96346998214722,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.15775012969971,
-          "latam_average_value": 4.51068019866943
+          "global_average_value": 4.07843017578125,
+          "latam_average_value": 4.37823510169983
         },
         "health_expenditure": {
           "value": 9.61449146,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 9.69075766722247,
-          "latam_average_value": 7.86565022585942
+          "global_average_value": 9.69055672870254,
+          "latam_average_value": 7.86563631491259
         },
         "physicians": {
           "value": 2.351,
@@ -9713,7 +9713,7 @@
           "value": 11.936,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.58847960382446,
+          "global_average_value": 5.58820121561114,
           "latam_average_value": 8.00061467672947
         },
         "gini": {
@@ -9788,8 +9788,8 @@
           "value": 1.38279724638797,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.14532330834802,
-          "latam_average_value": 1.18018887271293
+          "global_average_value": 2.14450197250689,
+          "latam_average_value": 1.18019043507537
         },
         "homeless_cadunico": {
           "value": 174766,
@@ -9809,7 +9809,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.741,
-          "latam_average_value": 0.764
+          "latam_average_value": 0.762
         },
         "eys": {
           "value": 15.54889011,
@@ -9965,49 +9965,49 @@
           "value": 1476107231310.49,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 86388502867289.2,
-          "latam_average_value": 4627829769474.15
+          "global_average_value": 86457911408243.8,
+          "latam_average_value": 4627793419382.95
         },
         "gdp_capita": {
           "value": 7074.19378337644,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 10999.4917581781,
-          "latam_average_value": 7169.39235876451
+          "global_average_value": 11008.2432164981,
+          "latam_average_value": 7169.33604552935
         },
         "gdp_growth": {
           "value": -3.2767587964736,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": -2.8862118545708,
-          "latam_average_value": -6.85943781930433
+          "global_average_value": -2.8729835314235,
+          "latam_average_value": -6.86245756601906
         },
         "inflation": {
           "value": 4.52,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
           "global_average_value": 1.91983527270792,
-          "latam_average_value": 1.49389017299587
+          "latam_average_value": 1.76751592356698
         },
         "exports_gdp": {
           "value": 16.4535520094071,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 26.0288825961024,
-          "latam_average_value": 25.0008236246477
+          "global_average_value": 26.0207056699344,
+          "latam_average_value": 25.000939034941
         },
         "imports_gdp": {
           "value": 15.8485265343869,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 25.3807387283601,
-          "latam_average_value": 24.4245888164455
+          "global_average_value": 25.3490301554795,
+          "latam_average_value": 24.4247811600522
         },
         "population": {
           "value": 208660842,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7853863139,
+          "global_average_value": 7853924528,
           "latam_average_value": 645498187
         },
         "life_expectancy": {
@@ -10021,21 +10021,21 @@
           "value": 94.7444114331042,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 86.9800033569336,
-          "latam_average_value": 94.3300018310547
+          "global_average_value": 86.9698028564453,
+          "latam_average_value": 94.3635482788086
         },
         "gov_edu_expenditure": {
-          "value": 5.7714900970459,
+          "value": 5.77150011062622,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.34224486351013,
-          "latam_average_value": 4.53493916058743
+          "global_average_value": 4.29911017417908,
+          "latam_average_value": 4.54351360348267
         },
         "health_expenditure": {
           "value": 9.62326527,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 10.7456485237635,
+          "global_average_value": 10.7449481569344,
           "latam_average_value": 8.3631615717366
         },
         "physicians": {
@@ -10069,7 +10069,7 @@
           "value": 13.697,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.58768935720693,
+          "global_average_value": 6.58754697455279,
           "latam_average_value": 10.214072797585
         },
         "gini": {
@@ -10144,8 +10144,8 @@
           "value": 1.32666026860555,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.29282312177775,
-          "latam_average_value": 1.25969540051708
+          "global_average_value": 2.29187173038406,
+          "latam_average_value": 1.25969771297722
         },
         "homeless_cadunico": {
           "value": 194824,
@@ -10165,7 +10165,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.742,
-          "latam_average_value": 0.762
+          "latam_average_value": 0.761
         },
         "eys": {
           "value": 15.68163013,
@@ -10321,77 +10321,77 @@
           "value": 1670647398904.9,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 98780038374127.1,
-          "latam_average_value": 5383564425117.23
+          "global_average_value": 98867400951111.1,
+          "latam_average_value": 5383584094043.18
         },
         "gdp_capita": {
           "value": 7972.5366498646,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 12472.9074157191,
-          "latam_average_value": 8292.15210222359
+          "global_average_value": 12483.3567005297,
+          "latam_average_value": 8292.18239771423
         },
         "gdp_growth": {
           "value": 4.76260437908608,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 6.48508887596732,
-          "latam_average_value": 7.07608139571876
+          "global_average_value": 6.49508547243994,
+          "latam_average_value": 7.07371371360234
         },
         "inflation": {
           "value": 10.06,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
-          "global_average_value": 3.4676759410803,
-          "latam_average_value": 3.8780544241113
+          "global_average_value": 3.49505757399448,
+          "latam_average_value": 4.26105127422813
         },
         "exports_gdp": {
           "value": 19.1094303688709,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.4640230985894,
-          "latam_average_value": 27.1752106973646
+          "global_average_value": 28.4694347122443,
+          "latam_average_value": 27.1747778515648
         },
         "imports_gdp": {
           "value": 18.5469003909373,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 27.5322845788393,
-          "latam_average_value": 28.1917937252176
+          "global_average_value": 27.5055631646121,
+          "latam_average_value": 28.19169135223
         },
         "population": {
           "value": 209550294,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7919567995,
+          "global_average_value": 7919937187,
           "latam_average_value": 649236092
         },
         "life_expectancy": {
           "value": 73.038,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 71.2160780260296,
+          "global_average_value": 71.2164693463275,
           "latam_average_value": 71.8141764640132
         },
         "literacy": {
           "value": 94.7726170886975,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 87.1699981689453,
-          "latam_average_value": 94.5
+          "global_average_value": 87.1428527832031,
+          "latam_average_value": 94.4148101806641
         },
         "gov_edu_expenditure": {
           "value": 5.4969801902771,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.19910710491722,
-          "latam_average_value": 4.08717467298944
+          "global_average_value": 4.128335012,
+          "latam_average_value": 4.068489538
         },
         "health_expenditure": {
           "value": 9.63646507,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 10.2930273748612,
+          "global_average_value": 10.293109508227,
           "latam_average_value": 8.30098015765331
         },
         "physicians": {
@@ -10424,7 +10424,7 @@
           "value": 13.158,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 6.04556088000376,
+          "global_average_value": 6.04527375465429,
           "latam_average_value": 9.14468412313157
         },
         "gini": {
@@ -10499,7 +10499,7 @@
           "value": 1.14903763026142,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.14201747122269,
+          "global_average_value": 2.14138445863586,
           "latam_average_value": 1.10961874701793
         },
         "homeless_cadunico": {
@@ -10676,84 +10676,84 @@
           "value": 1951923942083.32,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 102862471365575,
-          "latam_average_value": 6147092422711.93
+          "global_average_value": 102945962594237,
+          "latam_average_value": 6147069220459.08
         },
         "gdp_capita": {
           "value": 9281.33334441234,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 12876.2377124072,
-          "latam_average_value": 9412.05924553392
+          "global_average_value": 12885.3637474586,
+          "latam_average_value": 9412.02371963591
         },
         "gdp_growth": {
           "value": 3.01669435393015,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 3.44001097265658,
-          "latam_average_value": 4.09058657203177
+          "global_average_value": 3.45755895562081,
+          "latam_average_value": 4.0965076691928
         },
         "inflation": {
           "value": 5.79,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
-          "global_average_value": 8.00279982052121,
-          "latam_average_value": 8.08552554700601
+          "global_average_value": 8.16059031991844,
+          "latam_average_value": 8.27477490232669
         },
         "exports_gdp": {
           "value": 19.6307650034371,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 30.7214011310868,
-          "latam_average_value": 28.0788486355739
+          "global_average_value": 30.7452564132887,
+          "latam_average_value": 28.0785413653092
         },
         "imports_gdp": {
           "value": 19.1853009729027,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.950740966666,
-          "latam_average_value": 29.9879733405979
+          "global_average_value": 29.9237499251678,
+          "latam_average_value": 29.9880867092027
         },
         "population": {
           "value": 210306415,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 7988550201,
+          "global_average_value": 7989371865,
           "latam_average_value": 653108131
         },
         "life_expectancy": {
           "value": 74.872,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 72.9689585478052,
+          "global_average_value": 72.9697343561482,
           "latam_average_value": 74.6472096226697
         },
         "literacy": {
-          "value": 94.376866160108,
+          "value": 95.0899963378906,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 87.3899993896484,
-          "latam_average_value": 94.6800003051758
+          "global_average_value": 87.2295227050781,
+          "latam_average_value": 94.5630798339844
         },
         "gov_edu_expenditure": {
-          "value": 5.61920976638794,
+          "value": 5.61922979354858,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.86129930773508,
+          "global_average_value": 3.77936313114014,
           "latam_average_value": 3.86129930773508
         },
         "health_expenditure": {
           "value": 9.38739491,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 10.0057568290408,
-          "latam_average_value": 7.95435978189847
+          "global_average_value": 10.0051039767644,
+          "latam_average_value": 7.95437105811381
         },
         "physicians": {
           "value": null,
           "title": "Médicos por 1.000 habitantes",
           "source": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 1.86093113170155,
+          "global_average_value": 1.86120219370818,
           "latam_average_value": 2.57421521940573
         },
         "under5_mortality": {
@@ -10780,7 +10780,7 @@
           "value": 9.231,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 5.23462796913747,
+          "global_average_value": 5.23446792913104,
           "latam_average_value": 6.93153207639263
         },
         "gini": {
@@ -10855,7 +10855,7 @@
           "value": 1.05240083845945,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.18738322356964,
+          "global_average_value": 2.18696318224898,
           "latam_average_value": 1.03751913928398
         },
         "homeless_cadunico": {
@@ -10881,7 +10881,7 @@
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
           "global_average_value": 0.76,
-          "latam_average_value": 0.783
+          "latam_average_value": 0.787
         },
         "eys": {
           "value": 16.01109457,
@@ -11047,78 +11047,78 @@
           "value": 2191131765684.63,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 107348614073350,
-          "latam_average_value": 6909980461601.21
+          "global_average_value": 107497875590360,
+          "latam_average_value": 6915786899976.44
         },
         "gdp_capita": {
           "value": 10377.5892792557,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 13313.8575826001,
-          "latam_average_value": 10507.6138782353
+          "global_average_value": 13330.3927191823,
+          "latam_average_value": 10516.4433984914
         },
         "gdp_growth": {
           "value": 3.24165532906981,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.85938493335971,
-          "latam_average_value": 2.20678468368601
+          "global_average_value": 2.86043018935295,
+          "latam_average_value": 2.21543386547536
         },
         "inflation": {
           "value": 4.62,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
           "global_average_value": 5.73316283034957,
-          "latam_average_value": 4.63202285403355
+          "latam_average_value": 4.70881783212245
         },
         "exports_gdp": {
           "value": 17.9693243032741,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.0719076019521,
-          "latam_average_value": 25.2018158524314
+          "global_average_value": 29.0663663968042,
+          "latam_average_value": 25.1763755100609
         },
         "imports_gdp": {
           "value": 15.6969055268697,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.2980465563442,
-          "latam_average_value": 25.5562519514196
+          "global_average_value": 28.2789288242911,
+          "latam_average_value": 25.6419053150954
         },
         "population": {
           "value": 211140729,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 8062923417,
+          "global_average_value": 8064119179,
           "latam_average_value": 657616519
         },
         "life_expectancy": {
           "value": 75.848,
           "title": "Expectativa de vida ao nascer",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 73.3302230276375,
+          "global_average_value": 73.3314470316846,
           "latam_average_value": 75.6435273357906
         },
         "literacy": {
           "value": 94.5725490635077,
           "title": "Taxa de alfabetização (% adultos)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 87.5800018310547,
-          "latam_average_value": 94.8300018310547
+          "global_average_value": 87.4445037841797,
+          "latam_average_value": 94.6775131225586
         },
         "gov_edu_expenditure": {
-          "value": null,
+          "value": 5.68025016784668,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 3.56927475138052,
-          "latam_average_value": 3.81964993476868
+          "global_average_value": 4.037059513,
+          "latam_average_value": 4.22849988937378
         },
         "health_expenditure": {
           "value": 9.73092747,
           "title": "Gasto em saúde (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 10.0604485010516,
-          "latam_average_value": 7.94355058922187
+          "global_average_value": 10.0586025910868,
+          "latam_average_value": 7.94525828597052
         },
         "physicians": {
           "value": 2.357,
@@ -11150,7 +11150,7 @@
           "value": 7.947,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.84991713588619,
+          "global_average_value": 4.84983997036236,
           "latam_average_value": 6.19254754786298
         },
         "gini": {
@@ -11225,8 +11225,8 @@
           "value": 0.9943852629,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.27374620878702,
-          "latam_average_value": 1.02818245120636
+          "global_average_value": 2.27290202632799,
+          "latam_average_value": 1.02794393745317
         },
         "homeless_cadunico": {
           "value": 261653,
@@ -11245,70 +11245,71 @@
           "value": 2185821648943.86,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 111669432109121,
-          "latam_average_value": 7088767706234.51
+          "global_average_value": 111929253908205,
+          "latam_average_value": 7093921828086.75
         },
         "gdp_capita": {
           "value": 10310.5488778166,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 13717.0909956338,
-          "latam_average_value": 10705.1067802788
+          "global_average_value": 13747.007461383,
+          "latam_average_value": 10712.889940729
         },
         "gdp_growth": {
           "value": 3.41931516597739,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.90001340156711,
-          "latam_average_value": 2.25497168830525
+          "global_average_value": 2.98309191782802,
+          "latam_average_value": 2.27970201122561
         },
         "inflation": {
           "value": 4.83,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
-          "global_average_value": 3.01447576977999,
-          "latam_average_value": 3.46497037946077
+          "global_average_value": 3.06587783058698,
+          "latam_average_value": 3.62770736940927
         },
         "exports_gdp": {
           "value": 17.9385794398128,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.077803037981,
-          "latam_average_value": 25.7658164426472
+          "global_average_value": 29.1110529457989,
+          "latam_average_value": 25.7563474751487
         },
         "imports_gdp": {
           "value": 17.6459444987261,
           "title": "Importações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.1121512588266,
-          "latam_average_value": 25.8849383792054
+          "global_average_value": 28.1364308927856,
+          "latam_average_value": 26.0231829052377
         },
         "population": {
           "value": 211998573,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 8140897523,
+          "global_average_value": 8142081411,
           "latam_average_value": 662185614
         },
         "life_expectancy": {
           "value": 76.023,
           "title": "Expectativa de vida (anos)",
           "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR (Banco Mundial)",
-          "global_average_value": 73.4818,
+          "global_average_value": 73.4830732048507,
           "latam_average_value": 75.8179100020065
         },
         "literacy": {
           "value": 94.739998,
           "title": "Taxa de alfabetização (%)",
           "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 87.7399978637695,
-          "latam_average_value": 94.9499969482422
+          "global_average_value": 87.7247772216797,
+          "latam_average_value": 94.7921981811523
         },
         "gov_edu_expenditure": {
           "value": null,
           "title": "Gasto do governo em educação (% do PIB)",
           "source": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": null
+          "global_average_value": 3.613741203,
+          "latam_average_value": 3.82301497459412
         },
         "health_expenditure": {
           "value": null,
@@ -11345,7 +11346,7 @@
           "value": 6.801,
           "title": "Taxa de desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.80627976615483,
+          "global_average_value": 4.80630170632427,
           "latam_average_value": 5.86943289832019
         },
         "gini": {
@@ -11402,7 +11403,8 @@
           "value": 0.796,
           "title": "Índice de Desenvolvimento Humano (IDH)",
           "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
-          "global_average_value": 0.763
+          "global_average_value": 0.763,
+          "latam_average_value": 0.79
         },
         "eys": {
           "value": 16.11895943,
@@ -11584,8 +11586,8 @@
           "value": 0.9590737136,
           "title": "Gasto do governo em defesa (% do PIB)",
           "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 2.43770797021285,
-          "latam_average_value": 1.15974643896584
+          "global_average_value": 2.43666968142932,
+          "latam_average_value": 1.15967187845488
         },
         "homeless_cadunico": {
           "value": 327925,
@@ -11616,7 +11618,7 @@
           "source": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom (Banco Central do Brasil)"
         },
         "public_debt_gross": {
-          "value": 78.64,
+          "value": 78.16,
           "title": "Dívida Bruta do Governo Geral (% PIB)",
           "source": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008 (Banco Central do Brasil)"
         },
@@ -11645,57 +11647,57 @@
           "value": 2279920092492.13,
           "title": "Produto Interno Bruto (PIB)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 118350166039396,
-          "latam_average_value": 7395989651242.09
+          "global_average_value": 118618878739043,
+          "latam_average_value": 7401175574512.44
         },
         "gdp_capita": {
           "value": 10713.285687,
           "title": "PIB per capita",
           "source": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR (Banco Mundial)",
-          "global_average_value": 14405.84845955,
-          "latam_average_value": 11095.2176548294
+          "global_average_value": 14436.9131403132,
+          "latam_average_value": 11102.9714705429
         },
         "gdp_growth": {
           "value": 2.285746,
           "title": "Crescimento do PIB (%)",
           "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR (Banco Mundial)",
-          "global_average_value": 2.921273,
-          "latam_average_value": 2.32153204967842
+          "global_average_value": 2.94930181793272,
+          "latam_average_value": 2.32316026752559
         },
         "exports_gdp": {
           "value": 17.820723,
           "title": "Exportações de bens e serviços (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 29.48075,
-          "latam_average_value": 26.1462714281691
+          "global_average_value": 29.5336174404874,
+          "latam_average_value": 26.1259951002981
         },
         "imports_gdp": {
           "value": 17.470759,
           "title": "Importações (% do PIB)",
           "source": "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 28.499194,
-          "latam_average_value": 26.4309130863694
+          "global_average_value": 28.616553102329,
+          "latam_average_value": 26.6178522651264
         },
         "population": {
           "value": 212812405,
           "title": "População total",
           "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR (Banco Mundial)",
-          "global_average_value": 8215424893,
-          "latam_average_value": 666592570
+          "global_average_value": 8216360214,
+          "latam_average_value": 666594127
         },
         "unemployment": {
           "value": 5.97,
           "title": "Desemprego (% da força de trabalho)",
           "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR (Banco Mundial)",
-          "global_average_value": 4.7913330740211,
+          "global_average_value": 4.79167094555329,
           "latam_average_value": 5.45907691012021
         },
         "inflation": {
           "value": 4.26,
           "title": "Inflação - IPCA (variação anual %)",
           "source": "https://sidra.ibge.gov.br/tabela/1737 (IBGE)",
-          "global_average_value": 3.04141321556539,
-          "latam_average_value": 2.08132127098375
+          "global_average_value": 3.17253034260247,
+          "latam_average_value": 2.30758626602755
         },
         "homeless_cadunico": {
           "value": 365822,
@@ -11705,165 +11707,173 @@
         "military_expenditure": {
           "value": 1.0544932096,
           "title": "Gasto do governo em defesa (% do PIB)",
-          "source": "",
-          "global_average_value": 2.47893026852095,
-          "latam_average_value": 1.06584096423606
+          "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=BR (Banco Mundial)",
+          "global_average_value": 2.4787885397278,
+          "latam_average_value": 1.06544464139925
         },
         "hdi": {
           "value": 0.798,
           "title": "Índice de Desenvolvimento Humano (IDH)",
-          "source": "",
-          "global_average_value": 0.764
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)",
+          "global_average_value": 0.764,
+          "latam_average_value": 0.792
         },
         "eys": {
           "value": 16.11895943,
           "title": "Anos esperados de escolaridade",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "mys": {
           "value": 8.743487522,
           "title": "Média de anos de escolaridade",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "gnipc": {
           "value": 19226.02899,
           "title": "Renda Nacional Bruta per capita (PPP $)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "gdi": {
           "value": 1.003,
           "title": "Índice de Desenvolvimento de Gênero (IDG)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "hdi_f": {
           "value": 0.797097117,
           "title": "IDH (feminino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "eys_f": {
           "value": 16.88479996,
           "title": "Anos esperados de escolaridade (feminino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "mys_f": {
           "value": 8.960319551,
           "title": "Média de anos de escolaridade (feminino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "gni_pc_f": {
           "value": 14802.02105,
           "title": "Renda Nacional Bruta per capita (feminino, PPP $)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "hdi_m": {
           "value": 0.794896328,
           "title": "IDH (masculino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "eys_m": {
           "value": 15.36240005,
           "title": "Anos esperados de escolaridade (masculino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "mys_m": {
           "value": 8.491645361,
           "title": "Média de anos de escolaridade (masculino)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "gni_pc_m": {
           "value": 23797.88472,
           "title": "Renda Nacional Bruta per capita (masculino, PPP $)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "ihdi": {
           "value": 0.642,
           "title": "IDH ajustado à desigualdade (IHDI)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "coef_ineq": {
           "value": 18.9007807,
           "title": "Coeficiente de desigualdade humana (%)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "loss": {
           "value": 19.54887218,
           "title": "Perda no IDH devido à desigualdade (%)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "ineq_le": {
           "value": 9.3231916,
           "title": "Desigualdade na expectativa de vida (%)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "ineq_edu": {
           "value": 14.94419873,
           "title": "Desigualdade na educação (%)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "ineq_inc": {
           "value": 32.43495178,
           "title": "Desigualdade na renda (%)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "gii": {
           "value": 0.376,
           "title": "Índice de Desigualdade de Gênero (IDG)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "mmr": {
           "value": 66.91036058,
           "title": "Razão de mortalidade materna (por 100 mil)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "abr": {
           "value": 39.944,
           "title": "Taxa de natalidade na adolescência (por 1.000)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "se_f": {
           "value": 68.30000305,
           "title": "% de mulheres no ensino secundário",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "se_m": {
           "value": 65.90000153,
           "title": "% de homens no ensino secundário",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "pr_f": {
           "value": 18.35016835,
           "title": "% de cadeiras parlamentares ocupadas por mulheres",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "pr_m": {
           "value": 81.64983165,
           "title": "% de cadeiras parlamentares ocupadas por homens",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "lfpr_f": {
           "value": 53.669,
           "title": "% de participação feminina na força de trabalho",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "lfpr_m": {
           "value": 73.45,
           "title": "% de participação masculina na força de trabalho",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "phdi": {
           "value": 0.712,
           "title": "IDH ajustado a pressões planetárias (PHDI)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "diff_hdi_phdi": {
           "value": 10.77694236,
           "title": "Diferença entre IDH e PHDI",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
         },
         "mf": {
           "value": 16.691,
           "title": "Pegada material per capita (toneladas)",
-          "source": ""
+          "source": "https://hdr.undp.org/data-center/documentation-and-downloads (PNUD/ONU — Relatório de Desenvolvimento Humano)"
+        },
+        "literacy": {
+          "value": 95.0896835327148,
+          "title": "Taxa de alfabetização (% adultos)",
+          "source": "",
+          "global_average_value": 87.8914566040039,
+          "latam_average_value": 94.9003982543945
         }
       },
       "government": {
