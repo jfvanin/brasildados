@@ -43,6 +43,7 @@ export const CHART_CONFIGS: ChartConfig[] = [
     toggles: [
       { key: 'gdp', title: dataService.getIndicatorTitle('gdp'), enabled: true, color: '#43A047' },
       { key: 'gdp_capita', title: dataService.getIndicatorTitle('gdp_capita'), enabled: false, color: '#66BB6A', showGlobalAverage: true },
+      { key: 'gni_capita', title: dataService.getIndicatorTitle('gni_capita'), enabled: false, color: '#26A69A', showGlobalAverage: true },
       { key: 'brl_to_usd', title: dataService.getIndicatorTitle('brl_to_usd'), enabled: false, color: '#FDD835' },
       { key: 'trade_balance', title: 'Balança Comercial', enabled: false, color: '#FDD835', isGroup: true },
       { key: 'exports_gdp', title: dataService.getIndicatorTitle('exports_gdp'), enabled: false, color: '#43A047', hidden: true },
@@ -52,7 +53,7 @@ export const CHART_CONFIGS: ChartConfig[] = [
       { key: 'external_debt', title: dataService.getIndicatorTitle('external_debt'), enabled: false, color: '#FF7043' },
     ],
     groups: { trade_balance: ['exports_gdp', 'imports_gdp'] },
-    dataKeys: ['gdp', 'gdp_capita', 'gnipc', 'public_debt_gross', 'trade_balance'],
+    dataKeys: ['gdp', 'gdp_capita', 'gni_capita', 'gnipc', 'public_debt_gross', 'trade_balance'],
   },
   {
     title: 'Outros Indicadores', type: 'exclusive',

@@ -19,6 +19,16 @@
       "globalAverage": true
     }
   },
+  "gni_capita": {
+    "publisher": "Banco Mundial",
+    "series": "NY.GNP.PCAP.CD",
+    "url": "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD?locations=BR",
+    "update": {
+      "provider": "worldbank",
+      "code": "NY.GNP.PCAP.CD",
+      "globalAverage": true
+    }
+  },
   "gdp_growth": {
     "publisher": "Banco Mundial",
     "series": "NY.GDP.MKTP.KD.ZG",
