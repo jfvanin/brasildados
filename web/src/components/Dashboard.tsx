@@ -333,7 +333,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
             Comparamos o primeiro e o último dado de cada indicador entre {newsFromYear} e {selectedYearRange.endYear}{' '}
             (os {NEWS_WINDOW_YEARS} anos até o fim do período selecionado). Só conta como melhora uma variação de pelo menos {IMPROVE_THRESHOLD * 100}%, e como piora, de pelo menos {WORSEN_THRESHOLD * 100}%;
             indicadores que já são porcentagem usam pontos percentuais. Gini, CO2 e inflação têm regras próprias, explicadas em &quot;O que significa?&quot; de cada gráfico.
-            Variações menores e indicadores sem um sentido claro de melhora (como crescimento do PIB, Selic, câmbio, população e gastos públicos) contam como neutros.
+            Variações menores e indicadores sem um sentido claro de melhora (como variação do crescimento do PIB, Selic, câmbio, população e gastos públicos por setores específicos) contam como neutros.
           </p>
         )}
 
