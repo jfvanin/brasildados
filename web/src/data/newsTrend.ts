@@ -1,6 +1,7 @@
 import { dataService } from '../services/dataService';
 
-// Boas / más notícias: compara o último valor de cada indicador com o de seis anos antes.
+// Boas / más notícias: olha a janela de seis anos que termina no último ano selecionado
+// (ex.: até 2025 → de 2019 a 2025) e compara o primeiro e o último dado dentro dela.
 
 export const NEWS_WINDOW_YEARS = 6;
 
@@ -12,7 +13,8 @@ export type Trend = NewsFilter | 'neutral';
 
 // Sentido em que o indicador melhora. Indicadores fora da lista são sempre neutros:
 // subir ou descer não é, por si só, bom ou ruim (Selic, câmbio, população, dívida externa
-// em US$, gasto militar e os grupos de comparação entre mulheres e homens).
+// em US$, gastos militar, em saúde e em educação, e os grupos mulheres/homens na educação
+// e na força de trabalho).
 export const IMPROVES_WHEN: Record<string, 'up' | 'down'> = {
   // Principais Indicadores
   gdp_growth: 'up',
@@ -41,8 +43,12 @@ export const IMPROVES_WHEN: Record<string, 'up' | 'down'> = {
   public_debt_gross: 'down',
   // Outros Indicadores
   mys: 'up',
-  health_expenditure: 'up',
-  gov_edu_expenditure: 'up',
+  pr_f: 'up', // mulheres no parlamento
+};
+
+// Grupos do gráfico que seguem a tendência de uma das suas séries
+export const GROUP_TREND_KEY: Record<string, string> = {
+  pr: 'pr_f',
 };
 
 export interface IndicatorTrend {
@@ -60,14 +66,14 @@ const numericSeries = (key: string) =>
     .map(point => ({ year: point.year, value: point.value === null ? NaN : Number(point.value) }))
     .filter(point => Number.isFinite(point.value));
 
-export const getIndicatorTrend = (key: string): IndicatorTrend => {
-  const series = numericSeries(key);
+export const getIndicatorTrend = (key: string, endYear: number): IndicatorTrend => {
+  // O limite inferior é sempre seis anos antes do ano selecionado, mesmo que o dado mais
+  // recente seja mais antigo que ele (série até 2024 com seleção até 2025 → de 2019 a 2024)
+  const startYear = endYear - NEWS_WINDOW_YEARS;
+  const series = numericSeries(key).filter(point => point.year >= startYear && point.year <= endYear);
+  const first = series[0];
   const last = series[series.length - 1];
-  if (!last) return { trend: 'neutral' };
-
-  // Valor de seis anos antes do último dado; se faltar, o primeiro disponível dentro da janela
-  const first = series.find(point => point.year >= last.year - NEWS_WINDOW_YEARS && point.year < last.year);
-  if (!first) return { trend: 'neutral' };
+  if (!first || !last || first.year === last.year) return { trend: 'neutral' };
 
   const change = first.value === 0 ? 0 : (last.value - first.value) / Math.abs(first.value);
   const base = { fromYear: first.year, toYear: last.year, fromValue: first.value, toValue: last.value, change };

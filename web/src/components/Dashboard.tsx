@@ -14,7 +14,7 @@ import IndicatorDataTable from './IndicatorDataTable';
 import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
-import { getIndicatorTrend, IndicatorTrend, NewsFilter, NEWS_WINDOW_YEARS } from '../data/newsTrend';
+import { getIndicatorTrend, GROUP_TREND_KEY, IndicatorTrend, NewsFilter, NEWS_WINDOW_YEARS } from '../data/newsTrend';
 import { formatWithUnit } from '../utils/format';
 
 const SHORTCUT_CLASS = 'group flex min-h-[88px] w-full items-center gap-4 rounded-2xl border border-white/20 px-5 py-4 shadow-2xl backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brazil-navy';
@@ -49,6 +49,9 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
     chartConfigs.map(config => config.toggles)
   );
 
+  // Year range filtering state
+  const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
+
   // Boas / más notícias: guarda os seletores de antes para restaurar ao desligar o filtro
   const [newsFilter, setNewsFilter] = useState<NewsFilter | null>(null);
   const [statesBeforeNews, setStatesBeforeNews] = useState<ToggleOption[][] | null>(null);
@@ -56,17 +59,18 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
   const trends = useMemo(() => {
     const map: Record<string, IndicatorTrend> = {};
     chartConfigs.forEach(config => config.toggles.forEach(toggle => {
-      if (!toggle.isGroup) map[toggle.key] = getIndicatorTrend(toggle.key);
+      const trendKey = toggle.isGroup ? GROUP_TREND_KEY[toggle.key] : toggle.key;
+      if (trendKey) map[toggle.key] = getIndicatorTrend(trendKey, selectedYearRange.endYear);
     }));
     return map;
-  }, [chartConfigs]);
+  }, [chartConfigs, selectedYearRange.endYear]);
 
   const trendNotes = useMemo(() => {
     const notes: Record<string, string> = {};
     Object.entries(trends).forEach(([key, trend]) => {
       if (trend.fromValue === undefined || trend.toValue === undefined) return;
-      const title = dataService.getIndicatorTitle(key);
-      notes[key] = `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}`;
+      const title = dataService.getIndicatorTitle(GROUP_TREND_KEY[key] ?? key);
+      notes[key] = (GROUP_TREND_KEY[key] ? 'Mulheres · ' : '') + `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}`;
     });
     return notes;
   }, [trends]);
@@ -84,20 +88,28 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
     }
     if (!newsFilter) setStatesBeforeNews(chartStates);
     setNewsFilter(filter);
-    setChartStates(chartConfigs.map(config => {
-      let enabledOne = false;
-      return config.toggles.map(toggle => {
-        // Grupos (e seus membros ocultos) não têm sentido de melhora, então ficam de fora
-        const matches = !toggle.isGroup && !toggle.hidden && trends[toggle.key]?.trend === filter;
-        const enabled = matches && (config.type === 'multiple' || !enabledOne);
-        if (enabled) enabledOne = true;
-        return { ...toggle, hidden: !matches, enabled };
-      });
-    }));
   };
 
-  // Year range filtering state
-  const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
+  // Aplica o filtro e o refaz quando o ano final selecionado muda
+  useEffect(() => {
+    if (!newsFilter) return;
+    setChartStates(chartConfigs.map(config => {
+      // Só entram os seletores visíveis; grupos só quando têm uma série de referência
+      const matching = config.toggles
+        .filter(toggle => !toggle.hidden && trends[toggle.key]?.trend === newsFilter)
+        .map(toggle => toggle.key);
+      const enabledKeys = new Set(config.type === 'multiple' ? matching : matching.slice(0, 1));
+      // Ativar um grupo ativa as séries que ele agrupa (que continuam ocultas nos seletores)
+      [...enabledKeys].forEach(key => config.groups?.[key]?.forEach(member => enabledKeys.add(member)));
+      return config.toggles.map(toggle => ({
+        ...toggle,
+        hidden: toggle.hidden || !matching.includes(toggle.key),
+        enabled: enabledKeys.has(toggle.key),
+      }));
+    }));
+  }, [newsFilter, trends, chartConfigs]);
+
+  const newsFromYear = selectedYearRange.endYear - NEWS_WINDOW_YEARS;
 
   // Institutional milestones (laws/amendments) drawn on every chart
   const [showMilestones, setShowMilestones] = useState(initialShowMilestones);
@@ -294,7 +306,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
                   <span className="mt-1 block text-sm text-white/80">
                     {active
                       ? 'Filtro ativo. Clique de novo para ver todos os indicadores'
-                      : `Nos últimos ${NEWS_WINDOW_YEARS} anos, o que não é ${button.hiddenText} será escondido`}
+                      : `De ${newsFromYear} a ${selectedYearRange.endYear}, o que não é ${button.hiddenText} será escondido`}
                   </span>
                 </span>
                 {active && <span className="text-2xl" aria-hidden="true">✕</span>}
@@ -305,8 +317,9 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
 
         {newsFilter && (
           <p className="mb-8 px-3 sm:px-0 text-center text-sm text-white/70 fade-in">
-            Comparamos o último dado de cada indicador com o de {NEWS_WINDOW_YEARS} anos antes. Variações menores que 2% e indicadores
-            sem um sentido claro de melhora (como Selic, câmbio e população) contam como neutros.
+            Comparamos o primeiro e o último dado de cada indicador entre {newsFromYear} e {selectedYearRange.endYear}
+            (os {NEWS_WINDOW_YEARS} anos até o fim do período selecionado). Variações menores que 2% e indicadores
+            sem um sentido claro de melhora (como Selic, câmbio, população e gastos públicos) contam como neutros.
           </p>
         )}
 

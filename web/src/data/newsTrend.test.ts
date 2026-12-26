@@ -1,32 +1,55 @@
 import { describe, expect, it } from 'vitest';
 import { CHART_CONFIGS } from './chartConfig';
-import { IMPROVES_WHEN, NEWS_WINDOW_YEARS, getIndicatorTrend } from './newsTrend';
+import { GROUP_TREND_KEY, IMPROVES_WHEN, NEWS_WINDOW_YEARS, getIndicatorTrend } from './newsTrend';
+import { dataService } from '../services/dataService';
 
 const indicatorKeys = CHART_CONFIGS.flatMap(config => config.toggles.filter(t => !t.isGroup).map(t => t.key));
+const years = dataService.getAvailableYears();
+const lastYear = years[years.length - 1];
 
 describe('newsTrend', () => {
   it('only classifies indicators that exist in the charts', () => {
     Object.keys(IMPROVES_WHEN).forEach(key => expect(indicatorKeys).toContain(key));
   });
 
-  it('compares the latest value with one at most six years earlier', () => {
-    indicatorKeys.forEach(key => {
-      const trend = getIndicatorTrend(key);
-      if (trend.fromYear === undefined || trend.toYear === undefined) return;
-      expect(trend.toYear - trend.fromYear).toBeGreaterThan(0);
-      expect(trend.toYear - trend.fromYear).toBeLessThanOrEqual(NEWS_WINDOW_YEARS);
+  it('stays inside the six years that end at the selected year', () => {
+    [lastYear, 2022, 2010].forEach(endYear => {
+      indicatorKeys.forEach(key => {
+        const trend = getIndicatorTrend(key, endYear);
+        if (trend.fromYear === undefined || trend.toYear === undefined) return;
+        expect(trend.fromYear).toBeGreaterThanOrEqual(endYear - NEWS_WINDOW_YEARS);
+        expect(trend.toYear).toBeLessThanOrEqual(endYear);
+        expect(trend.toYear).toBeGreaterThan(trend.fromYear);
+      });
     });
   });
 
+  it('does not stretch the lower bound when the latest year has no data', () => {
+    // Série que termina um ano antes do último ano selecionado
+    const key = indicatorKeys.find(k => {
+      const series = dataService.getIndicatorSeries(k).filter(p => p.value !== null);
+      return series[series.length - 1]?.year === lastYear - 1;
+    });
+    expect(key).toBeDefined();
+    const trend = getIndicatorTrend(key!, lastYear);
+    expect(trend.fromYear).toBe(lastYear - NEWS_WINDOW_YEARS);
+    expect(trend.toYear).toBe(lastYear - 1);
+  });
+
+  it('treats more women in parliament as good news', () => {
+    expect(IMPROVES_WHEN.pr_f).toBe('up');
+    expect(GROUP_TREND_KEY.pr).toBe('pr_f');
+  });
+
   it('keeps indicators without a clear direction neutral', () => {
-    ['selic_rate', 'brl_to_usd', 'population', 'external_debt', 'military_expenditure'].forEach(key =>
-      expect(getIndicatorTrend(key).trend).toBe('neutral'),
+    ['selic_rate', 'brl_to_usd', 'population', 'external_debt', 'military_expenditure', 'health_expenditure', 'gov_edu_expenditure'].forEach(key =>
+      expect(getIndicatorTrend(key, lastYear).trend).toBe('neutral'),
     );
   });
 
   it('applies the improvement direction', () => {
     indicatorKeys.forEach(key => {
-      const { trend, change } = getIndicatorTrend(key);
+      const { trend, change } = getIndicatorTrend(key, lastYear);
       if (trend === 'neutral' || change === undefined) return;
       const improved = IMPROVES_WHEN[key] === 'up' ? change > 0 : change < 0;
       expect(trend).toBe(improved ? 'good' : 'bad');
