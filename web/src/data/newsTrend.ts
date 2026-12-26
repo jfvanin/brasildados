@@ -11,8 +11,8 @@ export const NEWS_WINDOW_YEARS = 6;
 export const IMPROVE_THRESHOLD = 0.03; // 3% ou 3 p.p.
 export const WORSEN_THRESHOLD = 0.02; // 2% ou 2 p.p.
 
-// Regra rígida (Gini e CO2): só uma queda de mais de 5% é boa; ficar igual ou subir é ruim
-export const STRICT_IMPROVE_THRESHOLD = 0.05;
+// Regra rígida (Gini e CO2): só uma queda de mais de 3% é boa; ficar igual ou subir é ruim
+export const STRICT_IMPROVE_THRESHOLD = 0.03;
 
 // Inflação: média anual da janela, calculada a partir da inflação acumulada
 export const INFLATION_GOOD_BELOW = 4;
@@ -71,7 +71,7 @@ export const GROUP_TREND_KEY: Record<string, string> = {
 };
 
 const STRICT_RULE_NOTE =
-  'Só uma redução de mais de 5% conta como boa notícia; manter o nível ou subir conta como má.';
+  `Só uma redução de mais de ${STRICT_IMPROVE_THRESHOLD * 100}% conta como boa notícia; manter o nível ou subir conta como má.`;
 
 // Explicação extra exibida em "O que significa?" para indicadores com regra própria
 export const NEWS_RULE_NOTES: Record<string, string> = {
