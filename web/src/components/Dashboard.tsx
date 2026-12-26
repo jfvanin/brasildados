@@ -14,6 +14,12 @@ import IndicatorDataTable from './IndicatorDataTable';
 import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
+import { getIndicatorTrend, GROUP_TREND_KEY, IndicatorTrend, IMPROVE_THRESHOLD, NewsFilter, NEWS_WINDOW_YEARS, WORSEN_THRESHOLD } from '../data/newsTrend';
+
+const formatNumber = (value: number, digits = 1) =>
+  new Intl.NumberFormat('pt-BR', { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(value);
+const signed = (value: number, digits = 1) => `${value > 0 ? '+' : value < 0 ? '−' : ''}${formatNumber(Math.abs(value), digits)}`;
+import { formatWithUnit } from '../utils/format';
 
 const SHORTCUT_CLASS = 'group flex min-h-[88px] w-full items-center gap-4 rounded-2xl border border-white/20 px-5 py-4 shadow-2xl backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brazil-navy';
 
@@ -49,6 +55,71 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
 
   // Year range filtering state
   const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
+
+  // Toggle states saved before the news filter, restored when it is turned off
+  const [newsFilter, setNewsFilter] = useState<NewsFilter | null>(null);
+  const [statesBeforeNews, setStatesBeforeNews] = useState<ToggleOption[][] | null>(null);
+
+  const trends = useMemo(() => {
+    const map: Record<string, IndicatorTrend> = {};
+    chartConfigs.forEach(config => config.toggles.forEach(toggle => {
+      const trendKey = toggle.isGroup ? GROUP_TREND_KEY[toggle.key] : toggle.key;
+      if (trendKey) map[toggle.key] = getIndicatorTrend(trendKey, selectedYearRange.endYear);
+    }));
+    return map;
+  }, [chartConfigs, selectedYearRange.endYear]);
+
+  const trendNotes = useMemo(() => {
+    const notes: Record<string, string> = {};
+    Object.entries(trends).forEach(([key, trend]) => {
+      if (trend.annualAverage !== undefined && trend.accumulated !== undefined) {
+        notes[key] = `${trend.fromYear}–${trend.toYear}: média de ${formatNumber(trend.annualAverage, 2)}% ao ano (acumulada ${formatNumber(trend.accumulated)}%)`;
+        return;
+      }
+      if (trend.fromValue === undefined || trend.toValue === undefined) return;
+      const title = dataService.getIndicatorTitle(GROUP_TREND_KEY[key] ?? key);
+      const variation = trend.pointsChange !== undefined
+        ? `${signed(trend.pointsChange)} p.p.`
+        : trend.change !== undefined ? `${signed(trend.change * 100)}%` : '';
+      notes[key] = (GROUP_TREND_KEY[key] ? 'Mulheres · ' : '') +
+        `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}` +
+        (variation ? ` (${variation})` : '');
+    });
+    return notes;
+  }, [trends]);
+
+  const chartHasNews = (chartIndex: number) =>
+    !newsFilter || chartStates[chartIndex].some(toggle => !toggle.hidden);
+
+  const handleNewsFilter = (filter: NewsFilter) => {
+    if (newsFilter === filter) {
+      setNewsFilter(null);
+      if (statesBeforeNews) setChartStates(statesBeforeNews);
+      setStatesBeforeNews(null);
+      return;
+    }
+    if (!newsFilter) setStatesBeforeNews(chartStates);
+    setNewsFilter(filter);
+  };
+
+  useEffect(() => {
+    if (!newsFilter) return;
+    setChartStates(chartConfigs.map(config => {
+      const matching = config.toggles
+        .filter(toggle => !toggle.hidden && trends[toggle.key]?.trend === newsFilter)
+        .map(toggle => toggle.key);
+      const enabledKeys = new Set(config.type === 'multiple' ? matching : matching.slice(0, 1));
+      // Enabling a group enables its (hidden) member series
+      [...enabledKeys].forEach(key => config.groups?.[key]?.forEach(member => enabledKeys.add(member)));
+      return config.toggles.map(toggle => ({
+        ...toggle,
+        hidden: toggle.hidden || !matching.includes(toggle.key),
+        enabled: enabledKeys.has(toggle.key),
+      }));
+    }));
+  }, [newsFilter, trends, chartConfigs]);
+
+  const newsFromYear = selectedYearRange.endYear - NEWS_WINDOW_YEARS;
 
   // Institutional milestones (laws/amendments) drawn on every chart
   const [showMilestones, setShowMilestones] = useState(initialShowMilestones);
@@ -222,8 +293,49 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           </Link>
         </nav>
 
+        {/* Good / bad news filters */}
+        <nav aria-label="Filtrar por notícias" className="mb-8 sm:mb-12 grid gap-3 px-3 sm:px-0 md:grid-cols-2 md:gap-4 fade-in">
+          {([
+            { filter: 'good', label: 'Boas Notícias', icon: '▲', hiddenText: 'bom', color: 'bg-emerald-600/80 hover:bg-emerald-600', ring: 'ring-emerald-300' },
+            { filter: 'bad', label: 'Más Notícias', icon: '▼', hiddenText: 'ruim', color: 'bg-red-700/80 hover:bg-red-700', ring: 'ring-red-300' },
+          ] as const).map(button => {
+            const active = newsFilter === button.filter;
+            return (
+              <button
+                key={button.filter}
+                type="button"
+                aria-pressed={active}
+                onClick={() => handleNewsFilter(button.filter)}
+                className={`${SHORTCUT_CLASS} ${button.color} text-white ${active ? `ring-4 ${button.ring}` : ''}`}
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/15 text-2xl" aria-hidden="true">
+                  {button.icon}
+                </span>
+                <span className="flex-1 text-left">
+                  <span className="block text-lg font-semibold leading-tight">{button.label}</span>
+                  <span className="mt-1 block text-sm text-white/80">
+                    {active
+                      ? 'Filtro ativo. Clique de novo para ver todos os indicadores'
+                      : `De ${newsFromYear} a ${selectedYearRange.endYear}, o que não é ${button.hiddenText} será escondido`}
+                  </span>
+                </span>
+                {active && <span className="text-2xl" aria-hidden="true">✕</span>}
+              </button>
+            );
+          })}
+        </nav>
+
+        {newsFilter && (
+          <p className="mb-8 px-3 sm:px-0 text-center text-sm text-white/70 fade-in">
+            Comparamos o primeiro e o último dado de cada indicador entre {newsFromYear} e {selectedYearRange.endYear}{' '}
+            (os {NEWS_WINDOW_YEARS} anos até o fim do período selecionado). Só conta como melhora uma variação de pelo menos {IMPROVE_THRESHOLD * 100}%, e como piora, de pelo menos {WORSEN_THRESHOLD * 100}%;
+            indicadores que já são porcentagem usam pontos percentuais. Gini, CO2 e inflação têm regras próprias, explicadas em &quot;O que significa?&quot; de cada gráfico.
+            Variações menores e indicadores sem um sentido claro de melhora (como variação do crescimento do PIB, Selic, câmbio, população e gastos públicos por setores específicos) contam como neutros.
+          </p>
+        )}
+
         {/* Charts */}
-        {chartConfigs.map((config, chartIndex) => (
+        {chartConfigs.map((config, chartIndex) => chartHasNews(chartIndex) && (
           <div key={chartIndex} className="mb-8 sm:mb-16 fade-in" style={{animationDelay: `${chartIndex * 0.2}s`}}>
             <div className="bg-white/10 backdrop-blur-sm md:rounded-2xl p-3 sm:p-6 md:p-8 md:border md:border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
@@ -241,6 +353,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
                 title="Selecionar Indicadores"
                 toggles={chartStates[chartIndex]}
                 onToggle={(key) => handleToggle(chartIndex, key)}
+                notes={newsFilter ? trendNotes : undefined}
               />
 
               <div className="mb-4 text-xs text-white/50">

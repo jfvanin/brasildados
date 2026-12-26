@@ -6,6 +6,7 @@ import { milestoneNumber, milestonesInRange } from '../data/milestones';
 import MilestoneList from './MilestoneList';
 import { formatAxisTick, formatWithUnit } from '../utils/format';
 import { dataService } from '../services/dataService';
+import { NEWS_RULE_NOTES } from '../data/newsTrend';
 
 interface ChartProps {
   data: ChartDataPoint[];
@@ -407,6 +408,11 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
                 {info!.interpretation && (
                   <p className="mt-1 text-xs leading-relaxed text-gray-600">
                     <strong>Como interpretar:</strong> {info!.interpretation}
+                  </p>
+                )}
+                {NEWS_RULE_NOTES[toggle.key] && (
+                  <p className="mt-1 text-xs leading-relaxed text-gray-600">
+                    <strong>Boas/Más Notícias:</strong> {NEWS_RULE_NOTES[toggle.key]}
                   </p>
                 )}
               </section>
