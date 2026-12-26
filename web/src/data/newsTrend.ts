@@ -1,12 +1,14 @@
 import { dataService } from '../services/dataService';
 
-// Boas / más notícias: olha a janela de seis anos que termina no último ano selecionado
-// (ex.: até 2025 → de 2019 a 2025) e compara o primeiro e o último dado dentro dela.
+// Boas / más notícias: olha a janela de oito anos que termina no último ano selecionado
+// (ex.: até 2025 → de 2017 a 2025) e compara o primeiro e o último dado dentro dela.
 
-export const NEWS_WINDOW_YEARS = 6;
+export const NEWS_WINDOW_YEARS = 8;
 
-// Variações menores que isso (relativas ao valor inicial) contam como neutras
-export const NEUTRAL_THRESHOLD = 0.02;
+// Variação mínima (relativa ao valor inicial) para contar como melhora ou piora;
+// abaixo disso o indicador é neutro
+export const IMPROVE_THRESHOLD = 0.05;
+export const WORSEN_THRESHOLD = 0.03;
 
 export type NewsFilter = 'good' | 'bad';
 export type Trend = NewsFilter | 'neutral';
@@ -67,8 +69,8 @@ const numericSeries = (key: string) =>
     .filter(point => Number.isFinite(point.value));
 
 export const getIndicatorTrend = (key: string, endYear: number): IndicatorTrend => {
-  // O limite inferior é sempre seis anos antes do ano selecionado, mesmo que o dado mais
-  // recente seja mais antigo que ele (série até 2024 com seleção até 2025 → de 2019 a 2024)
+  // O limite inferior é sempre oito anos antes do ano selecionado, mesmo que o dado mais
+  // recente seja mais antigo que ele (série até 2024 com seleção até 2025 → de 2017 a 2024)
   const startYear = endYear - NEWS_WINDOW_YEARS;
   const series = numericSeries(key).filter(point => point.year >= startYear && point.year <= endYear);
   const first = series[0];
@@ -78,8 +80,10 @@ export const getIndicatorTrend = (key: string, endYear: number): IndicatorTrend 
   const change = first.value === 0 ? 0 : (last.value - first.value) / Math.abs(first.value);
   const base = { fromYear: first.year, toYear: last.year, fromValue: first.value, toValue: last.value, change };
   const direction = IMPROVES_WHEN[key];
-  if (!direction || Math.abs(change) < NEUTRAL_THRESHOLD) return { ...base, trend: 'neutral' };
+  if (!direction) return { ...base, trend: 'neutral' };
 
-  const improved = direction === 'up' ? change > 0 : change < 0;
-  return { ...base, trend: improved ? 'good' : 'bad' };
+  const improvement = direction === 'up' ? change : -change; // positivo = melhorou
+  if (improvement >= IMPROVE_THRESHOLD) return { ...base, trend: 'good' };
+  if (-improvement >= WORSEN_THRESHOLD) return { ...base, trend: 'bad' };
+  return { ...base, trend: 'neutral' };
 };

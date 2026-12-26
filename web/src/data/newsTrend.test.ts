@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CHART_CONFIGS } from './chartConfig';
-import { GROUP_TREND_KEY, IMPROVES_WHEN, NEWS_WINDOW_YEARS, getIndicatorTrend } from './newsTrend';
+import { GROUP_TREND_KEY, IMPROVE_THRESHOLD, IMPROVES_WHEN, NEWS_WINDOW_YEARS, WORSEN_THRESHOLD, getIndicatorTrend } from './newsTrend';
 import { dataService } from '../services/dataService';
 
 const indicatorKeys = CHART_CONFIGS.flatMap(config => config.toggles.filter(t => !t.isGroup).map(t => t.key));
@@ -47,12 +47,13 @@ describe('newsTrend', () => {
     );
   });
 
-  it('applies the improvement direction', () => {
-    indicatorKeys.forEach(key => {
-      const { trend, change } = getIndicatorTrend(key, lastYear);
-      if (trend === 'neutral' || change === undefined) return;
-      const improved = IMPROVES_WHEN[key] === 'up' ? change > 0 : change < 0;
-      expect(trend).toBe(improved ? 'good' : 'bad');
-    });
+  it('applies the direction and the improve/worsen thresholds', () => {
+    [lastYear, 2014].forEach(endYear => indicatorKeys.forEach(key => {
+      const { trend, change } = getIndicatorTrend(key, endYear);
+      if (!IMPROVES_WHEN[key] || change === undefined) return;
+      const improvement = IMPROVES_WHEN[key] === 'up' ? change : -change;
+      const expected = improvement >= IMPROVE_THRESHOLD ? 'good' : -improvement >= WORSEN_THRESHOLD ? 'bad' : 'neutral';
+      expect(trend).toBe(expected);
+    }));
   });
 });
