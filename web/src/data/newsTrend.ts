@@ -1,0 +1,79 @@
+import { dataService } from '../services/dataService';
+
+// Boas / más notícias: compara o último valor de cada indicador com o de seis anos antes.
+
+export const NEWS_WINDOW_YEARS = 6;
+
+// Variações menores que isso (relativas ao valor inicial) contam como neutras
+export const NEUTRAL_THRESHOLD = 0.02;
+
+export type NewsFilter = 'good' | 'bad';
+export type Trend = NewsFilter | 'neutral';
+
+// Sentido em que o indicador melhora. Indicadores fora da lista são sempre neutros:
+// subir ou descer não é, por si só, bom ou ruim (Selic, câmbio, população, dívida externa
+// em US$, gasto militar e os grupos de comparação entre mulheres e homens).
+export const IMPROVES_WHEN: Record<string, 'up' | 'down'> = {
+  // Principais Indicadores
+  gdp_growth: 'up',
+  inflation: 'down',
+  unemployment: 'down',
+  poverty_3dollar: 'down',
+  // Desenvolvimento Humano
+  hdi: 'up',
+  gini: 'down',
+  homicides: 'down',
+  homeless_cadunico: 'down',
+  life_expectancy: 'up',
+  literacy: 'up',
+  under5_mortality: 'down',
+  // Meio Ambiente
+  co2: 'down',
+  co2_per_capita: 'down',
+  forest_area: 'up',
+  amazon_deforestation: 'down',
+  wildfires: 'down',
+  // Dados Financeiros
+  gdp: 'up',
+  gdp_capita: 'up',
+  gni_capita: 'up',
+  gnipc: 'up',
+  public_debt_gross: 'down',
+  // Outros Indicadores
+  mys: 'up',
+  health_expenditure: 'up',
+  gov_edu_expenditure: 'up',
+};
+
+export interface IndicatorTrend {
+  trend: Trend;
+  fromYear?: number;
+  toYear?: number;
+  fromValue?: number;
+  toValue?: number;
+  change?: number; // variação relativa (0.1 = +10%)
+}
+
+const numericSeries = (key: string) =>
+  dataService
+    .getIndicatorSeries(key)
+    .map(point => ({ year: point.year, value: point.value === null ? NaN : Number(point.value) }))
+    .filter(point => Number.isFinite(point.value));
+
+export const getIndicatorTrend = (key: string): IndicatorTrend => {
+  const series = numericSeries(key);
+  const last = series[series.length - 1];
+  if (!last) return { trend: 'neutral' };
+
+  // Valor de seis anos antes do último dado; se faltar, o primeiro disponível dentro da janela
+  const first = series.find(point => point.year >= last.year - NEWS_WINDOW_YEARS && point.year < last.year);
+  if (!first) return { trend: 'neutral' };
+
+  const change = first.value === 0 ? 0 : (last.value - first.value) / Math.abs(first.value);
+  const base = { fromYear: first.year, toYear: last.year, fromValue: first.value, toValue: last.value, change };
+  const direction = IMPROVES_WHEN[key];
+  if (!direction || Math.abs(change) < NEUTRAL_THRESHOLD) return { ...base, trend: 'neutral' };
+
+  const improved = direction === 'up' ? change > 0 : change < 0;
+  return { ...base, trend: improved ? 'good' : 'bad' };
+};

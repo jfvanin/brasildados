@@ -5,9 +5,10 @@ interface ToggleSectionProps {
   title: string;
   toggles: ToggleOption[];
   onToggle: (key: string) => void;
+  notes?: Record<string, string>; // texto curto exibido abaixo do título de cada indicador
 }
 
-const ToggleSection: React.FC<ToggleSectionProps> = ({ title, toggles, onToggle }) => {
+const ToggleSection: React.FC<ToggleSectionProps> = ({ title, toggles, onToggle, notes }) => {
   return (
     <div className="mb-6">
       <h3 className="text-lg font-semibold text-white mb-3">{title}</h3>
@@ -30,7 +31,14 @@ const ToggleSection: React.FC<ToggleSectionProps> = ({ title, toggles, onToggle 
                 className={`w-3 h-3 rounded-full ${toggle.enabled ? '' : 'opacity-50'}`}
                 style={{ backgroundColor: toggle.enabled ? toggle.color : '#fff' }}
               />
-              {toggle.title}
+              <span className="text-left">
+                {toggle.title}
+                {notes?.[toggle.key] && (
+                  <span className={`block text-xs font-normal ${toggle.enabled ? 'text-brazil-navy/70' : 'text-white/60'}`}>
+                    {notes[toggle.key]}
+                  </span>
+                )}
+              </span>
             </div>
           </button>
         ))}

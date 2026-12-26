@@ -14,6 +14,8 @@ import IndicatorDataTable from './IndicatorDataTable';
 import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
+import { getIndicatorTrend, IndicatorTrend, NewsFilter, NEWS_WINDOW_YEARS } from '../data/newsTrend';
+import { formatWithUnit } from '../utils/format';
 
 const SHORTCUT_CLASS = 'group flex min-h-[88px] w-full items-center gap-4 rounded-2xl border border-white/20 px-5 py-4 shadow-2xl backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brazil-navy';
 
@@ -46,6 +48,53 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
   const [chartStates, setChartStates] = useState<ToggleOption[][]>(
     chartConfigs.map(config => config.toggles)
   );
+
+  // Boas / más notícias: guarda os seletores de antes para restaurar ao desligar o filtro
+  const [newsFilter, setNewsFilter] = useState<NewsFilter | null>(null);
+  const [statesBeforeNews, setStatesBeforeNews] = useState<ToggleOption[][] | null>(null);
+
+  const trends = useMemo(() => {
+    const map: Record<string, IndicatorTrend> = {};
+    chartConfigs.forEach(config => config.toggles.forEach(toggle => {
+      if (!toggle.isGroup) map[toggle.key] = getIndicatorTrend(toggle.key);
+    }));
+    return map;
+  }, [chartConfigs]);
+
+  const trendNotes = useMemo(() => {
+    const notes: Record<string, string> = {};
+    Object.entries(trends).forEach(([key, trend]) => {
+      if (trend.fromValue === undefined || trend.toValue === undefined) return;
+      const title = dataService.getIndicatorTitle(key);
+      notes[key] = `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}`;
+    });
+    return notes;
+  }, [trends]);
+
+  // Com o filtro ligado, gráficos sem nenhum indicador visível somem
+  const chartHasNews = (chartIndex: number) =>
+    !newsFilter || chartStates[chartIndex].some(toggle => !toggle.hidden);
+
+  const handleNewsFilter = (filter: NewsFilter) => {
+    if (newsFilter === filter) {
+      setNewsFilter(null);
+      if (statesBeforeNews) setChartStates(statesBeforeNews);
+      setStatesBeforeNews(null);
+      return;
+    }
+    if (!newsFilter) setStatesBeforeNews(chartStates);
+    setNewsFilter(filter);
+    setChartStates(chartConfigs.map(config => {
+      let enabledOne = false;
+      return config.toggles.map(toggle => {
+        // Grupos (e seus membros ocultos) não têm sentido de melhora, então ficam de fora
+        const matches = !toggle.isGroup && !toggle.hidden && trends[toggle.key]?.trend === filter;
+        const enabled = matches && (config.type === 'multiple' || !enabledOne);
+        if (enabled) enabledOne = true;
+        return { ...toggle, hidden: !matches, enabled };
+      });
+    }));
+  };
 
   // Year range filtering state
   const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
@@ -222,8 +271,47 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           </Link>
         </nav>
 
+        {/* Boas e más notícias: filtram os indicadores pela tendência dos últimos anos */}
+        <nav aria-label="Filtrar por notícias" className="mb-8 sm:mb-12 grid gap-3 px-3 sm:px-0 md:grid-cols-2 md:gap-4 fade-in">
+          {([
+            { filter: 'good', label: 'Boas Notícias', icon: '▲', hiddenText: 'bom', color: 'bg-emerald-600/80 hover:bg-emerald-600', ring: 'ring-emerald-300' },
+            { filter: 'bad', label: 'Más Notícias', icon: '▼', hiddenText: 'ruim', color: 'bg-red-700/80 hover:bg-red-700', ring: 'ring-red-300' },
+          ] as const).map(button => {
+            const active = newsFilter === button.filter;
+            return (
+              <button
+                key={button.filter}
+                type="button"
+                aria-pressed={active}
+                onClick={() => handleNewsFilter(button.filter)}
+                className={`${SHORTCUT_CLASS} ${button.color} text-white ${active ? `ring-4 ${button.ring}` : ''}`}
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/15 text-2xl" aria-hidden="true">
+                  {button.icon}
+                </span>
+                <span className="flex-1 text-left">
+                  <span className="block text-lg font-semibold leading-tight">{button.label}</span>
+                  <span className="mt-1 block text-sm text-white/80">
+                    {active
+                      ? 'Filtro ativo. Clique de novo para ver todos os indicadores'
+                      : `Nos últimos ${NEWS_WINDOW_YEARS} anos, o que não é ${button.hiddenText} será escondido`}
+                  </span>
+                </span>
+                {active && <span className="text-2xl" aria-hidden="true">✕</span>}
+              </button>
+            );
+          })}
+        </nav>
+
+        {newsFilter && (
+          <p className="mb-8 px-3 sm:px-0 text-center text-sm text-white/70 fade-in">
+            Comparamos o último dado de cada indicador com o de {NEWS_WINDOW_YEARS} anos antes. Variações menores que 2% e indicadores
+            sem um sentido claro de melhora (como Selic, câmbio e população) contam como neutros.
+          </p>
+        )}
+
         {/* Charts */}
-        {chartConfigs.map((config, chartIndex) => (
+        {chartConfigs.map((config, chartIndex) => chartHasNews(chartIndex) && (
           <div key={chartIndex} className="mb-8 sm:mb-16 fade-in" style={{animationDelay: `${chartIndex * 0.2}s`}}>
             <div className="bg-white/10 backdrop-blur-sm md:rounded-2xl p-3 sm:p-6 md:p-8 md:border md:border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
@@ -241,6 +329,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
                 title="Selecionar Indicadores"
                 toggles={chartStates[chartIndex]}
                 onToggle={(key) => handleToggle(chartIndex, key)}
+                notes={newsFilter ? trendNotes : undefined}
               />
 
               <div className="mb-4 text-xs text-white/50">
