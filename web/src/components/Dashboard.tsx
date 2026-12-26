@@ -15,6 +15,10 @@ import SourceLink from './SourceLink';
 import { CHART_CONFIGS } from '../data/chartConfig';
 import { encodeStateToParams, ComparisonState } from '../utils/urlState';
 import { getIndicatorTrend, GROUP_TREND_KEY, IndicatorTrend, IMPROVE_THRESHOLD, NewsFilter, NEWS_WINDOW_YEARS, WORSEN_THRESHOLD } from '../data/newsTrend';
+
+const formatNumber = (value: number, digits = 1) =>
+  new Intl.NumberFormat('pt-BR', { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(value);
+const signed = (value: number, digits = 1) => `${value > 0 ? '+' : value < 0 ? '−' : ''}${formatNumber(Math.abs(value), digits)}`;
 import { formatWithUnit } from '../utils/format';
 
 const SHORTCUT_CLASS = 'group flex min-h-[88px] w-full items-center gap-4 rounded-2xl border border-white/20 px-5 py-4 shadow-2xl backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brazil-navy';
@@ -68,9 +72,18 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
   const trendNotes = useMemo(() => {
     const notes: Record<string, string> = {};
     Object.entries(trends).forEach(([key, trend]) => {
+      if (trend.annualAverage !== undefined && trend.accumulated !== undefined) {
+        notes[key] = `${trend.fromYear}–${trend.toYear}: média de ${formatNumber(trend.annualAverage, 2)}% ao ano (acumulada ${formatNumber(trend.accumulated)}%)`;
+        return;
+      }
       if (trend.fromValue === undefined || trend.toValue === undefined) return;
       const title = dataService.getIndicatorTitle(GROUP_TREND_KEY[key] ?? key);
-      notes[key] = (GROUP_TREND_KEY[key] ? 'Mulheres · ' : '') + `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}`;
+      const variation = trend.pointsChange !== undefined
+        ? `${signed(trend.pointsChange)} p.p.`
+        : trend.change !== undefined ? `${signed(trend.change * 100)}%` : '';
+      notes[key] = (GROUP_TREND_KEY[key] ? 'Mulheres · ' : '') +
+        `${trend.fromYear}: ${formatWithUnit(trend.fromValue, title)} → ${trend.toYear}: ${formatWithUnit(trend.toValue, title)}` +
+        (variation ? ` (${variation})` : '');
     });
     return notes;
   }, [trends]);
@@ -318,8 +331,9 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
         {newsFilter && (
           <p className="mb-8 px-3 sm:px-0 text-center text-sm text-white/70 fade-in">
             Comparamos o primeiro e o último dado de cada indicador entre {newsFromYear} e {selectedYearRange.endYear}{' '}
-            (os {NEWS_WINDOW_YEARS} anos até o fim do período selecionado). Só conta como melhora uma variação de pelo menos {IMPROVE_THRESHOLD * 100}%, e como piora, de pelo menos {WORSEN_THRESHOLD * 100}%. Variações menores e indicadores
-            sem um sentido claro de melhora (como Selic, câmbio, população e gastos públicos) contam como neutros.
+            (os {NEWS_WINDOW_YEARS} anos até o fim do período selecionado). Só conta como melhora uma variação de pelo menos {IMPROVE_THRESHOLD * 100}%, e como piora, de pelo menos {WORSEN_THRESHOLD * 100}%;
+            indicadores que já são porcentagem usam pontos percentuais. Gini, CO2 e inflação têm regras próprias, explicadas em &quot;O que significa?&quot; de cada gráfico.
+            Variações menores e indicadores sem um sentido claro de melhora (como crescimento do PIB, Selic, câmbio, população e gastos públicos) contam como neutros.
           </p>
         )}
 
