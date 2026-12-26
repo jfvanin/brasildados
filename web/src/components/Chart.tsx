@@ -16,10 +16,33 @@ interface ChartProps {
   showMilestones?: boolean;
 }
 
+const MOBILE_BASE_HEIGHT = 384;
+const MOBILE_BASE_LEGEND_LINES = 2;
+const MOBILE_LEGEND_LINE_HEIGHT = 24;
+const MOBILE_LEGEND_CHARS_PER_LINE = 32;
+
 const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, showMilestones = false }) => {
   const [isLogScale, setIsLogScale] = useState(true);
   const [showIndicatorInfo, setShowIndicatorInfo] = useState(false);
   const enabledToggles = toggles.filter(toggle => toggle.enabled && !toggle.isGroup);
+  const hasGlobalData = (toggle: ToggleOption) =>
+    !!toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_global`] !== undefined);
+  const hasLatamData = (toggle: ToggleOption) =>
+    !!(toggle.showLatamAverage ?? toggle.showGlobalAverage) && data.some(point => point[`${toggle.key}_latam`] !== undefined);
+
+  // On mobile the legend shares the chart height, so grow it by the estimated number of
+  // wrapped legend lines to keep the plot area readable. Desktop keeps its fixed height.
+  const legendLabels = enabledToggles.flatMap(toggle => [
+    toggle.title,
+    ...(hasGlobalData(toggle) ? [`${toggle.title} (Média Global)`] : []),
+    ...(hasLatamData(toggle) ? [`${toggle.title} (Média América Latina)`] : []),
+  ]);
+  const legendLines = legendLabels.reduce(
+    (lines, label) => lines + Math.ceil((label.length + 3) / MOBILE_LEGEND_CHARS_PER_LINE),
+    0,
+  );
+  const mobileHeight = MOBILE_BASE_HEIGHT + Math.max(0, legendLines - MOBILE_BASE_LEGEND_LINES) * MOBILE_LEGEND_LINE_HEIGHT;
+
   const enabledIndicatorInfo = enabledToggles
     .map(toggle => ({ toggle, info: dataService.getIndicatorInfo(toggle.key) }))
     .filter(entry => entry.info !== null);
@@ -178,7 +201,11 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
 
   return (
     <>
-    <div id={chartId} className="w-full h-96 md:h-[500px] relative">
+    <div
+      id={chartId}
+      className="w-full h-[var(--chart-mobile-height)] md:h-[500px] relative"
+      style={{ '--chart-mobile-height': `${mobileHeight}px` } as React.CSSProperties}
+    >
       {/* Presidency period indicators above the chart */}
       <div className="absolute top-0 h-3 z-10" style={{ left: '60px', right: '20px' }}>
         {presidencyPeriods.map((period, index) => {
@@ -300,9 +327,8 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
           />
           
           {enabledToggles.flatMap((toggle) => {
-            // Check if global average data exists for this indicator
-            const hasGlobalData = toggle.showGlobalAverage && data.some(point => point[`${toggle.key}_global`] !== undefined);
-            const hasLatamData = (toggle.showLatamAverage ?? toggle.showGlobalAverage) && data.some(point => point[`${toggle.key}_latam`] !== undefined);
+            const showGlobal = hasGlobalData(toggle);
+            const showLatam = hasLatamData(toggle);
 
             const lines = [
               <Line
@@ -319,7 +345,7 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
               />,
             ];
 
-            if (hasGlobalData) {
+            if (showGlobal) {
               lines.push(
                 <Line
                   key={`${toggle.key}_global`}
@@ -338,7 +364,7 @@ const Chart: React.FC<ChartProps> = ({ data, toggles, title, presidencyPeriods, 
               );
             }
 
-            if (hasLatamData) {
+            if (showLatam) {
               lines.push(
                 <Line
                   key={`${toggle.key}_latam`}
