@@ -41,7 +41,7 @@ describe('newsTrend', () => {
     Object.keys(NEWS_RULE_NOTES).forEach(key => expect(NEWS_RULES[key]).toBeDefined());
   });
 
-  it('stays inside the eight years that end at the selected year', () => {
+  it('stays inside the window of years that end at the selected year', () => {
     endYears.forEach(endYear => {
       indicatorKeys.forEach(key => {
         const trend = getIndicatorTrend(key, endYear);

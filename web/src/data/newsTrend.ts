@@ -1,14 +1,14 @@
 import { dataService } from '../services/dataService';
 
-// Boas / más notícias: olha a janela de oito anos que termina no último ano selecionado
-// (ex.: até 2025 → de 2017 a 2025) e compara o primeiro e o último dado dentro dela.
+// Boas / más notícias: olha a janela de seis anos que termina no último ano selecionado
+// (ex.: até 2025 → de 2019 a 2025) e compara o primeiro e o último dado dentro dela.
 
-export const NEWS_WINDOW_YEARS = 8;
+export const NEWS_WINDOW_YEARS = 6;
 
 // Variação mínima para contar como melhora ou piora; abaixo disso o indicador é neutro.
 // Indicadores que já são porcentagem usam pontos percentuais (ex.: 90% → 95,1% = +5,1 p.p.);
 // os demais usam a variação relativa ao valor inicial.
-export const IMPROVE_THRESHOLD = 0.04; // 4% ou 4 p.p.
+export const IMPROVE_THRESHOLD = 0.03; // 3% ou 3 p.p.
 export const WORSEN_THRESHOLD = 0.02; // 2% ou 2 p.p.
 
 // Regra rígida (Gini e CO2): só uma queda de mais de 5% é boa; ficar igual ou subir é ruim
@@ -103,7 +103,7 @@ const numericSeries = (key: string) =>
     .map(point => ({ year: point.year, value: point.value === null ? NaN : Number(point.value) }))
     .filter(point => Number.isFinite(point.value));
 
-// Inflação acumulada nos anos da janela (ex.: até 2025 → IPCA de 2018 a 2025) e a taxa
+// Inflação acumulada nos anos da janela (ex.: até 2025 → IPCA de 2020 a 2025) e a taxa
 // anual equivalente: (1+i₁)×(1+i₂)×… − 1
 const inflationTrend = (key: string, endYear: number): IndicatorTrend => {
   const years = numericSeries(key).filter(point => point.year > endYear - NEWS_WINDOW_YEARS && point.year <= endYear);
@@ -128,8 +128,8 @@ export const getIndicatorTrend = (key: string, endYear: number): IndicatorTrend 
   const config = NEWS_RULES[key];
   if (config?.rule === 'inflation') return inflationTrend(key, endYear);
 
-  // O limite inferior é sempre oito anos antes do ano selecionado, mesmo que o dado mais
-  // recente seja mais antigo que ele (série até 2024 com seleção até 2025 → de 2017 a 2024)
+  // O limite inferior é sempre seis anos antes do ano selecionado, mesmo que o dado mais
+  // recente seja mais antigo que ele (série até 2024 com seleção até 2025 → de 2019 a 2024)
   const startYear = endYear - NEWS_WINDOW_YEARS;
   const series = numericSeries(key).filter(point => point.year >= startYear && point.year <= endYear);
   const first = series[0];
