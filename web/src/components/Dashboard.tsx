@@ -56,7 +56,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
   // Year range filtering state
   const [selectedYearRange, setSelectedYearRange] = useState<YearRange>(initialYearRange);
 
-  // Boas / más notícias: guarda os seletores de antes para restaurar ao desligar o filtro
+  // Toggle states saved before the news filter, restored when it is turned off
   const [newsFilter, setNewsFilter] = useState<NewsFilter | null>(null);
   const [statesBeforeNews, setStatesBeforeNews] = useState<ToggleOption[][] | null>(null);
 
@@ -88,7 +88,6 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
     return notes;
   }, [trends]);
 
-  // Com o filtro ligado, gráficos sem nenhum indicador visível somem
   const chartHasNews = (chartIndex: number) =>
     !newsFilter || chartStates[chartIndex].some(toggle => !toggle.hidden);
 
@@ -103,16 +102,14 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
     setNewsFilter(filter);
   };
 
-  // Aplica o filtro e o refaz quando o ano final selecionado muda
   useEffect(() => {
     if (!newsFilter) return;
     setChartStates(chartConfigs.map(config => {
-      // Só entram os seletores visíveis; grupos só quando têm uma série de referência
       const matching = config.toggles
         .filter(toggle => !toggle.hidden && trends[toggle.key]?.trend === newsFilter)
         .map(toggle => toggle.key);
       const enabledKeys = new Set(config.type === 'multiple' ? matching : matching.slice(0, 1));
-      // Ativar um grupo ativa as séries que ele agrupa (que continuam ocultas nos seletores)
+      // Enabling a group enables its (hidden) member series
       [...enabledKeys].forEach(key => config.groups?.[key]?.forEach(member => enabledKeys.add(member)));
       return config.toggles.map(toggle => ({
         ...toggle,
@@ -296,7 +293,7 @@ const Dashboard: React.FC<DashboardProps> = ({ initialYearRange, initialShowMile
           </Link>
         </nav>
 
-        {/* Boas e más notícias: filtram os indicadores pela tendência dos últimos anos */}
+        {/* Good / bad news filters */}
         <nav aria-label="Filtrar por notícias" className="mb-8 sm:mb-12 grid gap-3 px-3 sm:px-0 md:grid-cols-2 md:gap-4 fade-in">
           {([
             { filter: 'good', label: 'Boas Notícias', icon: '▲', hiddenText: 'bom', color: 'bg-emerald-600/80 hover:bg-emerald-600', ring: 'ring-emerald-300' },

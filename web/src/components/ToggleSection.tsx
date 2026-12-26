@@ -5,7 +5,7 @@ interface ToggleSectionProps {
   title: string;
   toggles: ToggleOption[];
   onToggle: (key: string) => void;
-  notes?: Record<string, string>; // texto curto exibido abaixo do título de cada indicador
+  notes?: Record<string, string>; // per-toggle text shown below the title
 }
 
 const ToggleSection: React.FC<ToggleSectionProps> = ({ title, toggles, onToggle, notes }) => {
