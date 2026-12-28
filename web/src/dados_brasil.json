@@ -12127,7 +12127,7 @@
         "literacy": {
           "value": 95.0896835327148,
           "title": "Taxa de alfabetização (% adultos)",
-          "source": "",
+          "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR (Banco Mundial)",
           "global_average_value": 87.8914566040039,
           "latam_average_value": 94.9003982543945
         }
